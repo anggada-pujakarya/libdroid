@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/anggada-pujakarya/libdroid/data/bulletin.schema.json",
+  "title": "LibDroid bulletin",
+  "type": "object",
+  "required": ["schemaVersion", "lastCheckedWib", "lastContentUpdatedWib", "radar", "eras", "versions", "topics"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "lastCheckedWib": { "$ref": "#/$defs/wibTimestamp" },
+    "lastContentUpdatedWib": { "$ref": "#/$defs/wibTimestamp" },
+    "radar": {
+      "type": "object",
+      "required": ["currentStable", "apiLevel", "latestPatch", "items"],
+      "properties": {
+        "currentStable": { "$ref": "#/$defs/localizedText" },
+        "apiLevel": { "type": "string", "minLength": 1 },
+        "latestPatch": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "kind", "title", "window", "status"],
+            "properties": {
+              "id": { "$ref": "#/$defs/slug" },
+              "kind": { "enum": ["patch", "qpr", "major"] },
+              "title": { "$ref": "#/$defs/localizedText" },
+              "window": { "$ref": "#/$defs/localizedText" },
+              "targetDate": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+              "status": { "enum": ["confirmed", "cadence", "rumor"] },
+              "detail": { "$ref": "#/$defs/localizedText" }
+            }
+          }
+        }
+      }
+    },
+    "eras": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "range", "order"],
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "name": { "$ref": "#/$defs/localizedText" },
+          "range": { "type": "string" },
+          "order": { "type": "integer" }
+        }
+      }
+    },
+    "versions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "section", "number", "codename", "apiLevel", "releaseDate", "support"],
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "section": { "enum": ["older", "current"] },
+          "number": { "type": "string", "minLength": 1 },
+          "codename": { "type": "string" },
+          "apiLevel": { "type": "string" },
+          "releaseDate": { "type": "string" },
+          "support": { "enum": ["eol", "security", "supported", "current", "beta"] },
+          "supportNote": { "$ref": "#/$defs/localizedText" },
+          "era": { "type": "string" },
+          "order": { "type": "integer" },
+          "tagline": { "$ref": "#/$defs/localizedText" }
+        }
+      }
+    },
+    "topics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "versionId", "tag", "sourceUrl", "sourceName", "headline", "summary", "pointers", "explanation", "scenarios"],
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "versionId": { "$ref": "#/$defs/slug" },
+          "tag": { "type": "string", "minLength": 1, "maxLength": 24 },
+          "imageUrl": { "type": ["string", "null"], "pattern": "^https://" },
+          "sourceUrl": { "type": "string", "pattern": "^https?://" },
+          "sourceName": { "type": "string", "minLength": 1 },
+          "headline": { "$ref": "#/$defs/localizedText" },
+          "summary": { "$ref": "#/$defs/localizedText" },
+          "pointers": { "$ref": "#/$defs/localizedList" },
+          "explanation": {
+            "type": "object",
+            "required": ["normies", "enthusiast", "developer"],
+            "properties": {
+              "normies": { "$ref": "#/$defs/localizedText" },
+              "enthusiast": { "$ref": "#/$defs/localizedText" },
+              "developer": { "$ref": "#/$defs/localizedText" }
+            }
+          },
+          "scenarios": { "$ref": "#/$defs/localizedList" },
+          "order": { "type": "integer" },
+          "publishedAt": { "type": ["string", "null"] }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,80}$" },
+    "wibTimestamp": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+07:00$" },
+    "localizedText": {
+      "type": "object",
+      "required": ["en", "id"],
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 }
+      }
+    },
+    "localizedList": {
+      "type": "object",
+      "required": ["en", "id"],
+      "properties": {
+        "en": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+        "id": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+      }
+    }
+  }
+}

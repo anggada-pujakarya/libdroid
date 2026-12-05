@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original LibDroid mark: library book spines on a shelf (108dp adaptive canvas, 66dp safe zone). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Green rounded tile -->
+    <path
+        android:fillColor="#3DDC84"
+        android:pathData="M38,30h32a8,8 0,0 1,8 8v32a8,8 0,0 1,-8 8h-32a8,8 0,0 1,-8 -8v-32a8,8 0,0 1,8 -8z" />
+    <!-- Book spines -->
+    <path
+        android:fillColor="#073042"
+        android:pathData="M39,43h6v26h-6z" />
+    <path
+        android:fillColor="#073042"
+        android:pathData="M48,39h6v30h-6z" />
+    <path
+        android:fillColor="#073042"
+        android:pathData="M57,45h6v24h-6z" />
+    <!-- Leaning book -->
+    <path
+        android:fillColor="#0D4A66"
+        android:pathData="M65.5,50.5l4.6,-1.7l6.4,17.4l-4.6,1.7z" />
+    <!-- Shelf -->
+    <path
+        android:fillColor="#073042"
+        android:pathData="M36,69h38v3h-38z" />
+</vector>

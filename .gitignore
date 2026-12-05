@@ -1,0 +1,24 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Signing secrets — never commit your release keystore or its passwords.
+# (app/debug-fallback.keystore is intentionally public and IS committed.)
+*.jks
+release.keystore
+signing-secrets.txt
+keystore.b64
+
+# Python
+__pycache__/
+*.pyc
+.venv/

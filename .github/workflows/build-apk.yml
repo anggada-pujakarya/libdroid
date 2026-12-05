@@ -1,0 +1,100 @@
+name: Build & publish APK
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/**"
+      - "docs/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-apk
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Make Gradle wrapper executable
+        run: chmod +x gradlew
+
+      # ---- Preferred: your own release keystore (stable signature = in-place upgrades)
+      - name: Decode release keystore
+        if: env.KEYSTORE_BASE64 != ''
+        run: |
+          echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/libdroid-release.jks"
+          echo "LIBDROID_KEYSTORE_PATH=$RUNNER_TEMP/libdroid-release.jks" >> "$GITHUB_ENV"
+
+      - name: Build signed release APK
+        if: env.KEYSTORE_BASE64 != ''
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          ./gradlew --no-daemon --stacktrace assembleRelease
+          cp app/build/outputs/apk/release/app-release.apk libdroid-latest.apk
+          echo "SIGNED_WITH=your release keystore" >> "$GITHUB_ENV"
+
+      # ---- Fallback: installable debug build, signed with the repo's fixed fallback key
+      - name: Build fallback APK (no keystore secrets yet)
+        if: env.KEYSTORE_BASE64 == ''
+        run: |
+          ./gradlew --no-daemon --stacktrace assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk libdroid-latest.apk
+          echo "SIGNED_WITH=the public fallback key (add KEYSTORE_* secrets for your own)" >> "$GITHUB_ENV"
+
+      - name: Verify APK signature
+        run: |
+          APKSIGNER="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner"
+          "$APKSIGNER" verify --print-certs libdroid-latest.apk | grep -E "Signer #1 certificate (DN|SHA-256)"
+
+      - name: Keep a copy as a workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: libdroid-apk-${{ github.run_number }}
+          path: libdroid-latest.apk
+          retention-days: 30
+
+      - name: Publish GitHub Release "latest"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION_NAME="1.0.${GITHUB_RUN_NUMBER}"
+          VERSION_CODE=$((100 + GITHUB_RUN_NUMBER))
+          cat > release-notes.md <<EOF
+          **LibDroid ${VERSION_NAME}** (versionCode ${VERSION_CODE}) · commit ${GITHUB_SHA::7}
+
+          Signed with ${SIGNED_WITH}.
+
+          Download \`libdroid-latest.apk\` on your phone and open it to install or update.
+          Builds signed with the same key install over the previous version without uninstalling.
+          EOF
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest libdroid-latest.apk \
+            --title "LibDroid ${VERSION_NAME}" \
+            --notes-file release-notes.md \
+            --target "$GITHUB_SHA" \
+            --latest

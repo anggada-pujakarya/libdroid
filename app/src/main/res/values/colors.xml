@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="android_navy">#FF073042</color>
+    <color name="android_green">#FF3DDC84</color>
+    <color name="android_slate_navy">#FF0D4A66</color>
+    <color name="android_light_blue">#FFD7EFFE</color>
+    <color name="android_chartreuse">#FFEFF7CF</color>
+    <color name="android_dark_surface">#FF0B3F56</color>
+</resources>
