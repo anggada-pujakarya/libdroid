@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-05T23:45:00+07:00",
-  "lastContentUpdatedWib": "2026-12-05T23:45:00+07:00",
+  "lastCheckedWib": "2026-12-06T00:26:32+07:00",
+  "lastContentUpdatedWib": "2026-12-06T00:26:32+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -24,8 +24,8 @@
         "targetDate": "2026-12-07",
         "status": "cadence",
         "detail": {
-          "en": "Google usually publishes the Android Security Bulletin on the first Monday of the month; the November bulletin landed Mon 2 Nov 2026. Samsung and other makers ship on their own schedule after that.",
-          "id": "Google biasanya merilis Buletin Keamanan Android pada Senin pertama tiap bulan; buletin November terbit Senin 2 Nov 2026. Samsung dan produsen lain mengirim sesuai jadwal masing-masing setelahnya."
+          "en": "Google usually publishes the Android Security Bulletin on the first Monday of the month. Latest published level: 2026-11-05. Samsung and other makers ship on their own schedule afterwards.",
+          "id": "Google biasanya merilis Buletin Keamanan Android pada Senin pertama tiap bulan. Level terbaru yang sudah terbit: 2026-11-05. Samsung dan produsen lain mengirim sesuai jadwal masing-masing setelahnya."
         }
       },
       {
