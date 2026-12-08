@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-07T08:03:15+07:00",
-  "lastContentUpdatedWib": "2026-12-06T00:26:32+07:00",
+  "lastCheckedWib": "2026-12-08T08:06:09+07:00",
+  "lastContentUpdatedWib": "2026-12-08T08:06:09+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -18,10 +18,10 @@
           "id": "Patch keamanan bulanan berikutnya"
         },
         "window": {
-          "en": "December 2026 bulletin · expected Mon 7 Dec 2026 (levels 2026-12-01 / 2026-12-05)",
-          "id": "Buletin Desember 2026 · diperkirakan Senin 7 Des 2026 (level 2026-12-01 / 2026-12-05)"
+          "en": "January 2027 bulletin · expected Mon 4 Jan 2027 (levels 2027-01-01 / 2027-01-05)",
+          "id": "Buletin Januari 2027 · diperkirakan Senin 4 Jan 2027 (level 2027-01-01 / 2027-01-05)"
         },
-        "targetDate": "2026-12-07",
+        "targetDate": "2027-01-04",
         "status": "cadence",
         "detail": {
           "en": "Google usually publishes the Android Security Bulletin on the first Monday of the month. Latest published level: 2026-11-05. Samsung and other makers ship on their own schedule afterwards.",
