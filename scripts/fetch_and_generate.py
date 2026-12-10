@@ -388,7 +388,11 @@ def detect_changes(results: dict[str, FetchResult], state: dict) -> tuple[list[N
     return new_items[:MAX_NEW_ITEMS], changed_pages, bootstrap
 
 
-def updated_state(results: dict[str, FetchResult], state: dict, stamp: str, gemini_ran: bool) -> dict:
+def updated_state(results: dict[str, FetchResult], state: dict, stamp: str, gemini_ran: bool,
+                  pending_links: set[str] | None = None, pending_sources: set[str] | None = None) -> dict:
+    """pending_* are items Gemini couldn't process; they stay 'unseen' so the next run retries them."""
+    pending_links = pending_links or set()
+    pending_sources = pending_sources or set()
     new_state = copy.deepcopy(state) if state else {}
     sources = new_state.setdefault("sources", {})
     seen: list[str] = list(new_state.get("seenLinks", []))
@@ -396,9 +400,10 @@ def updated_state(results: dict[str, FetchResult], state: dict, stamp: str, gemi
     for name, result in results.items():
         if not result.ok:
             continue
-        sources[name] = {"hash": result.signature, "checkedAt": stamp}
+        if name not in pending_sources:
+            sources[name] = {"hash": result.signature, "checkedAt": stamp}
         for item in result.items:
-            if item.link not in seen_set:
+            if item.link not in seen_set and item.link not in pending_links:
                 seen.append(item.link)
                 seen_set.add(item.link)
     new_state["seenLinks"] = seen[-MAX_SEEN_LINKS:]
@@ -540,6 +545,50 @@ def call_gemini(prompt: str, model: str) -> GeminiDelta:
     if isinstance(parsed, GeminiDelta):
         return parsed
     return GeminiDelta.model_validate_json(response.text)
+
+
+TRANSIENT_MARKERS = ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED", "500", "INTERNAL",
+                     "overloaded", "high demand", "timed out", "timeout", "deadline")
+RETRY_DELAYS_SECONDS = (30, 90, 180)
+
+
+def is_transient(error: Exception) -> bool:
+    text = f"{type(error).__name__} {error}"
+    return any(marker.lower() in text.lower() for marker in TRANSIENT_MARKERS)
+
+
+def model_chain(primary: str) -> list[str]:
+    """Primary model first, then fallbacks (GEMINI_FALLBACK_MODELS, comma-separated)."""
+    fallbacks = os.environ.get("GEMINI_FALLBACK_MODELS", "gemini-flash-latest")
+    chain = [primary] + [m.strip() for m in fallbacks.split(",") if m.strip()]
+    return list(dict.fromkeys(chain))
+
+
+def generate_resilient(prompt: str, primary: str, gemini=None, sleep=None) -> tuple[GeminiDelta, str]:
+    """Retries overloads with backoff, then falls back to other models. Raises if all fail."""
+    import time
+
+    gemini = gemini or call_gemini
+    sleep = sleep or time.sleep
+    last_error: Exception | None = None
+    for model in model_chain(primary):
+        for attempt in range(len(RETRY_DELAYS_SECONDS) + 1):
+            try:
+                return gemini(prompt, model), model
+            except (ValidationError, json.JSONDecodeError) as error:
+                log.warning("%s returned invalid structured output: %s", model, str(error)[:300])
+                last_error = error
+                break  # try the next model
+            except Exception as error:  # noqa: BLE001
+                last_error = error
+                if is_transient(error) and attempt < len(RETRY_DELAYS_SECONDS):
+                    delay = RETRY_DELAYS_SECONDS[attempt]
+                    log.warning("%s busy (%s); retrying in %ss", model, str(error)[:120], delay)
+                    sleep(delay)
+                    continue
+                log.warning("%s failed: %s", model, str(error)[:300])
+                break  # non-transient or out of retries → next model
+    raise RuntimeError(f"All Gemini models failed; last error: {last_error}")
 
 
 # --------------------------------------------------------------------------- merge
@@ -697,7 +746,7 @@ def validate(bulletin: dict) -> None:
         raise ValueError("Duplicate topic ids")
 
 
-def run(force: bool = False, dry_run: bool = False, fetcher=fetch_source, gemini=call_gemini) -> int:
+def run(force: bool = False, dry_run: bool = False, fetcher=fetch_source, gemini=call_gemini, sleep=None) -> int:
     stamp_dt = now_wib()
     stamp = wib_iso(stamp_dt)
     today = stamp_dt.date()
@@ -721,6 +770,9 @@ def run(force: bool = False, dry_run: bool = False, fetcher=fetch_source, gemini
 
     content_changed = False
     gemini_ran = False
+    gemini_failed = False
+    pending_links: set[str] = set()
+    pending_sources: set[str] = set()
     should_call = force or (not bootstrap and (new_items or changed_pages))
     if bootstrap and not force:
         log.info("First run: recording a baseline of all sources without calling Gemini.")
@@ -735,17 +787,19 @@ def run(force: bool = False, dry_run: bool = False, fetcher=fetch_source, gemini
             log.info("[dry-run] Would call %s with %d chars of prompt", model, len(prompt))
         else:
             try:
-                delta = gemini(prompt, model)
+                delta, used_model = generate_resilient(prompt, model, gemini=gemini, sleep=sleep)
                 gemini_ran = True
-                log.info("Gemini says meaningful update: %s (%s)", delta.hasMeaningfulUpdate, delta.notes[:200])
+                log.info("%s says meaningful update: %s (%s)", used_model, delta.hasMeaningfulUpdate, delta.notes[:200])
                 if delta.hasMeaningfulUpdate or force:
                     content_changed = merge_delta(bulletin, delta, new_items, today)
-            except (ValidationError, json.JSONDecodeError) as error:
-                log.error("Gemini returned invalid structured output: %s", error)
-                return 1
             except Exception as error:  # noqa: BLE001
-                log.error("Gemini call failed: %s", error)
-                return 1
+                # Don't lose the day: still publish facts + lastChecked, and keep the new
+                # items/pages un-seen so tomorrow's run (or the midday retry) tries them again.
+                gemini_failed = True
+                pending_links = {i.link for i in new_items}
+                pending_sources = {p["source"] for p in changed_pages}
+                log.error("Gemini unavailable today, publishing deterministic update only: %s", error)
+                print(f"::warning title=Gemini unavailable::{str(error)[:300]}")
 
     before_facts = json.dumps(bulletin, sort_keys=True)
     apply_deterministic_facts(bulletin, results, today)
@@ -760,7 +814,9 @@ def run(force: bool = False, dry_run: bool = False, fetcher=fetch_source, gemini
         log.error("Updated bulletin failed validation; keeping previous file. %s", error)
         return 1
 
-    new_state = updated_state(results, state, stamp, gemini_ran)
+    new_state = updated_state(results, state, stamp, gemini_ran, pending_links, pending_sources)
+    if gemini_failed:
+        new_state["lastGeminiFailureWib"] = stamp
     if dry_run:
         log.info("[dry-run] content_changed=%s facts_changed=%s — nothing written.", content_changed, facts_changed)
         return 0

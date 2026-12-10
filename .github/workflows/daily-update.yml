@@ -5,6 +5,8 @@ on:
     # 00:00 UTC = 07:00 Asia/Jakarta (WIB). The app pulls the result at 07:05 WIB
     # and quietly retries with backoff if GitHub starts this run late.
     - cron: "0 0 * * *"
+    # 12:00 WIB safety net: retries anything the morning run could not process.
+    - cron: "0 5 * * *"
   workflow_dispatch:
     inputs:
       force_generate:
@@ -22,7 +24,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Check out
         uses: actions/checkout@v5
@@ -41,6 +43,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
+          GEMINI_FALLBACK_MODELS: ${{ vars.GEMINI_FALLBACK_MODELS || 'gemini-flash-latest' }}
           FORCE_GENERATE: ${{ github.event_name == 'workflow_dispatch' && inputs.force_generate }}
         run: python scripts/fetch_and_generate.py
 
