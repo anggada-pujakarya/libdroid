@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-08T08:06:09+07:00",
-  "lastContentUpdatedWib": "2026-12-08T08:06:09+07:00",
+  "lastCheckedWib": "2026-12-11T08:28:44+07:00",
+  "lastContentUpdatedWib": "2026-12-11T08:28:44+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -32,18 +32,18 @@
         "id": "next-qpr",
         "kind": "qpr",
         "title": {
-          "en": "Next quarterly release: Android 17 QPR3",
-          "id": "Rilis kuartalan berikutnya: Android 17 QPR3"
+          "en": "Android 17 QPR3",
+          "id": "Android 17 QPR3"
         },
         "window": {
-          "en": "In beta since 2 Oct 2026 · stable expected around March 2027",
-          "id": "Beta sejak 2 Okt 2026 · versi stabil diperkirakan sekitar Maret 2027"
+          "en": "Beta program concluding · stable expected around March 2027",
+          "id": "Program beta segera berakhir · versi stabil diperkirakan sekitar Maret 2027"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "QPR1 shipped in Q3 and QPR2 arrived early on 10 Nov 2026, so QPR3 should follow with a Pixel Drop roughly one quarter later. Google hasn't announced a date.",
-          "id": "QPR1 rilis di Q3 dan QPR2 datang lebih awal pada 10 Nov 2026, jadi QPR3 kemungkinan menyusul bersama Pixel Drop sekitar satu kuartal kemudian. Google belum mengumumkan tanggalnya."
+          "en": "In beta since 2 October 2026; Google noted on 4 December 2026 that the Android 17 QPR3 Beta program is concluding in parallel with Android 18 Beta 1, with stable expected around March 2027 based on historical cadence.",
+          "id": "Sudah masuk beta sejak 2 Oktober 2026; Google menyebut pada 4 Desember 2026 bahwa program Beta Android 17 QPR3 sedang menuju akhir bersamaan dengan dimulainya Android 18 Beta 1, dengan rilis stabil diperkirakan sekitar Maret 2027 berdasarkan pola historis."
         }
       },
       {
@@ -60,8 +60,8 @@
         "targetDate": "2026-12-18",
         "status": "cadence",
         "detail": {
-          "en": "Google says Android 18 betas ship roughly every two weeks; this date is a projection from Beta 1 (4 Dec), not an announcement.",
-          "id": "Google menyebut beta Android 18 rilis kira-kira tiap dua minggu; tanggal ini proyeksi dari Beta 1 (4 Des), bukan pengumuman."
+          "en": "Android 18 Beta 1 launched on 4 December 2026 kicking off a biweekly beta cycle; if that cadence holds, Beta 2 is projected for around 18 December 2026.",
+          "id": "Android 18 Beta 1 meluncur pada 4 Desember 2026 dan memulai siklus beta dua mingguan; jika ritme tersebut berlanjut, Beta 2 diproyeksikan hadir sekitar 18 Desember 2026."
         }
       },
       {
@@ -78,16 +78,16 @@
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Confirmed by Google's Android 18 Beta 1 announcement on 4 Dec 2026.",
-          "id": "Dikonfirmasi dalam pengumuman Android 18 Beta 1 dari Google pada 4 Des 2026."
+          "en": "Confirmed target window of February 2027, when Android 18 reaches final SDK and NDK APIs alongside finalized app-facing platform behaviors.",
+          "id": "Jendela target yang telah dikonfirmasi untuk Februari 2027, saat Android 18 mencapai finalisasi API SDK dan NDK beserta perilaku platform untuk aplikasi."
         }
       },
       {
         "id": "android-18-stable",
         "kind": "major",
         "title": {
-          "en": "Android 18 stable (API 38)",
-          "id": "Android 18 stabil (API 38)"
+          "en": "Android 18 Stable",
+          "id": "Android 18 Stabil"
         },
         "window": {
           "en": "Q2 2027, most likely June",
@@ -96,26 +96,44 @@
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Google only promises 'several months' after Platform Stability. Android 16 (10 Jun 2025) and 17 (16 Jun 2026) both landed in June.",
-          "id": "Google hanya menjanjikan 'beberapa bulan' setelah Stabilitas Platform. Android 16 (10 Jun 2025) dan 17 (16 Jun 2026) sama-sama rilis di bulan Juni."
+          "en": "Expected in Q2 2027, most likely June, aligning with Android's Q2 and Q4 AOSP source-code publishing schedule.",
+          "id": "Diperkirakan rilis pada Q2 2027, kemungkinan besar Juni, sejalan dengan jadwal publikasi source code AOSP pada Q2 dan Q4."
         }
       },
       {
         "id": "rumor-app-lock",
         "kind": "major",
         "title": {
-          "en": "System-level App Lock",
-          "id": "App Lock tingkat sistem"
+          "en": "Individual App Lock (rumor)",
+          "id": "Kunci Aplikasi Individual (rumor)"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
-          "id": "Terlihat di build Canary · waktu belum jelas"
+          "id": "Ditemukan di build Canary · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "A built-in per-app lock appeared in Android Canary but didn't make Android 17 stable. It could arrive in a QPR or Android 18 — or not at all.",
-          "id": "Kunci per aplikasi bawaan muncul di Android Canary tetapi tidak masuk Android 17 stabil. Bisa datang lewat QPR atau Android 18 — atau tidak sama sekali."
+          "en": "Unannounced native app-locking feature spotted in Canary builds; no confirmed release version or rollout timeline.",
+          "id": "Fitur penguncian aplikasi bawaan yang belum diumumkan, ditemukan di build Canary; belum ada kepastian versi rilis maupun jadwal kehadirannya."
+        }
+      },
+      {
+        "id": "rumor-qi-revocation",
+        "kind": "major",
+        "title": {
+          "en": "Revoked Qi charger speed throttling (rumor)",
+          "id": "Pembatasan kecepatan charger Qi yang dicabut sertifikasinya (rumor)"
+        },
+        "window": {
+          "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
+          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · jadwal aktivasi belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Unofficial APK teardown found the WPC revocation list in Pixel firmware on Android 18 Beta 1 to cap charging speeds on revoked Qi chargers once enabled; not yet officially announced by Google.",
+          "id": "APK teardown tidak resmi menemukan daftar pencabutan WPC di firmware Pixel pada Android 18 Beta 1 untuk membatasi kecepatan charger Qi yang dicabut saat diaktifkan; belum diumumkan resmi oleh Google."
         }
       }
     ]
@@ -3540,6 +3558,60 @@
       },
       "order": 100305,
       "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "auto-a18-revoked-qi-chargers",
+      "versionId": "android-18-beta1",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/09/PixelSnap-on-Pixel-11-Pro-XL.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-beta-1-revoked-qi-wireless-chargers-apk-teardown-3745236/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 Beta 1 firmware prepares to throttle revoked Qi chargers",
+        "id": "Firmware Android 18 Beta 1 bersiap membatasi charger Qi yang dicabut sertifikasinya"
+      },
+      "summary": {
+        "en": "An unofficial APK teardown of Android 18 Beta 1 found the Wireless Power Consortium's revocation list in Pixel firmware, preparing to cap charging speeds on revoked Qi wireless chargers once enabled.",
+        "id": "APK teardown tidak resmi pada Android 18 Beta 1 menemukan daftar pencabutan sertifikasi Wireless Power Consortium di firmware Pixel untuk membatasi kecepatan charger Qi bermasalah saat diaktifkan."
+      },
+      "pointers": {
+        "en": [
+          "Unofficial APK teardown discovery in Android 18 Beta 1 Pixel firmware, not yet announced by Google.",
+          "Adds the Wireless Power Consortium (WPC) revocation list to Pixel firmware.",
+          "Prepares Pixel devices to cap wireless charging speeds on revoked Qi chargers once enabled."
+        ],
+        "id": [
+          "Temuan APK teardown tidak resmi di firmware Pixel Android 18 Beta 1, belum diumumkan Google.",
+          "Menambahkan daftar pencabutan Wireless Power Consortium (WPC) ke firmware Pixel.",
+          "Menyiapkan Pixel untuk membatasi kecepatan pengisian daya nirkabel pada charger Qi yang dicabut saat diaktifkan."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Think of wireless chargers like keys that need a safety badge to run at full speed. According to an unofficial teardown of Android 18 Beta 1, Google has quietly added a blacklist from the Wireless Power Consortium—the group behind Qi wireless charging—into Pixel system software. Right now, this is still an unconfirmed discovery rather than an announced feature. If Google switches it on later, your Pixel would recognize wireless chargers whose certification has been revoked and automatically slow down their charging speed instead of letting them run at full power. You would not need to guess whether a sketchy charger is misbehaving; the phone itself could step in as a precaution. Because this comes from inspecting test software, it is still a rumor until Google confirms when or how it will turn on.",
+          "id": "Bayangkan pengisi daya nirkabel seperti kunci yang butuh kartu izin resmi supaya bisa bekerja maksimal. Berdasarkan pembongkaran kode tidak resmi pada Android 18 Beta 1, Google diam-diam memasukkan daftar pencabutan sertifikasi dari Wireless Power Consortium—lembaga di balik standar Qi—ke dalam firmware Pixel. Temuan ini masih berstatus rumor karena belum diumumkan resmi oleh Google. Jika fitur ini nanti diaktifkan, HP Pixel kamu bisa mengenali pengisi daya nirkabel Qi yang sertifikasinya sudah dicabut, lalu membatasi kecepatan pengisian dayanya. Jadi, kamu tidak perlu menebak-nebak apakah pengisi daya tersebut masih layak dipakai ngebut atau tidak, karena ponsel bisa langsung mengerem kecepatannya sebagai langkah jaga-jaga. Karena baru ditemukan lewat pemeriksaan file beta, belum ada kepastian kapan pembatasan ini benar-benar dijalankan."
+        },
+        "enthusiast": {
+          "en": "An Android Authority APK teardown of Android 18 Beta 1 uncovered early groundwork for enforcing the Wireless Power Consortium's (WPC) revocation list directly in Pixel firmware. While Google has not officially announced the change, the code indicates Pixel devices are being prepared to identify Qi wireless chargers placed on the WPC revocation list and cap their charging speeds once the mechanism is enabled. In practice, this shifts compliance enforcement onto the handset firmware itself rather than relying purely on charger-side claims. Note that this remains an unannounced beta discovery: there is no official timeline for activation, no confirmation on whether Pixel devices will show user-facing warnings, and no guarantee it will ship enabled in stable Android 18.",
+          "id": "Sebuah APK teardown oleh Android Authority terhadap Android 18 Beta 1 menemukan persiapan penegakan daftar pencabutan sertifikasi Wireless Power Consortium (WPC) langsung di firmware Pixel. Meski belum diumumkan resmi oleh Google, temuan ini menunjukkan bahwa sistem Pixel disiapkan untuk mendeteksi pengisi daya nirkabel Qi yang masuk daftar pencabutan WPC dan membatasi kecepatan pengisian dayanya begitu fitur ini diaktifkan. Pendekatan ini memindahkan pemeriksaan kepatuhan standar langsung ke level firmware ponsel. Perlu dicatat bahwa temuan ini masih bersifat tidak resmi dan belum aktif secara bawaan: belum ada konfirmasi jadwal aktivasi dari Google, belum jelas apakah pengguna akan mendapat notifikasi saat kecepatan dibatasi, dan belum tentu langsung aktif di rilis stabil nanti."
+        },
+        "developer": {
+          "en": "According to an Android Authority APK teardown, Pixel firmware bundled with Android 18 Beta 1 now includes the Wireless Power Consortium's (WPC) revocation list, preparing the platform to throttle charging speeds on revoked Qi wireless chargers once enabled. Because this finding comes from inspecting pre-release binaries rather than official release notes, treat it as an unconfirmed implementation detail rather than a documented platform behavior. No public Android SDK APIs, callbacks, or charging-policy flags are mentioned, and the throttling logic appears dormant pending server-side or firmware activation. Hardware and accessory teams targeting Pixel devices should monitor official Android 18 Beta updates and WPC compliance guidance, as non-compliant or revoked Qi chargers could face firmware-enforced speed caps in future builds.",
+          "id": "Berdasarkan APK teardown oleh Android Authority, firmware Pixel di Android 18 Beta 1 kini menyertakan daftar pencabutan dari Wireless Power Consortium (WPC) sebagai persiapan untuk membatasi kecepatan pengisian daya pada charger Qi yang dicabut statusnya begitu fitur tersebut diaktifkan. Karena temuan ini berasal dari inspeksi biner prarilis dan bukan catatan rilis resmi, perilakunya masih berstatus rumor implementasi yang belum didokumentasikan. Belum ada API Android SDK publik, callback status, maupun flag kebijakan pengisian daya yang diumumkan, dan pembatasan ini tampaknya belum aktif secara default. Tim perangkat keras maupun pengembang aksesori yang menargetkan Pixel sebaiknya memantau pembaruan resmi Android 18 Beta serta kepatuhan WPC, karena charger Qi yang dicabut sertifikasinya berpotensi terkena cap kecepatan di level firmware."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "You place a Pixel on a third-party Qi wireless charger whose WPC certification was revoked, and once Google enables the policy, the phone caps its charging speed.",
+          "Accessory makers must maintain valid WPC Qi certification to avoid firmware-level throttling on Pixel devices running future builds."
+        ],
+        "id": [
+          "Kamu meletakkan ponsel Pixel di charger nirkabel Qi pihak ketiga yang sertifikasinya dicabut WPC, lalu setelah kebijakan diaktifkan Google, ponsel otomatis membatasi kecepatan pengisiannya.",
+          "Produsen aksesori perlu menjaga validitas sertifikasi WPC Qi agar produknya tidak terkena pembatasan kecepatan di level firmware pada perangkat Pixel."
+        ]
+      },
+      "order": 100306,
+      "publishedAt": "2026-12-11"
     }
   ]
 }
