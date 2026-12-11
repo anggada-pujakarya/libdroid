@@ -2,47 +2,47 @@
   "sources": {
     "endoflife": {
       "hash": "9346c2f5c5e53ced0ff8270cf6876866108224b7245052edccced7d80296a5f8",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     },
     "dev-latest-updates": {
-      "hash": "5e29c3c216094541e94dbc5db2b2bc0efb1e9e91f36f3bc28746830002634a43",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "hash": "4c4aee2f3c89271b2c1766f099f06dc9bd79917a457d851bec30aa9b7bdba6b5",
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     },
     "dev-blog": {
       "hash": "ac8de81a573751bdca5e469ea0474f9d8e2b2c46fc5f357a445010a1114d52be",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     },
     "android-18-release-notes": {
       "hash": "300f0117def5e23eee8b0ddea74009063338b7b9995989a1d49811687aa5511a",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     },
     "9to5google-android": {
       "hash": "fc252de53e4e1e36af4ebe492a0868eace03e203b2c3e99a269b88aad7e66daa",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     },
     "android-authority": {
-      "hash": "4991febc968c33d224dfa3e5b8d8a23d67d40da26f07667c5b76091343c1f3d0",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "hash": "33db7253657f2218ab0a3eb9f9245951c138a810c2996704a74bbb474e21f6d6",
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     },
     "android-police": {
       "hash": "75136c0060e5d1dd0932620cc889c0f94812dadc388e2addae201524d8d69505",
-      "checkedAt": "2026-12-11T08:28:44+07:00"
+      "checkedAt": "2026-12-11T13:27:33+07:00"
     }
   },
   "seenLinks": [
@@ -277,8 +277,9 @@
     "https://www.androidpolice.com/set-up-this-tasker-template-to-make-calls-for-me-using-my-own-voice/",
     "https://www.androidpolice.com/samsungs-galaxy-z-fold-9-could-bring-two-changes/",
     "https://www.androidpolice.com/challenged-gemini-to-build-onenote-samsung-notes-rival-the-result-deserves-spot-on-play-store/",
-    "https://www.androidpolice.com/video/you-re-grossly-overlooking-this-brilliant-phone-video/"
+    "https://www.androidpolice.com/video/you-re-grossly-overlooking-this-brilliant-phone-video/",
+    "https://www.androidauthority.com/android-17-qpr3-beta-5-1-3745467/"
   ],
-  "lastRunWib": "2026-12-11T08:28:44+07:00",
-  "lastGeminiRunWib": "2026-12-11T08:28:44+07:00"
+  "lastRunWib": "2026-12-11T13:27:33+07:00",
+  "lastGeminiRunWib": "2026-12-11T13:27:33+07:00"
 }

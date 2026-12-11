@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-11T08:28:44+07:00",
-  "lastContentUpdatedWib": "2026-12-11T08:28:44+07:00",
+  "lastCheckedWib": "2026-12-11T13:27:33+07:00",
+  "lastContentUpdatedWib": "2026-12-11T13:27:33+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -36,32 +36,32 @@
           "id": "Android 17 QPR3"
         },
         "window": {
-          "en": "Beta program concluding · stable expected around March 2027",
-          "id": "Program beta segera berakhir · versi stabil diperkirakan sekitar Maret 2027"
+          "en": "Beta 5.1 out 11 Dec 2026 · stable expected around March 2027",
+          "id": "Beta 5.1 rilis 11 Des 2026 · stabil diperkirakan sekitar Maret 2027"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "In beta since 2 October 2026; Google noted on 4 December 2026 that the Android 17 QPR3 Beta program is concluding in parallel with Android 18 Beta 1, with stable expected around March 2027 based on historical cadence.",
-          "id": "Sudah masuk beta sejak 2 Oktober 2026; Google menyebut pada 4 Desember 2026 bahwa program Beta Android 17 QPR3 sedang menuju akhir bersamaan dengan dimulainya Android 18 Beta 1, dengan rilis stabil diperkirakan sekitar Maret 2027 berdasarkan pola historis."
+          "en": "Android 17 QPR3 Beta 5.1 rolled out to Pixel on 11 Dec 2026 with stability fixes as the beta program concludes toward an expected March 2027 stable release.",
+          "id": "Android 17 QPR3 Beta 5.1 meluncur ke Pixel pada 11 Des 2026 membawa perbaikan stabilitas menjelang penutupan beta menuju perkiraan rilis stabil Maret 2027."
         }
       },
       {
         "id": "android-18-next-beta",
         "kind": "major",
         "title": {
-          "en": "Android 18 Beta 2",
-          "id": "Android 18 Beta 2"
+          "en": "Android 18 next Beta",
+          "id": "Beta berikutnya Android 18"
         },
         "window": {
           "en": "≈ 18 Dec 2026 if the biweekly rhythm holds",
-          "id": "≈ 18 Des 2026 jika ritme dua mingguan bertahan"
+          "id": "≈ 18 Des 2026 jika ritme dua mingguan berlanjut"
         },
         "targetDate": "2026-12-18",
         "status": "cadence",
         "detail": {
-          "en": "Android 18 Beta 1 launched on 4 December 2026 kicking off a biweekly beta cycle; if that cadence holds, Beta 2 is projected for around 18 December 2026.",
-          "id": "Android 18 Beta 1 meluncur pada 4 Desember 2026 dan memulai siklus beta dua mingguan; jika ritme tersebut berlanjut, Beta 2 diproyeksikan hadir sekitar 18 Desember 2026."
+          "en": "Projected next beta build following Android 18 Beta 1 (4 Dec 2026) based on the biweekly cadence.",
+          "id": "Perkiraan build beta berikutnya setelah Android 18 Beta 1 (4 Des 2026) berdasarkan pola rilis dua mingguan."
         }
       },
       {
@@ -72,14 +72,14 @@
           "id": "Stabilitas Platform Android 18"
         },
         "window": {
-          "en": "Targeted for February 2027 (final SDK/NDK APIs)",
-          "id": "Ditargetkan Februari 2027 (API SDK/NDK final)"
+          "en": "Targeted for February 2027 (final SDK/NDK APIsApi/behavior freeze target in Feb 2027 · confirmed milestone window, exact day unannounced) -> Targeted for February 2027 (final SDK/NDK APIs) ",
+          "id": "Ditargetkan Februari 2027 (SDK/NDK API final)"
         },
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Confirmed target window of February 2027, when Android 18 reaches final SDK and NDK APIs alongside finalized app-facing platform behaviors.",
-          "id": "Jendela target yang telah dikonfirmasi untuk Februari 2027, saat Android 18 mencapai finalisasi API SDK dan NDK beserta perilaku platform untuk aplikasi."
+          "en": "Confirmed milestone target for February 2027 when final SDK/NDK APIs and app-facing behaviors lock.",
+          "id": "Target milestone resmi pada Februari 2027 saat SDK/NDK API dan perilaku platform untuk aplikasi dikunci final."
         }
       },
       {
@@ -96,44 +96,44 @@
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Expected in Q2 2027, most likely June, aligning with Android's Q2 and Q4 AOSP source-code publishing schedule.",
-          "id": "Diperkirakan rilis pada Q2 2027, kemungkinan besar Juni, sejalan dengan jadwal publikasi source code AOSP pada Q2 dan Q4."
+          "en": "Expected stable release window based on historical Android release cadence.",
+          "id": "Perkiraan jendela rilis stabil berdasarkan pola historis rilis tahunan Android."
         }
       },
       {
         "id": "rumor-app-lock",
         "kind": "major",
         "title": {
-          "en": "Individual App Lock (rumor)",
-          "id": "Kunci Aplikasi Individual (rumor)"
+          "en": "Individual App Lock (Rumor/Canary) ",
+          "id": "Kunci Aplikasi Individual (Rumor/Canary)"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
-          "id": "Ditemukan di build Canary · waktu rilis belum diketahui"
+          "id": "Terlihat di build Canary · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced native app-locking feature spotted in Canary builds; no confirmed release version or rollout timeline.",
-          "id": "Fitur penguncian aplikasi bawaan yang belum diumumkan, ditemukan di build Canary; belum ada kepastian versi rilis maupun jadwal kehadirannya."
+          "en": "Unannounced feature spotted in Canary builds with no confirmed release version or date.",
+          "id": "Fitur yang belum diumumkan resmi dan terlihat di build Canary tanpa kepastian versi maupun tanggal rilis."
         }
       },
       {
         "id": "rumor-qi-revocation",
         "kind": "major",
         "title": {
-          "en": "Revoked Qi charger speed throttling (rumor)",
-          "id": "Pembatasan kecepatan charger Qi yang dicabut sertifikasinya (rumor)"
+          "en": "Revoked Qi Charger Throttling (Rumor) ",
+          "id": "Pembatasan Charger Qi Terindikasi Dicabut (Rumor)"
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
-          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · jadwal aktivasi belum diketahui"
+          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · waktu aktif belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unofficial APK teardown found the WPC revocation list in Pixel firmware on Android 18 Beta 1 to cap charging speeds on revoked Qi chargers once enabled; not yet officially announced by Google.",
-          "id": "APK teardown tidak resmi menemukan daftar pencabutan WPC di firmware Pixel pada Android 18 Beta 1 untuk membatasi kecepatan charger Qi yang dicabut saat diaktifkan; belum diumumkan resmi oleh Google."
+          "en": "Firmware references in Android 18 Beta 1 point to throttling for revoked Qi chargers, but enforcement timing is unconfirmed.",
+          "id": "Referensi di firmware Android 18 Beta 1 mengarah pada pembatasan daya untuk charger Qi yang dicabut sertifikasinya, namun jadwal penerapannya belum dikonfirmasi."
         }
       }
     ]
@@ -697,6 +697,25 @@
       "tagline": {
         "en": "Next major release — biweekly betas have begun.",
         "id": "Rilis mayor berikutnya — beta dua mingguan sudah dimulai."
+      }
+    },
+    {
+      "id": "android-17-qpr3-beta",
+      "section": "current",
+      "number": "17 QPR3 Beta 5.1",
+      "codename": "Cinnamon Bun QPR3",
+      "apiLevel": "Not announced",
+      "releaseDate": "11 Dec 2026",
+      "support": "beta",
+      "supportNote": {
+        "en": "Pixel beta build focused on stability fixes while QPR3 wraps up",
+        "id": "Build beta Pixel yang berfokus pada perbaikan stabilitas menjelang penutupan uji coba QPR3"
+      },
+      "era": "",
+      "order": 4,
+      "tagline": {
+        "en": "Late-cycle QPR3 stability beta ahead of the expected March 2027 stable release",
+        "id": "Beta stabilitas QPR3 fase akhir menjelang target rilis stabil Maret 2027"
       }
     }
   ],
@@ -3611,6 +3630,60 @@
         ]
       },
       "order": 100306,
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "auto-a17-qpr3-beta-5-1",
+      "versionId": "android-17-qpr3-beta",
+      "tag": "Beta",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2025/07/Android-bots-standing-over-a-Pixel-phone-with-various-notifications.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-17-qpr3-beta-5-1-3745467/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 17 QPR3 Beta 5.1 rolls out to Pixel with stability fixes",
+        "id": "Android 17 QPR3 Beta 5.1 meluncur ke Pixel dengan fokus perbaikan stabilitas"
+      },
+      "summary": {
+        "en": "Google rolled out Android 17 QPR3 Beta 5.1 to Pixel devices on December 11, 2026, focusing exclusively on platform stability as the QPR3 beta program winds down.",
+        "id": "Google menggulirkan Android 17 QPR3 Beta 5.1 ke perangkat Pixel pada 11 Desember 2026 dengan fokus penuh pada stabilitas sistem menjelang berakhirnya program beta QPR3."
+      },
+      "pointers": {
+        "en": [
+          "Released for Pixel devices enrolled in the Android 17 QPR3 beta track on December 11, 2026.",
+          "Positioned as a stability-focused point release following Beta 5.",
+          "Signals the QPR3 beta cycle is concluding ahead of an expected March 2027 stable release."
+        ],
+        "id": [
+          "Dirilis untuk perangkat Pixel di kanal beta Android 17 QPR3 pada 11 Desember 2026.",
+          "Hadir sebagai rilis minor yang berfokus khusus pada perbaikan stabilitas setelah Beta 5.",
+          "Menandakan siklus beta QPR3 memasuki tahap akhir menjelang perkiraan rilis stabil Maret 2027."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Think of Android 17 QPR3 Beta 5.1 as a final polish pass rather than a box of new toys. Google rolled out this small update to Pixel phones enrolled in the beta program on December 11, 2026, focusing strictly on stability fixes. In everyday terms, it is like tightening loose screws and smoothing out rough paint on a house right before moving in. Because the QPR3 beta cycle is already winding down toward an expected March 2027 public release, Google avoids adding big visual changes at this stage so nothing new breaks. If your phone runs the regular stable Android 17 QPR2 software, you will not see this update yet—just sit tight until the finished QPR3 release arrives.",
+          "id": "Anggap saja Android 17 QPR3 Beta 5.1 ini seperti tahap bersih-bersih dan perapian terakhir, bukan peluncuran fitur baru. Google merilis pembaruan kecil ini untuk ponsel Pixel di program beta pada 11 Desember 2026 dengan fokus penuh pada perbaikan stabilitas. Ibarat merenovasi rumah, ini seperti mengencangkan baut yang longgar dan merapikan cat sebelum rumah siap ditempati. Karena masa uji coba QPR3 sudah mendekati akhir menjelang rilis stabil sekitar Maret 2027, Google sengaja menahan perubahan besar supaya tidak muncul masalah baru. Jika ponsel kamu memakai versi stabil Android 17 QPR2 biasa, kamu belum perlu melakukan apa-apa dan cukup menunggu versi matangnya rilis."
+        },
+        "enthusiast": {
+          "en": "Android 17 QPR3 Beta 5.1 started rolling out to eligible Pixel devices on December 11, 2026, arriving strictly as a stability-focused point release. In Google's beta numbering, a '.1' increment late in the quarterly platform release cycle—following Beta 5—signals targeted bug and crash fixes rather than new user-facing tweaks. This aligns with where QPR3 stands on the timeline: the beta program is wrapping up ahead of an expected March 2027 stable drop, while Android 17 QPR2 with the December 2026 update remains the active public build. Meanwhile, enthusiasts looking for next-generation platform shifts are tracking Android 18 Beta 1 on the parallel biweekly preview track.",
+          "id": "Android 17 QPR3 Beta 5.1 mulai digulirkan ke perangkat Pixel yang terdaftar pada 11 Desember 2026 sebagai rilis minor yang berfokus penuh pada stabilitas sistem. Dalam pola penomoran beta Google, angka '.1' di penghujung siklus Quarterly Platform Release setelah Beta 5 menandakan perbaikan bug atau crash spesifik, bukan penambahan fitur antarmuka baru. Langkah ini wajar mengingat program beta QPR3 sudah memasuki fase akhir sebelum rilis stabilnya diperkirakan meluncur sekitar Maret 2027. Untuk saat ini, Android 17 QPR2 beserta pembaruan Desember 2026 tetap menjadi versi publik utama, sementara pemburu fitur generasi berikutnya memantau jalur paralel Android 18 Beta 1."
+        },
+        "developer": {
+          "en": "On December 11, 2026, Google pushed Android 17 QPR3 Beta 5.1 to Pixel devices enrolled in the QPR3 beta channel. Based on the release summary, this build is dedicated entirely to stability fixes rather than API or behavioral changes. Because the Android 17 QPR3 beta program is concluding ahead of a projected March 2027 stable release, late point builds like Beta 5.1 function as stabilization passes before final sign-off. Developers should continue verifying app compatibility against Android 17 QPR2 (API level 37.1) for current production users, while keeping regression checks running on QPR3 beta builds and tracking Android 18 Beta 1 (API level 38) for upcoming platform changes.",
+          "id": "Pada 11 Desember 2026, Google merilis Android 17 QPR3 Beta 5.1 ke perangkat Pixel di kanal beta QPR3. Sesuai ringkasan rilisnya, build ini sepenuhnya berfokus pada perbaikan stabilitas tanpa membawa perubahan perilaku platform maupun API baru. Mengingat program beta Android 17 QPR3 segera berakhir menjelang target rilis stabil sekitar Maret 2027, rilis minor seperti Beta 5.1 berperan sebagai tahap stabilisasi akhir sebelum versi final dikunci. Developer sebaiknya tetap memastikan kompatibilitas aplikasi di Android 17 QPR2 (API level 37.1) untuk pengguna rilis stabil saat ini, sambil memantau regresi di beta QPR3 serta menyiapkan pengujian awal untuk Android 18 Beta 1 (API level 38)."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Pixel beta testers already on Android 17 QPR3 Beta 5 receive a minor OTA focused on reliability before the track wraps up.",
+          "Users on stable Android 17 QPR2 continue waiting for the broader QPR3 stable rollout expected around March 2027."
+        ],
+        "id": [
+          "Penguji beta Pixel yang sudah berada di Android 17 QPR3 Beta 5 menerima pembaruan OTA ringan untuk meningkatkan keandalan sebelum program berakhir.",
+          "Pengguna Android 17 QPR2 stabil tetap menunggu peluncuran QPR3 versi final yang diperkirakan hadir sekitar Maret 2027."
+        ]
+      },
+      "order": 100054,
       "publishedAt": "2026-12-11"
     }
   ]
