@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-11T13:27:33+07:00",
-  "lastContentUpdatedWib": "2026-12-11T13:27:33+07:00",
+  "lastCheckedWib": "2026-12-12T08:26:40+07:00",
+  "lastContentUpdatedWib": "2026-12-12T08:26:40+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -32,36 +32,36 @@
         "id": "next-qpr",
         "kind": "qpr",
         "title": {
-          "en": "Android 17 QPR3",
-          "id": "Android 17 QPR3"
+          "en": "Android 17 QPR3 stable",
+          "id": "Android 17 QPR3 stabil"
         },
         "window": {
           "en": "Beta 5.1 out 11 Dec 2026 · stable expected around March 2027",
-          "id": "Beta 5.1 rilis 11 Des 2026 · stabil diperkirakan sekitar Maret 2027"
+          "id": "Beta 5.1 rilis 11 Des 2026 · versi stabil diperkirakan sekitar Maret 2027"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Android 17 QPR3 Beta 5.1 rolled out to Pixel on 11 Dec 2026 with stability fixes as the beta program concludes toward an expected March 2027 stable release.",
-          "id": "Android 17 QPR3 Beta 5.1 meluncur ke Pixel pada 11 Des 2026 membawa perbaikan stabilitas menjelang penutupan beta menuju perkiraan rilis stabil Maret 2027."
+          "en": "Android 17 QPR3 Beta 5.1 is out for Pixel; stable release follows Google's quarterly March cadence.",
+          "id": "Android 17 QPR3 Beta 5.1 telah dirilis untuk Pixel; versi stabilnya mengikuti jadwal kuartalan bulan Maret."
         }
       },
       {
         "id": "android-18-next-beta",
         "kind": "major",
         "title": {
-          "en": "Android 18 next Beta",
-          "id": "Beta berikutnya Android 18"
+          "en": "Next Android 18 Beta",
+          "id": "Android 18 Beta berikutnya"
         },
         "window": {
-          "en": "≈ 18 Dec 2026 if the biweekly rhythm holds",
-          "id": "≈ 18 Des 2026 jika ritme dua mingguan berlanjut"
+          "en": "Around 18 Dec 2026 if the biweekly rhythm holds",
+          "id": "Sekitar 18 Des 2026 jika ritme dua mingguan berlanjut"
         },
         "targetDate": "2026-12-18",
         "status": "cadence",
         "detail": {
-          "en": "Projected next beta build following Android 18 Beta 1 (4 Dec 2026) based on the biweekly cadence.",
-          "id": "Perkiraan build beta berikutnya setelah Android 18 Beta 1 (4 Des 2026) berdasarkan pola rilis dua mingguan."
+          "en": "Projected next Android 18 beta drop based on the biweekly cadence after Beta 1 on 4 Dec 2026.",
+          "id": "Perkiraan rilis beta Android 18 berikutnya berdasarkan ritme dua mingguan setelah Beta 1 pada 4 Des 2026."
         }
       },
       {
@@ -72,68 +72,86 @@
           "id": "Stabilitas Platform Android 18"
         },
         "window": {
-          "en": "Targeted for February 2027 (final SDK/NDK APIsApi/behavior freeze target in Feb 2027 · confirmed milestone window, exact day unannounced) -> Targeted for February 2027 (final SDK/NDK APIs) ",
-          "id": "Ditargetkan Februari 2027 (SDK/NDK API final)"
+          "en": "Targeted for February 2027 (final SDK/NDK APIs; exact day unannounced)",
+          "id": "Ditargetkan Februari 2027 (API SDK/NDK final; tanggal pasti belum diumumkan)"
         },
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Confirmed milestone target for February 2027 when final SDK/NDK APIs and app-facing behaviors lock.",
-          "id": "Target milestone resmi pada Februari 2027 saat SDK/NDK API dan perilaku platform untuk aplikasi dikunci final."
+          "en": "Confirmed milestone window for finalizing Android 18 SDK/NDK APIs and app-facing behaviors.",
+          "id": "Jendela milestone resmi untuk finalisasi API SDK/NDK dan perilaku sistem Android 18."
         }
       },
       {
         "id": "android-18-stable",
         "kind": "major",
         "title": {
-          "en": "Android 18 Stable",
-          "id": "Android 18 Stabil"
+          "en": "Android 18 stable release",
+          "id": "Rilis stabil Android 18"
         },
         "window": {
           "en": "Q2 2027, most likely June",
-          "id": "Q2 2027, kemungkinan besar Juni"
+          "id": "Kuartal II 2027, kemungkinan besar Juni"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Expected stable release window based on historical Android release cadence.",
-          "id": "Perkiraan jendela rilis stabil berdasarkan pola historis rilis tahunan Android."
+          "en": "Estimated stable release window based on Google's Q2 major release cadence.",
+          "id": "Perkiraan waktu rilis stabil berdasarkan pola rilis utama kuartal kedua Google."
         }
       },
       {
         "id": "rumor-app-lock",
         "kind": "major",
         "title": {
-          "en": "Individual App Lock (Rumor/Canary) ",
-          "id": "Kunci Aplikasi Individual (Rumor/Canary)"
+          "en": "Native individual app lock",
+          "id": "Kunci aplikasi individual bawaan"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
-          "id": "Terlihat di build Canary · jadwal belum diketahui"
+          "id": "Terlihat di build Canary · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced feature spotted in Canary builds with no confirmed release version or date.",
-          "id": "Fitur yang belum diumumkan resmi dan terlihat di build Canary tanpa kepastian versi maupun tanggal rilis."
+          "en": "Unannounced feature spotted in Canary builds; no confirmed release version or date.",
+          "id": "Fitur yang belum diumumkan resmi dan ditemukan di build Canary; versi maupun tanggal rilisnya belum pasti."
         }
       },
       {
         "id": "rumor-qi-revocation",
         "kind": "major",
         "title": {
-          "en": "Revoked Qi Charger Throttling (Rumor) ",
-          "id": "Pembatasan Charger Qi Terindikasi Dicabut (Rumor)"
+          "en": "Revoked Qi charger throttling",
+          "id": "Pembatasan pengisi daya Qi yang dicabut"
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
-          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · waktu aktif belum diketahui"
+          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · waktu aktivasi belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Firmware references in Android 18 Beta 1 point to throttling for revoked Qi chargers, but enforcement timing is unconfirmed.",
-          "id": "Referensi di firmware Android 18 Beta 1 mengarah pada pembatasan daya untuk charger Qi yang dicabut sertifikasinya, namun jadwal penerapannya belum dikonfirmasi."
+          "en": "Firmware preparation spotted in Android 18 Beta 1; official activation timing has not been announced.",
+          "id": "Persiapan firmware terlihat di Android 18 Beta 1; waktu aktivasi resminya belum diumumkan."
+        }
+      },
+      {
+        "id": "rumor-wireless-charging-hal",
+        "kind": "major",
+        "title": {
+          "en": "Standard wireless charging HAL",
+          "id": "HAL pengisian daya nirkabel standar"
+        },
+        "window": {
+          "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
+          "id": "Ditemukan di pembongkaran APK Android 18 Beta 1 · waktu rilis belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "APK teardown points to groundwork for slow-charging alerts and charger fan controls on non-Pixel phones; unannounced by Google.",
+          "id": "Pembongkaran APK menunjukkan fondasi peringatan pengisian lambat dan kontrol kipas pengisi daya untuk ponsel non-Pixel; belum diumumkan Google."
         }
       }
     ]
@@ -3685,6 +3703,60 @@
       },
       "order": 100054,
       "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "auto-a18-wireless-charging-hal",
+      "versionId": "android-18-beta1",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-pixel-snap-wireless-qi2-desk-charger-with-pixel-10.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-beta-1-wireless-charging-hal-apk-teardown-3745638/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 Beta 1 hints at standard wireless charging HAL",
+        "id": "Android 18 Beta 1 isyaratkan HAL pengisian nirkabel standar"
+      },
+      "summary": {
+        "en": "An Android Authority APK teardown of Android 18 Beta 1 uncovered groundwork for a standard wireless charging HAL that could bring Pixel-style slow-charging alerts and fan controls to other Android phones.",
+        "id": "Pembongkaran APK Android 18 Beta 1 oleh Android Authority menemukan fondasi HAL pengisian nirkabel standar yang berpotensi menghadirkan peringatan pengisian lambat dan kontrol kipas ala Pixel ke ponsel Android lain."
+      },
+      "pointers": {
+        "en": [
+          "Discovered via an APK teardown in Android 18 Beta 1, not officially announced by Google.",
+          "Points to a standardized wireless charging Hardware Abstraction Layer (HAL) across Android devices.",
+          "Could bring Pixel-style slow-charging alerts and wireless charger fan controls beyond Pixel hardware."
+        ],
+        "id": [
+          "Ditemukan lewat pembongkaran APK di Android 18 Beta 1 dan belum diumumkan resmi oleh Google.",
+          "Mengarah pada Hardware Abstraction Layer (HAL) pengisian nirkabel standar lintas perangkat Android.",
+          "Berpotensi membawa peringatan pengisian lambat dan kontrol kipas pengisi daya nirkabel ke luar ekosistem Pixel."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "When you place a phone on a wireless pad and it charges unusually slowly, or the charger has a built-in cooling fan, your phone usually needs special brand-specific software to tell you what is wrong or adjust the fan. According to an unconfirmed code teardown of Android 18 Beta 1 reported by Android Authority, Google appears to be laying groundwork to make those helpful touches work natively on any Android phone, not just Pixels. Think of it like moving from brand-only remote controls to one universal remote that every TV understands. If Google finishes and ships this feature, your future non-Pixel phone could warn you when a wireless charger is too slow and manage compatible charger fans directly from the system. Because this comes from an early beta teardown, nothing is officially promised yet.",
+          "id": "Saat kamu menaruh ponsel di bantalan pengisi daya nirkabel lalu pengisiannya terasa lambat, atau dudukannya punya kipas pendingin, biasanya ponsel perlu aplikasi atau sistem khusus merek tertentu untuk memberi peringatan maupun mengatur kipasnya. Menurut temuan pembongkaran kode Android 18 Beta 1 yang dilaporkan Android Authority, Google tampaknya sedang menyiapkan fondasi agar kemampuan praktis seperti di ponsel Pixel bisa berjalan bawaan di ponsel Android merek apa saja. Bayangkan seperti beralih dari remot khusus satu merek ke satu remot universal yang dipahami semua perangkat. Jika fitur ini benar-benar dirilis Google nanti, ponsel kamu di masa depan bisa langsung mengingatkan saat pengisian nirkabel terlalu pelan dan mengatur kipas pengisi daya yang kompatibel dari sistem. Karena baru ditemukan di pembongkaran versi beta awal, fitur ini masih berstatus rumor dan belum resmi dijanjikan."
+        },
+        "enthusiast": {
+          "en": "An APK teardown of Android 18 Beta 1 by Android Authority points to early groundwork for a standardized wireless charging Hardware Abstraction Layer (HAL) across Android phones. Previously, richer wireless charging interactions such as Pixel-style slow-charging alerts and active charger fan controls relied on vendor-specific implementations rather than a uniform platform interface. By introducing a common wireless charging HAL in Android 18, Google could let non-Pixel phones expose consistent status warnings and cooling-fan controls directly through Android's system layer without every OEM reinventing custom hooks. This discovery sits alongside separate Android 18 Beta 1 firmware clues around throttling revoked Qi chargers, suggesting wireless charging management is getting broader platform attention. Still, because this comes from an unannounced teardown rather than official release notes, user-facing availability and OEM adoption remain unconfirmed.",
+          "id": "Pembongkaran APK Android 18 Beta 1 yang dilaporkan Android Authority mengindikasikan adanya fondasi awal untuk Hardware Abstraction Layer (HAL) pengisian daya nirkabel yang terstandarisasi di ponsel Android. Selama ini, pengalaman pengisian nirkabel yang lebih informatif seperti peringatan pengisian lambat ala Pixel dan pengaturan kipas pengisi daya bergantung pada implementasi khusus masing-masing vendor, bukan antarmuka platform yang seragam. Dengan menyiapkan HAL pengisian nirkabel bersama di Android 18, Google berpotensi memungkinkan ponsel non-Pixel menampilkan peringatan status dan kontrol kipas pendingin langsung lewat sistem Android tanpa tiap produsen harus membangun jalur kustom sendiri. Temuan ini muncul berdekatan dengan indikasi firmware Android 18 Beta 1 lain soal pembatasan pengisi daya Qi yang berstatus dicabut, menandakan pengelolaan pengisian nirkabel mulai lebih diperhatikan di level platform. Namun karena masih berupa temuan teardown tak resmi, peluncuran maupun adopsinya oleh OEM belum terkonfirmasi."
+        },
+        "developer": {
+          "en": "Android 18 Beta 1 contains early groundwork for a standardized wireless charging Hardware Abstraction Layer (HAL), as surfaced in an APK teardown reported by Android Authority. In Android's architecture, a standard HAL separates framework-level power and accessory UX from vendor kernel drivers and charging ICs, allowing system components to consume uniform signals without proprietary OEM glue code. According to the report, this HAL aims to support capabilities previously associated with Pixel devices, specifically slow-charging alerts and wireless charger fan controls, across any Android device whose vendor implements the interface. Because the finding comes from a Beta 1 APK teardown rather than published Android 18 developer documentation, exact interface definitions, HIDL or AIDL stability guarantees, and required OEM compliance levels are not yet documented. Treat this as unconfirmed platform groundwork until Google formalizes the HAL in official API or CDD notes.",
+          "id": "Android 18 Beta 1 memuat fondasi awal untuk Hardware Abstraction Layer (HAL) pengisian daya nirkabel standar, berdasarkan temuan APK teardown yang dilaporkan Android Authority. Dalam arsitektur Android, HAL standar memisahkan logika framework untuk manajemen daya dan aksesori dari driver kernel serta IC pengisian milik vendor, sehingga komponen sistem dapat membaca sinyal secara seragam tanpa kode integrasi khusus OEM. Menurut laporan tersebut, HAL ini berpotensi mendukung kemampuan ala perangkat Pixel, yakni peringatan slow-charging dan kontrol kipas pengisi daya nirkabel, di perangkat Android mana pun yang vendornya mengimplementasikan antarmuka tersebut. Karena temuan ini berasal dari APK teardown Beta 1 dan bukan dokumentasi developer resmi Android 18, definisi antarmuka persisnya, detail implementasi, maupun kewajiban adopsinya belum dipublikasikan. Anggap ini sebagai fondasi platform yang belum terkonfirmasi sampai Google meresmikannya di catatan rilis resmi."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "A non-Pixel Android phone could alert you when a wireless pad is charging slowly, if Google ships the HAL and the OEM adopts it.",
+          "Compatible wireless chargers with cooling fans could expose fan controls natively in Android rather than requiring brand-specific apps."
+        ],
+        "id": [
+          "Ponsel Android non-Pixel berpotensi memberi peringatan saat pengisian nirkabel berjalan lambat, jika Google merilis HAL ini dan produsen mengadopsinya.",
+          "Pengisi daya nirkabel dengan kipas pendingin yang kompatibel bisa dikontrol langsung dari sistem Android tanpa aplikasi khusus merek."
+        ]
+      },
+      "order": 100307,
+      "publishedAt": "2026-12-12"
     }
   ]
 }
