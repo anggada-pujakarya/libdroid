@@ -2,47 +2,47 @@
   "sources": {
     "endoflife": {
       "hash": "9346c2f5c5e53ced0ff8270cf6876866108224b7245052edccced7d80296a5f8",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     },
     "dev-latest-updates": {
       "hash": "4c4aee2f3c89271b2c1766f099f06dc9bd79917a457d851bec30aa9b7bdba6b5",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     },
     "dev-blog": {
       "hash": "ac8de81a573751bdca5e469ea0474f9d8e2b2c46fc5f357a445010a1114d52be",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     },
     "android-18-release-notes": {
       "hash": "300f0117def5e23eee8b0ddea74009063338b7b9995989a1d49811687aa5511a",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     },
     "9to5google-android": {
       "hash": "fc252de53e4e1e36af4ebe492a0868eace03e203b2c3e99a269b88aad7e66daa",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     },
     "android-authority": {
       "hash": "32c892ad552bc3d44d18445ccbe9cd98be98a4258523d2b5700197d813153097",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     },
     "android-police": {
-      "hash": "a98460e854b142d3a4eea3c481ff73c75f4e87d725aca642585ce8af33d1d712",
-      "checkedAt": "2026-12-12T08:26:40+07:00"
+      "hash": "dd708f2599513040a63341be74b59bd948fc8c26898b099549933fe671f6caab",
+      "checkedAt": "2026-12-12T13:18:35+07:00"
     }
   },
   "seenLinks": [
@@ -328,8 +328,9 @@
     "https://www.androidpolice.com/whatsapp-call-screening-beta/",
     "https://www.androidpolice.com/google-authenticator-is-my-main-2fa-app-but-ente-auth-is-giving-me-reasons-to-reconsider/",
     "https://www.androidpolice.com/samsung-may-want-you-to-pay-for-galaxy-s27-coolest-ai-features/",
-    "https://www.androidpolice.com/i-used-chatgpt-to-turn-my-messy-meeting-notes-into-a-clear-plan-for-a-week-and-it-beat-google-keep/"
+    "https://www.androidpolice.com/i-used-chatgpt-to-turn-my-messy-meeting-notes-into-a-clear-plan-for-a-week-and-it-beat-google-keep/",
+    "https://www.androidpolice.com/motorola-next-wireless-earbuds-could-get-weirdest-ai-feature-yet/"
   ],
-  "lastRunWib": "2026-12-12T08:26:40+07:00",
+  "lastRunWib": "2026-12-12T13:18:35+07:00",
   "lastGeminiRunWib": "2026-12-12T08:26:40+07:00"
 }
