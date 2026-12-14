@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-14T08:30:10+07:00",
-  "lastContentUpdatedWib": "2026-12-12T08:26:40+07:00",
+  "lastCheckedWib": "2026-12-14T13:55:54+07:00",
+  "lastContentUpdatedWib": "2026-12-14T13:55:54+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -42,8 +42,8 @@
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Android 17 QPR3 Beta 5.1 is out for Pixel; stable release follows Google's quarterly March cadence.",
-          "id": "Android 17 QPR3 Beta 5.1 telah dirilis untuk Pixel; versi stabilnya mengikuti jadwal kuartalan bulan Maret."
+          "en": "Historical QPR cadence places the next quarterly Pixel Drop and platform update around March 2027 following December's Beta 5.1.",
+          "id": "Pola rilis QPR sebelumnya menempatkan Pixel Drop dan pembaruan platform kuartalan berikutnya sekitar Maret 2027 setelah Beta 5.1 pada Desember."
         }
       },
       {
@@ -60,8 +60,8 @@
         "targetDate": "2026-12-18",
         "status": "cadence",
         "detail": {
-          "en": "Projected next Android 18 beta drop based on the biweekly cadence after Beta 1 on 4 Dec 2026.",
-          "id": "Perkiraan rilis beta Android 18 berikutnya berdasarkan ritme dua mingguan setelah Beta 1 pada 4 Des 2026."
+          "en": "Cadence projection based on Android 18 Beta 1 arriving 4 Dec 2026 and Google's biweekly beta rhythm.",
+          "id": "Proyeksi jadwal berdasarkan Android 18 Beta 1 yang rilis 4 Des 2026 dan ritme beta dua mingguan Google."
         }
       },
       {
@@ -69,7 +69,7 @@
         "kind": "major",
         "title": {
           "en": "Android 18 Platform Stability",
-          "id": "Stabilitas Platform Android 18"
+          "id": "Platform Stability Android 18"
         },
         "window": {
           "en": "Targeted for February 2027 (final SDK/NDK APIs; exact day unannounced)",
@@ -78,8 +78,8 @@
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Confirmed milestone window for finalizing Android 18 SDK/NDK APIs and app-facing behaviors.",
-          "id": "Jendela milestone resmi untuk finalisasi API SDK/NDK dan perilaku sistem Android 18."
+          "en": "Confirmed milestone window for finalizing Android 18 SDK/NDK APIs and app-facing behaviors, though the exact date is not yet set.",
+          "id": "Jendela milestone resmi untuk memfinalisasi API SDK/NDK dan perilaku aplikasi Android 18, meski tanggal pastinya belum ditetapkan."
         }
       },
       {
@@ -91,21 +91,21 @@
         },
         "window": {
           "en": "Q2 2027, most likely June",
-          "id": "Kuartal II 2027, kemungkinan besar Juni"
+          "id": "Q2 2027, kemungkinan besar Juni"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Estimated stable release window based on Google's Q2 major release cadence.",
-          "id": "Perkiraan waktu rilis stabil berdasarkan pola rilis utama kuartal kedua Google."
+          "en": "Cadence expectation aligned with Android 17's June 2026 release window rather than a confirmed launch day.",
+          "id": "Perkiraan pola rilis yang sejajar dengan jendela rilis Android 17 pada Juni 2026, bukan tanggal rilis yang sudah dikonfirmasi."
         }
       },
       {
         "id": "rumor-app-lock",
         "kind": "major",
         "title": {
-          "en": "Native individual app lock",
-          "id": "Kunci aplikasi individual bawaan"
+          "en": "Rumor: Individual app lock",
+          "id": "Rumor: Kunci aplikasi individual"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
@@ -114,16 +114,16 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced feature spotted in Canary builds; no confirmed release version or date.",
-          "id": "Fitur yang belum diumumkan resmi dan ditemukan di build Canary; versi maupun tanggal rilisnya belum pasti."
+          "en": "Unannounced native app lock feature previously spotted in Canary builds; no official release window.",
+          "id": "Fitur kunci aplikasi bawaan yang belum diumumkan, sebelumnya terlihat di build Canary; belum ada jadwal rilis resmi."
         }
       },
       {
         "id": "rumor-qi-revocation",
         "kind": "major",
         "title": {
-          "en": "Revoked Qi charger throttling",
-          "id": "Pembatasan pengisi daya Qi yang dicabut"
+          "en": "Rumor: Throttling revoked Qi chargers",
+          "id": "Rumor: Pembatasan daya charger Qi yang dicabut sertifikasinya"
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
@@ -132,26 +132,62 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Firmware preparation spotted in Android 18 Beta 1; official activation timing has not been announced.",
-          "id": "Persiapan firmware terlihat di Android 18 Beta 1; waktu aktivasi resminya belum diumumkan."
+          "en": "Unofficial firmware finding in Android 18 Beta 1; Google has not announced if or when throttling will activate.",
+          "id": "Temuan firmware tidak resmi di Android 18 Beta 1; Google belum mengumumkan apakah atau kapan pembatasan ini akan aktif."
         }
       },
       {
         "id": "rumor-wireless-charging-hal",
         "kind": "major",
         "title": {
-          "en": "Standard wireless charging HAL",
-          "id": "HAL pengisian daya nirkabel standar"
+          "en": "Rumor: Standard wireless charging HAL",
+          "id": "Rumor: HAL pengisian nirkabel standar"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
-          "id": "Ditemukan di pembongkaran APK Android 18 Beta 1 · waktu rilis belum diketahui"
+          "id": "Terlihat di APK teardown Android 18 Beta 1 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "APK teardown points to groundwork for slow-charging alerts and charger fan controls on non-Pixel phones; unannounced by Google.",
-          "id": "Pembongkaran APK menunjukkan fondasi peringatan pengisian lambat dan kontrol kipas pengisi daya untuk ponsel non-Pixel; belum diumumkan Google."
+          "en": "Early teardown clue pointing toward a standardized wireless charging HAL; unconfirmed by Google.",
+          "id": "Petunjuk awal dari teardown yang mengarah pada HAL pengisian nirkabel terstandar; belum dikonfirmasi Google."
+        }
+      },
+      {
+        "id": "rumor-av2-codec",
+        "kind": "major",
+        "title": {
+          "en": "Rumor: AV2 video codec groundwork",
+          "id": "Rumor: Fondasi codec video AV2"
+        },
+        "window": {
+          "en": "Groundwork spotted in Android 18 Beta 1 · official timing unknown",
+          "id": "Fondasi terlihat di Android 18 Beta 1 · jadwal resmi belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Android Authority reports early AV2 video support preparation in Android 18 Beta 1; unannounced by Google.",
+          "id": "Android Authority melaporkan persiapan awal dukungan video AV2 di Android 18 Beta 1; belum diumumkan oleh Google."
+        }
+      },
+      {
+        "id": "rumor-prefix-call-blocking",
+        "kind": "major",
+        "title": {
+          "en": "Rumor: Block calls by area code or prefix",
+          "id": "Rumor: Blokir panggilan per kode area atau awalan nomor"
+        },
+        "window": {
+          "en": "Spotted in APK teardown for Android 18 · timing unknown",
+          "id": "Terlihat di APK teardown untuk Android 18 · waktu rilis belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Android Authority APK teardown hints at area code or prefix call blocking for Android 18; unconfirmed and may change.",
+          "id": "APK teardown dari Android Authority mengisyaratkan blokir panggilan per kode area atau awalan nomor untuk Android 18; belum terkonfirmasi dan bisa berubah."
         }
       }
     ]
@@ -3757,6 +3793,114 @@
       },
       "order": 100307,
       "publishedAt": "2026-12-12"
+    },
+    {
+      "id": "auto-a18-av2-groundwork",
+      "versionId": "android-18-beta1",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-pixel-10-pro-camera-video-format-setting-av1.jpg",
+      "sourceUrl": "https://www.androidauthority.com/google-android-18-av2-codec-support-3745894/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 Beta 1 lays early groundwork for AV2 video support",
+        "id": "Android 18 Beta 1 mulai siapkan fondasi dukungan video AV2"
+      },
+      "summary": {
+        "en": "An unofficial report indicates Android 18 Beta 1 contains early preparation for AV2, positioning the platform for a future video codec upgrade.",
+        "id": "Laporan tidak resmi menyebut Android 18 Beta 1 membawa persiapan awal untuk AV2, menyiapkan platform menuju peningkatan codec video berikutnya."
+      },
+      "pointers": {
+        "en": [
+          "Reported by Android Authority on 14 Dec 2026 based on Android 18 Beta 1.",
+          "Unannounced preparation for AV2 video codec support; not officially confirmed by Google.",
+          "Signals early platform groundwork rather than an immediate user-facing feature."
+        ],
+        "id": [
+          "Dilaporkan Android Authority pada 14 Des 2026 berdasarkan temuan di Android 18 Beta 1.",
+          "Persiapan yang belum diumumkan untuk dukungan codec video AV2; belum dikonfirmasi resmi oleh Google.",
+          "Menunjukkan fondasi awal di level platform, bukan fitur langsung untuk pengguna saat ini."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Think of video codecs like the rules a phone uses to pack a big movie into a smaller file so it streams smoothly without eating all your data. According to an unofficial report, Android 18 Beta 1 quietly includes early groundwork for AV2, a next-generation video codec upgrade. Right now, this is still behind-the-scenes preparation and has not been officially announced by Google, so nothing changes on your phone today. Even when Android prepares the software foundation early, you usually only notice the benefit later, once streaming apps, video platforms, and future phone chips also adopt the new format. In everyday terms, this rumor suggests Google is getting Android ready ahead of time so future videos can look sharp while staying easier for networks and devices to handle.",
+          "id": "Bayangkan codec video seperti cara mengemas barang ke dalam koper agar muat lebih banyak tanpa merusak isinya. Menurut laporan tidak resmi, Android 18 Beta 1 mulai menaruh fondasi awal untuk AV2, yaitu peningkatan codec video generasi berikutnya. Karena temuan ini belum diumumkan secara resmi oleh Google dan masih bersifat rumor persiapan awal, kamu belum akan melihat perubahan apa pun saat menonton video hari ini. Biasanya, sistem operasi menyiapkan jalannya lebih dulu di balik layar sebelum aplikasi streaming, pembuat konten, dan chip ponsel terbaru ikut mendukungnya. Jika persiapan ini berlanjut hingga rilis resmi nanti, ponsel Android masa depan bisa lebih siap memutar format video baru dengan lebih mulus saat ekosistemnya sudah matang."
+        },
+        "enthusiast": {
+          "en": "Android Authority reports that Android 18 Beta 1 is already laying the groundwork for AV2 video support, signaling early platform preparation for the next major video codec upgrade. Because this was uncovered rather than formally announced by Google, it remains an unconfirmed work-in-progress and there is no guarantee when full AV2 support will be enabled or which devices will benefit first. In the Android release cycle, codec plumbing often lands in early beta builds well ahead of user-facing settings or broad ecosystem adoption. Getting Android 18 ready now helps ensure the OS media stack will not become a bottleneck once content providers and future hardware begin rolling out AV2 streams, though enthusiasts should treat this as early infrastructure rather than a finished Beta 1 feature.",
+          "id": "Android Authority melaporkan bahwa Android 18 Beta 1 mulai menyiapkan fondasi untuk dukungan video AV2, yang menandakan persiapan awal platform menyambut peningkatan codec video besar berikutnya. Karena temuan ini tidak diumumkan secara resmi oleh Google, statusnya masih berupa rumor pengembangan awal tanpa kepastian kapan dukungan penuh akan aktif atau perangkat mana yang lebih dulu kebagian. Dalam siklus pengembangan Android, fondasi codec memang sering masuk di build beta awal jauh sebelum hadir di pengaturan pengguna atau diadopsi luas oleh aplikasi. Menyiapkan Android 18 sejak dini membantu memastikan jalur media sistem operasi siap saat penyedia konten dan perangkat keras generasi mendatang mulai mengadopsi AV2, meski untuk sekarang ini masih sebatas infrastruktur awal."
+        },
+        "developer": {
+          "en": "According to an unofficial report from Android Authority, Android 18 Beta 1 contains early groundwork for AV2 video codec support. Google has not officially documented or announced AV2 integration in the Beta 1 release notes, so developers should treat this as unconfirmed platform preparation rather than a committed API 38 capability. When Android introduces support for a next-generation codec, foundational framework and media stack wiring typically appear months before public developer guidance, compatibility definitions, or hardware acceleration requirements stabilize. For now, there is no actionable change for production media apps, and existing video pipelines should remain unchanged. Still, the Beta 1 discovery is a useful early signal to watch upcoming Android 18 betas and Platform Stability milestones in February 2027 for official codec announcements.",
+          "id": "Menurut laporan tidak resmi dari Android Authority, Android 18 Beta 1 mulai menyertakan fondasi awal untuk dukungan codec video AV2. Google belum mendokumentasikan maupun mengumumkan integrasi AV2 secara resmi dalam catatan rilis Beta 1, sehingga developer sebaiknya memandang temuan ini sebagai persiapan platform yang belum terkonfirmasi, bukan kapabilitas final API 38. Ketika Android menyiapkan dukungan untuk codec generasi baru, wiring dasar di level framework dan media stack umumnya muncul berbulan-bulan sebelum panduan developer, persyaratan kompatibilitas, atau akselerasi perangkat kerasnya stabil. Untuk saat ini belum ada perubahan yang perlu diterapkan pada aplikasi media produksi. Namun, sinyal awal di Beta 1 ini layak dipantau pada beta Android 18 berikutnya hingga fase Platform Stability pada Februari 2027."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Platform media teams monitoring upcoming codec additions ahead of Android 18's February 2027 Platform Stability.",
+          "Users wondering whether AV2 changes video playback today—it does not, as this is unannounced early groundwork."
+        ],
+        "id": [
+          "Tim media platform yang memantau persiapan codec baru menjelang Platform Stability Android 18 pada Februari 2027.",
+          "Pengguna yang penasaran apakah AV2 langsung mengubah pemutaran video hari ini—belum, karena ini masih fondasi awal yang belum diumumkan."
+        ]
+      },
+      "order": 100308,
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "auto-a18-prefix-call-blocking",
+      "versionId": "android-18-beta1",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-phone-app-icon-close-up-pixel-10-pro-scaled.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-block-calls-area-code-prefix-apk-teardown-3745886/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 teardown hints at blocking calls by area code or prefix",
+        "id": "Teardown Android 18 beri sinyal fitur blokir panggilan per kode area atau awalan nomor"
+      },
+      "summary": {
+        "en": "An APK teardown reported by Android Authority suggests Android 18 could let users block spam callers by area code or number prefix, though Google has not announced it.",
+        "id": "Sebuah APK teardown yang dilaporkan Android Authority mengisyaratkan Android 18 bisa memungkinkan pemblokiran panggilan spam berdasarkan kode area atau awalan nomor, meski belum diumumkan Google."
+      },
+      "pointers": {
+        "en": [
+          "Spotted in an APK teardown reported by Android Authority on 14 Dec 2026.",
+          "Aims to make fighting spam calls easier via area code or prefix blocking.",
+          "Unannounced rumor/in-development feature; may change or not ship in Android 18."
+        ],
+        "id": [
+          "Ditemukan lewat APK teardown yang dilaporkan Android Authority pada 14 Des 2026.",
+          "Bertujuan mempermudah pencegahan panggilan spam lewat pemblokiran kode area atau awalan nomor.",
+          "Masih berupa rumor pengembangan yang belum diumumkan; bisa berubah atau batal hadir di Android 18."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "If you have ever blocked one spam caller only for another call to ring minutes later from a nearly identical number, you know how frustrating number-by-number blocking can be. According to an APK teardown reported by Android Authority, Android 18 might eventually let you block callers by area code or number prefix. Think of it like blocking every letter from a whole street instead of rejecting one envelope at a time. Because this discovery comes from examining app code rather than an official Google announcement, it is still a rumor and a work in progress. Features spotted this way sometimes change before launch or never release at all, so you cannot use it yet, but if it ships, stopping waves of similar spam calls could get much easier.",
+          "id": "Kalau kamu pernah memblokir satu nomor spam lalu beberapa menit kemudian ditelepon lagi oleh nomor yang hampir sama persis, kamu pasti tahu betapa melelahkannya memblokir nomor satu per satu. Berdasarkan APK teardown yang dilaporkan Android Authority, Android 18 berpotensi menghadirkan opsi untuk memblokir penelepon berdasarkan kode area atau awalan nomor tertentu. Bayangkan seperti menolak semua kiriman dari satu blok jalan sekaligus, bukan menunggu satu kurir datang berulang kali. Karena temuan ini berasal dari pembongkaran kode aplikasi dan belum diumumkan resmi oleh Google, statusnya masih rumor dalam tahap pengembangan. Fitur seperti ini bisa saja berubah atau bahkan batal dirilis, namun jika benar hadir, melawan gelombang telepon spam akan jauh lebih praktis."
+        },
+        "enthusiast": {
+          "en": "Android Authority reports via an APK teardown that Android 18 could add support for blocking spam callers by area code or number prefix. Today, basic number blocking works poorly against spammers who rotate through blocks of numbers sharing the same prefix, forcing users to rely on reactive filtering or third-party call blockers. Prefix-based rules would give users much broader control directly against repeating spam patterns. That said, APK teardowns only reveal strings or code paths under exploration and do not guarantee a final user-facing rollout. Google has not confirmed the feature for Android 18, and the exact scope, safeguards against blocking legitimate callers, and availability remain unknown until it appears officially in a beta release or announcement.",
+          "id": "Android Authority melaporkan lewat APK teardown bahwa Android 18 berpotensi menambah kemampuan memblokir penelepon spam berdasarkan kode area atau awalan nomor. Selama ini, pemblokiran nomor satuan kurang efektif menghadapi pengganggu yang terus berganti nomor dengan awalan yang sama, sehingga pengguna sering bergantung pada penyaring reaktif atau aplikasi pihak ketiga. Aturan berbasis awalan nomor dapat memberi kontrol yang jauh lebih luas untuk membendung pola spam berulang. Meski begitu, APK teardown hanya mengungkap jejak kode yang sedang dieksplorasi dan tidak menjamin fitur itu pasti dirilis ke pengguna. Google belum mengonfirmasi fitur ini untuk Android 18, sehingga cakupan, mekanisme pencegah salah blokir, dan jadwal hadirnya masih belum diketahui."
+        },
+        "developer": {
+          "en": "An Android Authority APK teardown suggests Android 18 may introduce call blocking by area code or number prefix to help curb spam calls. Because this finding stems from an unofficial teardown rather than Android 18 Beta 1 documentation, there is no confirmed platform API, Telecom framework change, or default dialer requirement associated with it yet. In-progress code discovered inside APKs frequently shifts during development or stays gated behind internal flags, so developers building call-screening or dialer integrations should not assume prefix-blocking behavior will ship as described. Keep an eye on official Android 18 beta release notes and Telecom updates leading up to February 2027 Platform Stability to see whether Google formalizes pattern-based blocking rules.",
+          "id": "Sebuah APK teardown dari Android Authority mengisyaratkan Android 18 mungkin menghadirkan pemblokiran panggilan berdasarkan kode area atau awalan nomor untuk menekan spam. Karena temuan ini berasal dari teardown tidak resmi dan bukan dokumentasi Android 18 Beta 1, belum ada API platform, perubahan framework Telecom, atau syarat default dialer yang terkonfirmasi. Kode yang masih dikembangkan di dalam APK sering berubah di tengah jalan atau tetap terkunci di balik internal flags, sehingga developer aplikasi dialer maupun call-screening belum perlu berasumsi perilaku ini akan rilis sesuai temuan awal. Pantau catatan rilis beta Android 18 dan pembaruan Telecom resmi menjelang Platform Stability Februari 2027 untuk melihat apakah Google meresmikannya."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Users dealing with repeated spam calls rotating through the same area code or prefix.",
+          "Evaluating Android 18 call-blocking rumors while waiting for official confirmation in future betas."
+        ],
+        "id": [
+          "Pengguna yang sering menerima panggilan spam berulang dari kode area atau awalan nomor yang sama.",
+          "Memantau rumor pemblokiran panggilan Android 18 sambil menunggu konfirmasi resmi di beta berikutnya."
+        ]
+      },
+      "order": 100309,
+      "publishedAt": "2026-12-14"
     }
   ]
 }
