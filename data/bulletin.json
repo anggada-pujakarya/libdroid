@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-14T13:55:54+07:00",
-  "lastContentUpdatedWib": "2026-12-14T13:55:54+07:00",
+  "lastCheckedWib": "2026-12-15T08:30:18+07:00",
+  "lastContentUpdatedWib": "2026-12-15T08:30:18+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -42,16 +42,16 @@
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Historical QPR cadence places the next quarterly Pixel Drop and platform update around March 2027 following December's Beta 5.1.",
-          "id": "Pola rilis QPR sebelumnya menempatkan Pixel Drop dan pembaruan platform kuartalan berikutnya sekitar Maret 2027 setelah Beta 5.1 pada Desember."
+          "en": "Android 17 QPR3 Beta 5.1 rolled out on 11 Dec 2026; based on Google's quarterly cadence, stable is expected around March 2027.",
+          "id": "Android 17 QPR3 Beta 5.1 sudah meluncur pada 11 Des 2026; mengikuti siklus kuartalan Google, rilis stabil diperkirakan sekitar Maret 2027."
         }
       },
       {
         "id": "android-18-next-beta",
         "kind": "major",
         "title": {
-          "en": "Next Android 18 Beta",
-          "id": "Android 18 Beta berikutnya"
+          "en": "Next Android 18 Beta build",
+          "id": "Build Android 18 Beta berikutnya"
         },
         "window": {
           "en": "Around 18 Dec 2026 if the biweekly rhythm holds",
@@ -60,8 +60,8 @@
         "targetDate": "2026-12-18",
         "status": "cadence",
         "detail": {
-          "en": "Cadence projection based on Android 18 Beta 1 arriving 4 Dec 2026 and Google's biweekly beta rhythm.",
-          "id": "Proyeksi jadwal berdasarkan Android 18 Beta 1 yang rilis 4 Des 2026 dan ritme beta dua mingguan Google."
+          "en": "Following Android 18 Beta 1 on 4 Dec 2026, the next beta is projected around 18 Dec 2026 if the biweekly cadence holds.",
+          "id": "Menyusul Android 18 Beta 1 pada 4 Des 2026, beta berikutnya diproyeksikan sekitar 18 Des 2026 apabila ritme dua mingguan tetap berjalan."
         }
       },
       {
@@ -78,8 +78,8 @@
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Confirmed milestone window for finalizing Android 18 SDK/NDK APIs and app-facing behaviors, though the exact date is not yet set.",
-          "id": "Jendela milestone resmi untuk memfinalisasi API SDK/NDK dan perilaku aplikasi Android 18, meski tanggal pastinya belum ditetapkan."
+          "en": "Google targets February 2027 for Android 18 Platform Stability with final SDK and NDK APIs, though the exact day is not yet announced.",
+          "id": "Google menargetkan Februari 2027 untuk Platform Stability Android 18 dengan API SDK dan NDK final, meski tanggal pastinya belum diumumkan."
         }
       },
       {
@@ -91,39 +91,39 @@
         },
         "window": {
           "en": "Q2 2027, most likely June",
-          "id": "Q2 2027, kemungkinan besar Juni"
+          "id": "Kuartal II 2027, kemungkinan besar Juni"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Cadence expectation aligned with Android 17's June 2026 release window rather than a confirmed launch day.",
-          "id": "Perkiraan pola rilis yang sejajar dengan jendela rilis Android 17 pada Juni 2026, bukan tanggal rilis yang sudah dikonfirmasi."
+          "en": "Based on Android's recent major-release cadence, Android 18 stable is projected for Q2 2027, most likely in June.",
+          "id": "Berdasarkan ritme rilis utama Android terbaru, versi stabil Android 18 diproyeksikan hadir pada kuartal II 2027, kemungkinan besar Juni."
         }
       },
       {
         "id": "rumor-app-lock",
         "kind": "major",
         "title": {
-          "en": "Rumor: Individual app lock",
-          "id": "Rumor: Kunci aplikasi individual"
+          "en": "Individual app lock",
+          "id": "Kunci aplikasi individual"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
-          "id": "Terlihat di build Canary · waktu rilis belum diketahui"
+          "id": "Ditemukan di build Canary · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced native app lock feature previously spotted in Canary builds; no official release window.",
-          "id": "Fitur kunci aplikasi bawaan yang belum diumumkan, sebelumnya terlihat di build Canary; belum ada jadwal rilis resmi."
+          "en": "Native individual app lock was spotted in Canary builds; it is not in stable yet and its release timing remains unknown.",
+          "id": "Fitur kunci aplikasi individual bawaan ditemukan di build Canary; belum hadir di versi stabil dan waktu rilisnya belum diketahui."
         }
       },
       {
         "id": "rumor-qi-revocation",
         "kind": "major",
         "title": {
-          "en": "Rumor: Throttling revoked Qi chargers",
-          "id": "Rumor: Pembatasan daya charger Qi yang dicabut sertifikasinya"
+          "en": "Throttling for revoked Qi chargers",
+          "id": "Pembatasan daya charger Qi yang dicabut sertifikasinya"
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
@@ -132,62 +132,116 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unofficial firmware finding in Android 18 Beta 1; Google has not announced if or when throttling will activate.",
-          "id": "Temuan firmware tidak resmi di Android 18 Beta 1; Google belum mengumumkan apakah atau kapan pembatasan ini akan aktif."
+          "en": "Android 18 Beta 1 Pixel firmware includes preparations to throttle revoked Qi chargers, though enforcement timing is unconfirmed.",
+          "id": "Firmware Pixel Android 18 Beta 1 memuat persiapan untuk membatasi daya charger Qi yang dicabut sertifikasinya, namun waktu penerapannya belum pasti."
         }
       },
       {
         "id": "rumor-wireless-charging-hal",
         "kind": "major",
         "title": {
-          "en": "Rumor: Standard wireless charging HAL",
-          "id": "Rumor: HAL pengisian nirkabel standar"
+          "en": "Standard wireless charging HAL",
+          "id": "HAL pengisian daya nirkabel standar"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
-          "id": "Terlihat di APK teardown Android 18 Beta 1 · waktu rilis belum diketahui"
+          "id": "Ditemukan di APK teardown Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Early teardown clue pointing toward a standardized wireless charging HAL; unconfirmed by Google.",
-          "id": "Petunjuk awal dari teardown yang mengarah pada HAL pengisian nirkabel terstandar; belum dikonfirmasi Google."
+          "en": "An APK teardown of Android 18 Beta 1 hinted at a standardized wireless charging HAL; official confirmation and timing are unavailable.",
+          "id": "APK teardown Android 18 Beta 1 mengisyaratkan hadirnya HAL pengisian nirkabel standar; konfirmasi resmi dan jadwalnya belum tersedia."
         }
       },
       {
         "id": "rumor-av2-codec",
         "kind": "major",
         "title": {
-          "en": "Rumor: AV2 video codec groundwork",
-          "id": "Rumor: Fondasi codec video AV2"
+          "en": "Early AV2 video codec groundwork",
+          "id": "Fondasi awal dukungan codec video AV2"
         },
         "window": {
           "en": "Groundwork spotted in Android 18 Beta 1 · official timing unknown",
-          "id": "Fondasi terlihat di Android 18 Beta 1 · jadwal resmi belum diketahui"
+          "id": "Fondasi ditemukan di Android 18 Beta 1 · jadwal resmi belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android Authority reports early AV2 video support preparation in Android 18 Beta 1; unannounced by Google.",
-          "id": "Android Authority melaporkan persiapan awal dukungan video AV2 di Android 18 Beta 1; belum diumumkan oleh Google."
+          "en": "Early groundwork for AV2 video support appeared in Android 18 Beta 1, with no official rollout schedule announced.",
+          "id": "Fondasi awal untuk dukungan video AV2 terlihat di Android 18 Beta 1, tanpa jadwal peluncuran resmi."
         }
       },
       {
         "id": "rumor-prefix-call-blocking",
         "kind": "major",
         "title": {
-          "en": "Rumor: Block calls by area code or prefix",
-          "id": "Rumor: Blokir panggilan per kode area atau awalan nomor"
+          "en": "Call blocking by area code or prefix",
+          "id": "Pemblokiran panggilan berdasarkan kode area atau awalan nomor"
         },
         "window": {
           "en": "Spotted in APK teardown for Android 18 · timing unknown",
-          "id": "Terlihat di APK teardown untuk Android 18 · waktu rilis belum diketahui"
+          "id": "Ditemukan di APK teardown Android 18 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android Authority APK teardown hints at area code or prefix call blocking for Android 18; unconfirmed and may change.",
-          "id": "APK teardown dari Android Authority mengisyaratkan blokir panggilan per kode area atau awalan nomor untuk Android 18; belum terkonfirmasi dan bisa berubah."
+          "en": "An Android 18 teardown hinted at blocking incoming calls by area code or prefix; release timing remains unconfirmed.",
+          "id": "Hasil teardown Android 18 mengisyaratkan fitur pemblokiran panggilan berdasarkan kode area atau prefiks; jadwal rilisnya belum terkonfirmasi."
+        }
+      },
+      {
+        "id": "rumor-screen-recording-audio-tracks",
+        "kind": "major",
+        "title": {
+          "en": "Separate voice and device audio in screen recordings",
+          "id": "Pemisahan suara mikrofon dan audio perangkat di perekam layar"
+        },
+        "window": {
+          "en": "Working via APK teardown in Android 18 Beta 1 · timing unknown",
+          "id": "Diaktifkan lewat APK teardown di Android 18 Beta 1 · jadwal belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "An unannounced feature activated via teardown in Android 18 Beta 1 splits microphone voice from device audio during screen recordings.",
+          "id": "Fitur belum resmi yang diaktifkan lewat teardown di Android 18 Beta 1 memisahkan suara mikrofon dari audio perangkat saat rekam layar."
+        }
+      },
+      {
+        "id": "rumor-approximate-location-ui",
+        "kind": "major",
+        "title": {
+          "en": "Stricter approximate-location switch",
+          "id": "Sakelar pembatasan lokasi perkiraan lebih ketat"
+        },
+        "window": {
+          "en": "Hidden switch spotted in Android 18 Beta 1 teardown · timing unknown",
+          "id": "Sakelar tersembunyi ditemukan di teardown Android 18 Beta 1 · jadwal belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Alongside clearer Settings copy for approximate-location apps in Android 18 Beta 1, a teardown found an unannounced hidden switch to tighten limits further.",
+          "id": "Selain teks Setelan yang lebih jelas untuk aplikasi lokasi perkiraan di Android 18 Beta 1, teardown menemukan sakelar tersembunyi untuk memperketat batasan."
+        }
+      },
+      {
+        "id": "rumor-quantum-resistant-encryption",
+        "kind": "major",
+        "title": {
+          "en": "Default quantum-resistant app connection encryption",
+          "id": "Enkripsi koneksi aplikasi tahan kuantum secara bawaan"
+        },
+        "window": {
+          "en": "Spotted in Android 18 Beta 1 code teardown · unannounced",
+          "id": "Ditemukan di teardown kode Android 18 Beta 1 · belum diumumkan resmi"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Android 18 Beta 1 code turns on quantum-resistant encryption for app connections by default, though Google has not formally announced the change.",
+          "id": "Kode Android 18 Beta 1 mengaktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi aplikasi, namun Google belum mengumumkannya secara resmi."
         }
       }
     ]
@@ -3901,6 +3955,168 @@
       },
       "order": 100309,
       "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "auto-a18-screen-recording-audio-tracks",
+      "versionId": "android-18-beta1",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/06/android-17-screen-recording-new-ui-scaled.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-beta-1-audio-tracks-screen-recordings-apk-teardown-3746323/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 Beta 1 teardown shows separate voice and device audio tracks in screen recordings",
+        "id": "Teardown Android 18 Beta 1 temukan pemisahan track suara mikrofon dan audio perangkat saat rekam layar"
+      },
+      "summary": {
+        "en": "An APK teardown of Android 18 Beta 1 enabled an unannounced capability that separates your microphone voice from internal device audio during screen recording.",
+        "id": "Hasil APK teardown di Android 18 Beta 1 berhasil mengaktifkan fitur tersembunyi yang memisahkan rekaman suara mikrofon kamu dari audio internal perangkat."
+      },
+      "pointers": {
+        "en": [
+          "Discovered via an APK teardown in Android 18 Beta 1 and not officially announced by Google.",
+          "Android Authority got the unannounced feature working on a Beta 1 build.",
+          "Separating microphone voice from device audio gives creators greater editing flexibility after recording."
+        ],
+        "id": [
+          "Ditemukan lewat APK teardown di Android 18 Beta 1 dan belum diumumkan secara resmi oleh Google.",
+          "Android Authority berhasil mengaktifkan fitur belum resmi ini pada build Beta 1.",
+          "Pemisahan suara mikrofon dan audio perangkat memberi keleluasaan lebih bagi kreator saat proses penyuntingan."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Right now, when you record your phone screen while talking over a game or tutorial, your voice and the phone's sound get baked together into one single audio track. If the game music turns out too loud, you cannot lower it later without also making your own voice quieter. According to an APK teardown of Android 18 Beta 1, Google is testing a hidden feature that keeps your microphone voice and the device's internal sound separate. Think of it like recording a singer and a band on two different tracks instead of one. Because this comes from an unannounced teardown rather than an official release note, there is no guarantee when or whether it will ship to everyone.",
+          "id": "Saat ini, kalau kamu merekam layar HP sambil berbicara untuk membuat tutorial atau konten game, suara kamu dan suara dari HP langsung tercampur menjadi satu jalur audio. Akibatnya, kalau musik game terlalu keras, kamu tidak bisa mengecilkannya saat mengedit tanpa ikut mengecilkan suara kamu sendiri. Berdasarkan temuan APK teardown di Android 18 Beta 1, Google sedang menguji fitur tersembunyi yang memisahkan suara mikrofon kamu dari audio internal perangkat. Bayangkan seperti merekam vokal penyanyi dan suara musik di dua jalur terpisah. Karena temuan ini berasal dari fitur tersembunyi yang belum diumumkan resmi, belum ada kepastian kapan fitur ini bakal dirilis untuk semua pengguna."
+        },
+        "enthusiast": {
+          "en": "Android Authority uncovered and activated an unannounced screen-recording improvement inside Android 18 Beta 1 via an APK teardown. Rather than flattening microphone input and internal system audio into a single mixed stream, the hidden capability separates the user's voice from device audio. For mobile creators, gameplay recorders, and bug-report filers, isolated audio channels remove one of Android's longest-standing built-in recorder compromises, allowing post-recording volume balancing, noise cleanup, or muting without external capture cards or third-party recorders. Since this was surfaced through a teardown and manually triggered in Beta 1, it remains an unconfirmed work in progress that Google could still refine, rename, or hold back before Android 18 reaches stable.",
+          "id": "Android Authority menemukan dan berhasil mengaktifkan peningkatan perekam layar yang belum diumumkan di dalam Android 18 Beta 1 melalui APK teardown. Alih-alih menggabungkan input mikrofon dan audio sistem internal menjadi satu aliran suara, fitur tersembunyi ini memisahkan suara pengguna dari audio perangkat. Bagi kreator konten mobile maupun pembuat laporan bug, pemisahan kanal audio ini menghilangkan keterbatasan lama perekam layar bawaan Android sehingga penyeimbangan volume, pembersihan noise, atau pemotongan suara bisa dilakukan saat penyuntingan tanpa aplikasi pihak ketiga. Karena temuan ini berasal dari teardown dan harus diaktifkan manual di Beta 1, statusnya masih rumor awal yang bisa saja diubah atau ditunda Google sebelum Android 18 stabil."
+        },
+        "developer": {
+          "en": "An APK teardown of Android 18 Beta 1 indicates Google is experimenting with multi-track audio separation in the system screen recorder, splitting microphone capture from internal device playback audio. Although Android Authority demonstrated the behaviour working on Beta 1, no public developer documentation or official release notes accompany it yet, so it should be treated as an unconfirmed platform rumour. If shipped, the change primarily affects the system recorder's output container rather than third-party capture apps, though apps that consume user-submitted screen recordings—such as video editors, messaging clients, and bug-reporting tools—should verify their media demuxers and transcoders handle multiple audio tracks gracefully without dropping voice or playback streams.",
+          "id": "Hasil APK teardown pada Android 18 Beta 1 mengindikasikan Google tengah menguji pemisahan multi-track audio pada perekam layar sistem, dengan memisahkan tangkapan mikrofon dari audio playback internal perangkat. Meski Android Authority berhasil mendemonstrasikan fitur ini berjalan di Beta 1, belum ada dokumentasi developer resmi maupun catatan rilisnya sehingga statusnya masih sebatas rumor. Jika kelak dirilis, perubahan ini utamanya berdampak pada container hasil rekaman perekam layar sistem. Namun, developer aplikasi video editor, perpesanan, atau pelaporan bug yang memproses file rekaman layar pengguna perlu memastikan pipeline demuxer dan transcoder mereka mampu membaca multiple audio tracks secara benar tanpa menghilangkan salah satu aliran audio."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "A mobile gaming creator records commentary over loud gameplay and lowers the game audio track in an editor without muffling their voice.",
+          "Someone records an app walkthrough and mutes an unexpected notification ping from the device audio track afterward."
+        ],
+        "id": [
+          "Kreator game mobile merekam komentar di atas audio game yang keras, lalu mengecilkan track audio game saat mengedit tanpa meredam suaranya sendiri.",
+          "Pengguna merekam panduan aplikasi dan memotong bunyi notifikasi tak terduga dari track audio perangkat setelah rekaman selesai."
+        ]
+      },
+      "order": 100310,
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "auto-a18-approximate-location-clarity",
+      "versionId": "android-18-beta1",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2023/03/Google-Maps-GPS-Nagivation-stock-photo.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-beta-1-approximate-location-apps-apk-teardown-3746196/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 Beta 1 clarifies approximate-location apps in Settings and hides a stricter switch",
+        "id": "Android 18 Beta 1 perjelas label aplikasi lokasi perkiraan di Setelan dan sembunyikan sakelar tambahan"
+      },
+      "summary": {
+        "en": "Android 18 Beta 1 adds a Settings line highlighting apps that only request approximate location, while an APK teardown spotted a hidden switch that could restrict access further.",
+        "id": "Android 18 Beta 1 menampilkan keterangan baru di Setelan bagi aplikasi yang hanya meminta lokasi perkiraan, sementara teardown menemukan sakelar tersembunyi untuk kontrol lebih lanjut."
+      },
+      "pointers": {
+        "en": [
+          "A new line in Android 18 Beta 1 Settings points out apps that only ask for approximate location.",
+          "An APK teardown also uncovered an unannounced hidden switch that could push approximate-location limits further.",
+          "The Settings notice helps users immediately tell which apps never receive pinpoint GPS coordinates."
+        ],
+        "id": [
+          "Baris keterangan baru di Setelan Android 18 Beta 1 menunjukkan aplikasi yang hanya meminta lokasi perkiraan.",
+          "APK teardown juga menemukan sakelar tersembunyi yang belum diumumkan untuk memperketat pembatasan lokasi perkiraan.",
+          "Keterangan di Setelan membantu pengguna langsung mengetahui aplikasi mana yang tidak pernah menerima koordinat presisi."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Many apps like weather tools only need to know your general city or neighbourhood, not the exact house you are standing in. In Android 18 Beta 1, Settings adds a clearer line that points out when an app only asks for your approximate location, so you do not have to guess whether it is tracking your exact spot. Alongside that visible tweak, an APK teardown found a hidden toggle that could let you tighten approximate location rules even more. Think of it like a badge telling you a delivery driver only has your postal code instead of your street address. Because that extra toggle is still hidden and unannounced, it remains a rumour for now.",
+          "id": "Banyak aplikasi seperti prakiraan cuaca sebenarnya cukup tahu area kota kamu saja, bukan titik rumah kamu secara persis. Di Android 18 Beta 1, menu Setelan menambahkan baris keterangan yang lebih jelas untuk menandai aplikasi yang memang hanya meminta lokasi perkiraan, jadi kamu tidak perlu menebak-nebak apakah aplikasi tersebut melacak posisi akuratmu. Selain tampilan baru itu, sebuah APK teardown juga menemukan sakelar tersembunyi yang berpotensi memperketat aturan lokasi perkiraan lebih jauh. Anggap saja seperti label yang memastikan kurir hanya tahu kode pos kamu, bukan alamat lengkapmu. Karena sakelar tambahannya masih tersembunyi dan belum diumumkan resmi, bagian itu masih berstatus rumor."
+        },
+        "enthusiast": {
+          "en": "Location privacy visibility gets a practical polish in Android 18 Beta 1 alongside an intriguing teardown discovery. Inside Settings, Android 18 Beta 1 explicitly calls out apps that only request approximate location, helping users audit permission behaviour without digging into complex toggles. More notably, Android Authority's APK teardown surfaced an inactive, unannounced switch designed to take approximate-location restrictions even further, though exact activation plans and final behaviour remain undisclosed. Together, the visible Settings copy and the hidden flag suggest Google wants users to understand coarse-versus-precise boundaries at a glance while exploring stronger privacy defaults for future Android 18 builds or QPR updates, even if the hidden switch is not guaranteed to ship.",
+          "id": "Kejelasan privasi lokasi mendapat polesan praktis di Android 18 Beta 1 sekaligus temuan menarik dari hasil teardown. Di dalam Setelan, Android 18 Beta 1 kini menandai secara eksplisit aplikasi yang hanya meminta lokasi perkiraan sehingga pengguna lebih mudah mengaudit izin tanpa bingung. Lebih jauh lagi, APK teardown dari Android Authority mendapati sakelar tersembunyi yang belum diumumkan dan dirancang untuk membawa pembatasan lokasi perkiraan selangkah lebih ketat, meski jadwal rilis maupun detail finalnya belum diketahui. Kombinasi keterangan Setelan yang sudah tampak dan sakelar tersembunyi ini menunjukkan fokus Google mempertegas batas antara lokasi kasar dan presisi, walaupun fitur tersembunyinya belum tentu hadir di versi final."
+        },
+        "developer": {
+          "en": "In Android 18 Beta 1, the system Settings UI surfaces a dedicated line clarifying when an app requests only approximate location rather than precise coordinates, while an APK teardown revealed an unannounced hidden switch intended to extend approximate-location controls further. Because the hidden switch is unconfirmed and undocumented, it must be treated as a rumour until Google publishes official API or behaviour changes. Even from the visible Settings update alone, developers should expect users to scrutinize permission prompts and Settings summaries more closely: apps that truly only need city- or region-level positioning should avoid requesting precise location unnecessarily, ensuring their Settings disclosure aligns with user expectations.",
+          "id": "Di Android 18 Beta 1, antarmuka Setelan sistem menampilkan baris keterangan baru yang menegaskan bahwa suatu aplikasi hanya meminta lokasi perkiraan, bukan koordinat presisi. Sementara itu, hasil APK teardown menemukan sakelar tersembunyi yang belum diumumkan untuk memperluas kontrol lokasi perkiraan lebih jauh. Karena sakelar tersebut belum dikonfirmasi maupun didokumentasikan secara resmi, kehadirannya tetap harus dianggap rumor. Meski demikian, dari pembaruan teks Setelan yang sudah terlihat di Beta 1, developer sebaiknya meninjau kembali kebutuhan izin lokasi: aplikasi yang cukup memakai posisi tingkat kota atau wilayah tidak perlu meminta lokasi presisi agar tampilan di Setelan tetap selaras dengan ekspektasi privasi pengguna."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "A user checks app permissions in Settings and sees immediately that a weather app only asks for approximate location.",
+          "Privacy-conscious testers spot how Android 18 could pair clearer permission labels with stricter hidden location controls."
+        ],
+        "id": [
+          "Pengguna memeriksa izin aplikasi di Setelan dan langsung melihat bahwa aplikasi cuaca hanya meminta lokasi perkiraan.",
+          "Pengguna yang peduli privasi melihat bagaimana Android 18 dapat memadukan label izin yang lebih jelas dengan opsi kontrol lokasi yang lebih ketat."
+        ]
+      },
+      "order": 100311,
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "auto-a18-quantum-resistant-encryption",
+      "versionId": "android-18-beta1",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-pixel-10-pro-obsidian-in-hand-display-lockscreen.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-beta-1-quantum-resistant-encryption-apps-apk-teardown-3746149/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 Beta 1 code enables quantum-resistant app encryption by default",
+        "id": "Kode Android 18 Beta 1 aktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi aplikasi"
+      },
+      "summary": {
+        "en": "Code inspected in Android 18 Beta 1 turns on quantum-resistant encryption by default for app network connections, aiming to guard traffic against future quantum threats automatically.",
+        "id": "Pemeriksaan kode di Android 18 Beta 1 memperlihatkan enkripsi tahan komputasi kuantum aktif secara bawaan untuk koneksi aplikasi tanpa perlu campur tangan developer."
+      },
+      "pointers": {
+        "en": [
+          "Spotted via code inspection and APK teardown in Android 18 Beta 1; not officially announced by Google.",
+          "Enables quantum-resistant encryption by default for secure app connections.",
+          "Designed to shield app connections from future quantum attacks without developers changing their code."
+        ],
+        "id": [
+          "Ditemukan melalui inspeksi kode dan APK teardown di Android 18 Beta 1, serta belum diumumkan resmi oleh Google.",
+          "Mengaktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi aman aplikasi.",
+          "Dirancang untuk melindungi koneksi aplikasi dari ancaman serangan kuantum di masa depan tanpa mengharuskan developer mengubah kode."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Whenever your apps send passwords, messages, or bank details online, they scramble that data so outsiders cannot read it. Today's scrambling works great against normal computers, but future quantum computers could eventually crack older locks—even on traffic someone recorded today and saved for later. Code spotted in an Android 18 Beta 1 teardown shows Google turning on quantum-resistant encryption for app connections by default. Think of it like upgrading the padlock on your front door automatically before burglars even invent better lockpicks. Because this discovery comes from Beta 1 code analysis rather than an official announcement, Google has not yet confirmed the final rollout details.",
+          "id": "Setiap kali aplikasi di HP kamu mengirim kata sandi, pesan, atau data perbankan lewat internet, data itu diacak agar tidak bisa dibaca pihak luar. Teknik pengacakan saat ini memang kuat terhadap komputer biasa, tetapi komputer kuantum di masa depan berpotensi membobol kunci lama, termasuk data yang disadap hari ini lalu disimpan untuk dibuka nanti. Kode yang ditemukan lewat teardown Android 18 Beta 1 menunjukkan Google mengaktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi aplikasi. Bayangkan seperti mengganti gembok rumah kamu secara otomatis ke model lebih kuat sebelum pencuri punya alat pembobol baru. Karena ini temuan inspeksi kode yang belum diumumkan resmi, detail peluncuran finalnya masih berstatus rumor."
+        },
+        "enthusiast": {
+          "en": "A code teardown of Android 18 Beta 1 revealed that Android is enabling quantum-resistant encryption by default for app network connections. Instead of waiting for individual app makers to opt in, the platform-level change looks set to upgrade secure connections automatically, helping protect data in transit against future quantum-computing decryption—including harvest-now, decrypt-later threats. For everyday users and security-focused enthusiasts, the biggest appeal is zero-effort adoption across apps that rely on Android's standard networking stack. Still, because Google has not formally announced or documented this change in Android 18 Beta 1 release notes, it remains an unconfirmed teardown finding whose exact scope could evolve before stable release.",
+          "id": "Temuan inspeksi kode pada Android 18 Beta 1 mengungkap bahwa Android mulai mengaktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi jaringan aplikasi. Alih-alih menunggu tiap pembuat aplikasi mengaktifkannya satu per satu, perubahan di level platform ini tampak dirancang untuk meningkatkan keamanan koneksi secara otomatis terhadap ancaman dekripsi kuantum di masa depan. Bagi pengguna yang peduli keamanan, keunggulan utamanya adalah adopsi tanpa perlu langkah tambahan selama aplikasi memakai jalur jaringan standar Android. Meski demikian, karena Google belum mengumumkannya secara resmi dalam catatan rilis Android 18 Beta 1, temuan ini masih berstatus rumor dan cakupannya bisa saja berubah sebelum rilis stabil."
+        },
+        "developer": {
+          "en": "Code discovered during an APK teardown of Android 18 Beta 1 indicates the platform enables quantum-resistant encryption by default for app network connections without requiring developers to modify their code. Because this behaviour surfaced through Beta 1 code inspection rather than official Android 18 documentation, it should currently be treated as an unconfirmed platform rumour. Even so, the implication for developers using Android's standard network stack is clear: stronger post-quantum protection could roll out transparently across apps, while teams running custom TLS stacks, strict middleboxes, or legacy server endpoints should test early on Android 18 Beta builds to ensure handshakes and packet sizes remain compatible.",
+          "id": "Kode yang ditemukan lewat APK teardown pada Android 18 Beta 1 mengindikasikan bahwa platform ini mengaktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi jaringan aplikasi tanpa mengharuskan developer mengubah kode. Karena temuan ini berasal dari penelusuran kode Beta 1 dan bukan dokumentasi resmi Android 18, statusnya saat ini masih rumor. Namun, dampaknya cukup jelas: aplikasi yang mengandalkan standard network stack Android dapat memperoleh perlindungan ekstra secara transparan, sementara tim yang memakai custom TLS stack, middlebox ketat, atau server lawas perlu menguji kompatibilitas handshake dan ukuran paket lebih awal di build beta."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "An everyday app sends encrypted login or payment traffic over public Wi-Fi with stronger protection against future decryption.",
+          "Developers testing Android 18 Beta 1 verify their backend servers handle updated default connection encryption cleanly."
+        ],
+        "id": [
+          "Aplikasi harian mengirim data login atau transaksi terenkripsi di jaringan Wi-Fi publik dengan perlindungan lebih kuat terhadap ancaman dekripsi masa depan.",
+          "Developer yang menguji Android 18 Beta 1 memastikan server backend mereka kompatibel dengan enkripsi koneksi bawaan terbaru."
+        ]
+      },
+      "order": 100312,
+      "publishedAt": "2026-12-15"
     }
   ]
 }
