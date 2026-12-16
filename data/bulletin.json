@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-15T13:28:47+07:00",
-  "lastContentUpdatedWib": "2026-12-15T08:30:18+07:00",
+  "lastCheckedWib": "2026-12-16T08:05:00+07:00",
+  "lastContentUpdatedWib": "2026-12-16T08:05:00+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -32,26 +32,26 @@
         "id": "next-qpr",
         "kind": "qpr",
         "title": {
-          "en": "Android 17 QPR3 stable",
-          "id": "Android 17 QPR3 stabil"
+          "en": "Android 17 QPR3",
+          "id": "Android 17 QPR3"
         },
         "window": {
           "en": "Beta 5.1 out 11 Dec 2026 · stable expected around March 2027",
-          "id": "Beta 5.1 rilis 11 Des 2026 · versi stabil diperkirakan sekitar Maret 2027"
+          "id": "Beta 5.1 rilis 11 Des 2026 · stabil diperkirakan sekitar Maret 2027"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Android 17 QPR3 Beta 5.1 rolled out on 11 Dec 2026; based on Google's quarterly cadence, stable is expected around March 2027.",
-          "id": "Android 17 QPR3 Beta 5.1 sudah meluncur pada 11 Des 2026; mengikuti siklus kuartalan Google, rilis stabil diperkirakan sekitar Maret 2027."
+          "en": "Quarterly Platform Release 3 for Android 17 is currently in Beta 5.1 with stability fixes; stable rollout follows historical quarterly cadence.",
+          "id": "Quarterly Platform Release 3 untuk Android 17 saat ini berada di Beta 5.1 dengan perbaikan stabilitas; rilis stabil mengikuti pola kuartalan."
         }
       },
       {
         "id": "android-18-next-beta",
         "kind": "major",
         "title": {
-          "en": "Next Android 18 Beta build",
-          "id": "Build Android 18 Beta berikutnya"
+          "en": "Android 18 next beta",
+          "id": "Beta berikutnya Android 18"
         },
         "window": {
           "en": "Around 18 Dec 2026 if the biweekly rhythm holds",
@@ -60,8 +60,8 @@
         "targetDate": "2026-12-18",
         "status": "cadence",
         "detail": {
-          "en": "Following Android 18 Beta 1 on 4 Dec 2026, the next beta is projected around 18 Dec 2026 if the biweekly cadence holds.",
-          "id": "Menyusul Android 18 Beta 1 pada 4 Des 2026, beta berikutnya diproyeksikan sekitar 18 Des 2026 apabila ritme dua mingguan tetap berjalan."
+          "en": "Projected from Android 18 Beta 1's 4 Dec 2026 release and biweekly cadence; meanwhile, Canary 2612 factory images have also appeared on Google's servers.",
+          "id": "Diproyeksikan dari rilis Android 18 Beta 1 pada 4 Des 2026 dan ritme dua mingguan; sementara itu, factory image Canary 2612 juga mulai muncul di server Google."
         }
       },
       {
@@ -78,8 +78,8 @@
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Google targets February 2027 for Android 18 Platform Stability with final SDK and NDK APIs, though the exact day is not yet announced.",
-          "id": "Google menargetkan Februari 2027 untuk Platform Stability Android 18 dengan API SDK dan NDK final, meski tanggal pastinya belum diumumkan."
+          "en": "Official milestone when Android 18 finalizes SDK/NDK APIs and app-facing behaviors for developer compatibility testing.",
+          "id": "Tonggak resmi saat Android 18 memfinalkan API SDK/NDK dan perilaku aplikasi untuk uji kompatibilitas developer."
         }
       },
       {
@@ -91,13 +91,13 @@
         },
         "window": {
           "en": "Q2 2027, most likely June",
-          "id": "Kuartal II 2027, kemungkinan besar Juni"
+          "id": "Q2 2027, kemungkinan besar Juni"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Based on Android's recent major-release cadence, Android 18 stable is projected for Q2 2027, most likely in June.",
-          "id": "Berdasarkan ritme rilis utama Android terbaru, versi stabil Android 18 diproyeksikan hadir pada kuartal II 2027, kemungkinan besar Juni."
+          "en": "Expected major stable launch window based on recent Android release cadence following Android 17's June 2026 release.",
+          "id": "Perkiraan jendela rilis stabil utama berdasarkan pola rilis Android terkini setelah Android 17 rilis pada Juni 2026."
         }
       },
       {
@@ -109,20 +109,20 @@
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
-          "id": "Ditemukan di build Canary · jadwal belum diketahui"
+          "id": "Terlihat di build Canary · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Native individual app lock was spotted in Canary builds; it is not in stable yet and its release timing remains unknown.",
-          "id": "Fitur kunci aplikasi individual bawaan ditemukan di build Canary; belum hadir di versi stabil dan waktu rilisnya belum diketahui."
+          "en": "Unannounced native app-locking feature spotted in Canary builds and not yet present in stable releases.",
+          "id": "Fitur penguncian aplikasi bawaan yang belum diumumkan, terlihat di build Canary dan belum hadir di rilis stabil."
         }
       },
       {
         "id": "rumor-qi-revocation",
         "kind": "major",
         "title": {
-          "en": "Throttling for revoked Qi chargers",
+          "en": "Revoked Qi charger throttling",
           "id": "Pembatasan daya charger Qi yang dicabut sertifikasinya"
         },
         "window": {
@@ -132,8 +132,8 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android 18 Beta 1 Pixel firmware includes preparations to throttle revoked Qi chargers, though enforcement timing is unconfirmed.",
-          "id": "Firmware Pixel Android 18 Beta 1 memuat persiapan untuk membatasi daya charger Qi yang dicabut sertifikasinya, namun waktu penerapannya belum pasti."
+          "en": "Firmware in Android 18 Beta 1 prepares mechanisms to throttle revoked Qi wireless chargers.",
+          "id": "Firmware di Android 18 Beta 1 menyiapkan mekanisme untuk membatasi daya charger nirkabel Qi yang sertifikasinya dicabut."
         }
       },
       {
@@ -145,103 +145,121 @@
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
-          "id": "Ditemukan di APK teardown Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Terlihat di teardown APK Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "An APK teardown of Android 18 Beta 1 hinted at a standardized wireless charging HAL; official confirmation and timing are unavailable.",
-          "id": "APK teardown Android 18 Beta 1 mengisyaratkan hadirnya HAL pengisian nirkabel standar; konfirmasi resmi dan jadwalnya belum tersedia."
+          "en": "APK teardown hints at a standardized wireless charging Hardware Abstraction Layer in Android 18 Beta 1.",
+          "id": "Teardown APK mengisyaratkan hadirnya Hardware Abstraction Layer pengisian daya nirkabel standar di Android 18 Beta 1."
         }
       },
       {
         "id": "rumor-av2-codec",
         "kind": "major",
         "title": {
-          "en": "Early AV2 video codec groundwork",
-          "id": "Fondasi awal dukungan codec video AV2"
+          "en": "AV2 video codec groundwork",
+          "id": "Fondasi codec video AV2"
         },
         "window": {
           "en": "Groundwork spotted in Android 18 Beta 1 · official timing unknown",
-          "id": "Fondasi ditemukan di Android 18 Beta 1 · jadwal resmi belum diketahui"
+          "id": "Fondasi terlihat di Android 18 Beta 1 · jadwal resmi belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Early groundwork for AV2 video support appeared in Android 18 Beta 1, with no official rollout schedule announced.",
-          "id": "Fondasi awal untuk dukungan video AV2 terlihat di Android 18 Beta 1, tanpa jadwal peluncuran resmi."
+          "en": "Early groundwork for AV2 video codec support spotted in Android 18 Beta 1 without official rollout details.",
+          "id": "Fondasi awal dukungan codec video AV2 ditemukan di Android 18 Beta 1 tanpa rincian jadwal rilis resmi."
         }
       },
       {
         "id": "rumor-prefix-call-blocking",
         "kind": "major",
         "title": {
-          "en": "Call blocking by area code or prefix",
-          "id": "Pemblokiran panggilan berdasarkan kode area atau awalan nomor"
+          "en": "Area code and prefix call blocking",
+          "id": "Blokir panggilan berdasarkan kode area atau awalan nomor"
         },
         "window": {
           "en": "Spotted in APK teardown for Android 18 · timing unknown",
-          "id": "Ditemukan di APK teardown Android 18 · jadwal belum diketahui"
+          "id": "Terlihat di teardown APK Android 18 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "An Android 18 teardown hinted at blocking incoming calls by area code or prefix; release timing remains unconfirmed.",
-          "id": "Hasil teardown Android 18 mengisyaratkan fitur pemblokiran panggilan berdasarkan kode area atau prefiks; jadwal rilisnya belum terkonfirmasi."
+          "en": "Teardown code points toward blocking calls by area code or prefix, though Google has not announced it.",
+          "id": "Kode hasil teardown mengarah pada pemblokiran panggilan berdasarkan kode area atau awalan nomor, namun belum diumumkan Google."
         }
       },
       {
         "id": "rumor-screen-recording-audio-tracks",
         "kind": "major",
         "title": {
-          "en": "Separate voice and device audio in screen recordings",
-          "id": "Pemisahan suara mikrofon dan audio perangkat di perekam layar"
+          "en": "Separate audio tracks in screen recordings",
+          "id": "Trek audio terpisah pada rekaman layar"
         },
         "window": {
           "en": "Working via APK teardown in Android 18 Beta 1 · timing unknown",
-          "id": "Diaktifkan lewat APK teardown di Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Terlihat di teardown APK Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "An unannounced feature activated via teardown in Android 18 Beta 1 splits microphone voice from device audio during screen recordings.",
-          "id": "Fitur belum resmi yang diaktifkan lewat teardown di Android 18 Beta 1 memisahkan suara mikrofon dari audio perangkat saat rekam layar."
+          "en": "Hidden code in Android 18 Beta 1 separates voice and device audio tracks during screen recordings.",
+          "id": "Kode tersembunyi di Android 18 Beta 1 memisahkan trek audio suara dan perangkat saat merekam layar."
         }
       },
       {
         "id": "rumor-approximate-location-ui",
         "kind": "major",
         "title": {
-          "en": "Stricter approximate-location switch",
-          "id": "Sakelar pembatasan lokasi perkiraan lebih ketat"
+          "en": "Stricter approximate-location Settings switch",
+          "id": "Sakelar lokasi perkiraan lebih ketat di Setelan"
         },
         "window": {
           "en": "Hidden switch spotted in Android 18 Beta 1 teardown · timing unknown",
-          "id": "Sakelar tersembunyi ditemukan di teardown Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Sakelar tersembunyi terlihat di teardown Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Alongside clearer Settings copy for approximate-location apps in Android 18 Beta 1, a teardown found an unannounced hidden switch to tighten limits further.",
-          "id": "Selain teks Setelan yang lebih jelas untuk aplikasi lokasi perkiraan di Android 18 Beta 1, teardown menemukan sakelar tersembunyi untuk memperketat batasan."
+          "en": "Android 18 Beta 1 clarifies approximate-location apps in Settings and includes a hidden stricter toggle in teardown code.",
+          "id": "Android 18 Beta 1 memperjelas daftar aplikasi lokasi perkiraan di Setelan dan menyimpan sakelar lebih ketat dalam kode teardown."
         }
       },
       {
         "id": "rumor-quantum-resistant-encryption",
         "kind": "major",
         "title": {
-          "en": "Default quantum-resistant app connection encryption",
-          "id": "Enkripsi koneksi aplikasi tahan kuantum secara bawaan"
+          "en": "Quantum-resistant app encryption",
+          "id": "Enkripsi aplikasi tahan komputasi kuantum"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 code teardown · unannounced",
-          "id": "Ditemukan di teardown kode Android 18 Beta 1 · belum diumumkan resmi"
+          "id": "Terlihat di teardown kode Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android 18 Beta 1 code turns on quantum-resistant encryption for app connections by default, though Google has not formally announced the change.",
-          "id": "Kode Android 18 Beta 1 mengaktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi aplikasi, namun Google belum mengumumkannya secara resmi."
+          "en": "Android 18 Beta 1 teardown code shows default support for quantum-resistant app encryption, pending official confirmation.",
+          "id": "Kode teardown Android 18 Beta 1 menunjukkan dukungan bawaan untuk enkripsi aplikasi tahan komputasi kuantum tanpa konfirmasi resmi."
+        }
+      },
+      {
+        "id": "rumor-third-party-assistant-roles",
+        "kind": "major",
+        "title": {
+          "en": "Gemini-like privileges for rival AI assistants",
+          "id": "Hak akses ala Gemini untuk asisten AI pesaing"
+        },
+        "window": {
+          "en": "Spotted in Android 18 Beta 1 APK teardown · unannounced",
+          "id": "Terlihat di teardown APK Android 18 Beta 1 · belum diumumkan"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Android 18 Beta 1 code points to Circle to Search-style screen capture, wake words, and app control capabilities for third-party AI assistants.",
+          "id": "Kode Android 18 Beta 1 mengarah pada tangkap layar ala Circle to Search, wake word, dan kontrol aplikasi bagi asisten AI pihak ketiga."
         }
       }
     ]
@@ -4117,6 +4135,114 @@
       },
       "order": 100312,
       "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "auto-a18-third-party-ai-assistants",
+      "versionId": "android-18-beta1",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2025/02/google-circle-to-search-pixel-9-pro.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-beta-1-ai-assistant-roles-apk-teardown-3746753/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 Beta 1 teardown hints at Gemini-like privileges for rival AI assistants",
+        "id": "Teardown Android 18 Beta 1 indikasikan akses ala Gemini untuk asisten AI pesaing"
+      },
+      "summary": {
+        "en": "An APK teardown of Android 18 Beta 1 uncovered unannounced code pointing toward Circle to Search-style screen capture, wake words, and app control capabilities for third-party AI assistants.",
+        "id": "Pembongkaran APK Android 18 Beta 1 menemukan kode belum diumumkan yang mengarah pada tangkap layar ala Circle to Search, wake word, dan kontrol aplikasi untuk asisten AI pihak ketiga."
+      },
+      "pointers": {
+        "en": [
+          "Code in Android 18 Beta 1 suggests groundwork to grant rival AI assistants privileges previously associated with Gemini.",
+          "Uncovered capabilities include Circle to Search-style screen capture, wake-word activation, and app control.",
+          "Because this comes from an APK teardown rather than an official Google announcement, shipping plans and timing remain unconfirmed."
+        ],
+        "id": [
+          "Kode di Android 18 Beta 1 mengindikasikan fondasi agar asisten AI pesaing mendapat hak akses yang sebelumnya lekat dengan Gemini.",
+          "Kemampuan yang terungkap meliputi tangkap layar ala Circle to Search, pemicu wake word, dan kontrol aplikasi.",
+          "Karena berasal dari pembongkaran APK dan bukan pengumuman resmi Google, jadwal maupun kepastian rilisnya belum diketahui."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Right now, Google's own Gemini assistant gets special VIP passes on Android—things like grabbing what is on your screen to search it, waking up when you say a hotword, and tapping through apps for you. Code spotted inside Android 18 Beta 1 suggests Google may be preparing to hand out similar VIP passes to rival AI assistants. Think of it like opening a restricted lane on a highway so other delivery vans can make the same fast stops as the postal service. Because this discovery comes from digging into unfinished test code rather than an official Google announcement, nothing is guaranteed to launch yet. Still, if it ships in the final update, you could eventually pick a non-Google assistant and keep the same hands-free and screen-reading conveniences.",
+          "id": "Saat ini, asisten Gemini milik Google punya akses istimewa di Android—misalnya menangkap isi layar untuk dicari, aktif saat kamu mengucapkan kata pemicu, dan menjalankan kontrol di dalam aplikasi. Kode yang ditemukan di Android 18 Beta 1 mengindikasikan bahwa Google mulai menyiapkan jalur serupa agar asisten AI pesaing juga bisa mendapat hak akses setara. Bayangkan seperti membuka lajur khusus yang tadinya hanya untuk kurir resmi, sehingga kurir lain nantinya bisa mengantar paket dengan kecepatan yang sama. Karena temuan ini berasal dari pembongkaran kode uji coba yang belum diumumkan resmi, fitur ini masih berstatus rumor dan belum pasti rilis. Namun jika benar hadir, kamu kelak bisa memilih asisten AI lain tanpa kehilangan fitur praktis seperti tangkap layar dan perintah suara."
+        },
+        "enthusiast": {
+          "en": "An APK teardown of Android 18 Beta 1 reveals early groundwork aimed at giving third-party AI assistants privileges that have largely been reserved for Gemini. According to the uncovered code, rival assistants could gain support for Circle to Search-style screen capture, custom wake-word triggers, and deeper app-control capabilities across the system. Historically, deep OS integration—especially always-listening hotwords and privileged screen context—has created a wide gap between Google's first-party assistant and competing apps installed from the Play Store. Opening these hooks at the platform level would make swapping your default assistant feel far less like a downgrade. That said, because this comes from an unannounced Beta 1 teardown, Google has not confirmed which assistants will qualify, what user-facing controls will ship, or whether everything arrives with Android 18 stable.",
+          "id": "Pembongkaran APK pada Android 18 Beta 1 mengungkap fondasi awal untuk memberi asisten AI pihak ketiga hak akses yang selama ini identik dengan Gemini. Berdasarkan kode yang ditemukan, asisten pesaing berpotensi mendapat dukungan tangkap layar ala Circle to Search, pemicu wake word, serta kemampuan mengontrol aplikasi di tingkat sistem. Selama ini, integrasi mendalam seperti hotword yang selalu siaga dan pembacaan konteks layar membuat asisten pihak ketiga terasa tertinggal dibanding asisten bawaan Google. Jika Android membuka kemampuan ini di level platform, mengganti asisten default tidak lagi terasa seperti penurunan fitur. Namun, karena temuan ini baru berupa analisis kode di Beta 1 tanpa pengumuman resmi, belum ada kepastian kapan fitur ini aktif, siapa saja yang memenuhi syarat, atau apakah semuanya siap saat rilis stabil."
+        },
+        "developer": {
+          "en": "An Android 18 Beta 1 APK teardown indicates platform groundwork to expand privileged assistant roles beyond Google's first-party Gemini integration. The discovered code points toward three key capabilities for third-party assistants: Circle to Search-style screen capture, wake-word activation, and cross-app control hooks. For assistant and AI app developers, these capabilities typically require privileged system roles or protected OS bindings that standard Play Store apps cannot access on their own. Standardizing them within Android 18 could let competing assistant apps register for richer screen-context workflows and voice triggers without OEM-specific deals. Because these findings stem from an early Beta 1 teardown rather than official documentation, no public APIs, role requirements, or deprecation timelines are confirmed yet, and developers should treat this as experimental groundwork.",
+          "id": "Hasil APK teardown pada Android 18 Beta 1 menunjukkan adanya fondasi platform untuk memperluas hak akses assistant roles melampaui integrasi bawaan Gemini. Kode yang ditemukan mengarah pada tiga kapabilitas utama bagi third-party assistants: screen capture ala Circle to Search, dukungan wake words, dan kontrol aplikasi. Bagi developer aplikasi asisten AI, kapabilitas semacam ini biasanya bergantung pada privileged system roles atau binding OS terproteksi yang tidak bisa diakses aplikasi biasa secara mandiri. Jika distandardisasi di Android 18, developer asisten alternatif berpeluang menghadirkan alur kerja berbasis konteks layar dan pemicu suara tanpa kesepakatan khusus dengan OEM. Mengingat temuan ini berasal dari teardown Beta 1 tanpa dokumentasi resmi, belum ada jaminan API publik maupun jadwal rilis final untuk fitur tersebut."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Using a non-Google AI assistant app to trigger a Circle to Search-style screen lookup on your phone",
+          "Calling up a third-party AI assistant hands-free with a wake word to perform actions inside another app"
+        ],
+        "id": [
+          "Memakai asisten AI non-Google untuk memicu pencarian layar ala Circle to Search di ponsel",
+          "Memanggil asisten AI pihak ketiga secara hands-free dengan wake word untuk menjalankan aksi di aplikasi lain"
+        ]
+      },
+      "order": 100313,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "auto-canary-2612-pixel-6a",
+      "versionId": "android-18-beta1",
+      "tag": "Beta",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/08/google-pixel-11-pro-vs-pixel-10-pro-hands-on-3-scaled.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-canary-2612-3746938/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android Canary 2612 factory images appear with a build for the Pixel 6a",
+        "id": "Factory image Android Canary 2612 muncul dan masih menyertakan build Pixel 6a"
+      },
+      "summary": {
+        "en": "Android Canary 2612 factory images have begun appearing on Google's servers, surprisingly including a build for the Pixel 6a despite Android 18 Beta 1 dropping support for the device.",
+        "id": "Factory image Android Canary 2612 mulai muncul di server Google dan secara mengejutkan masih menyediakan build untuk Pixel 6a meski Android 18 Beta 1 telah menghentikan dukungannya."
+      },
+      "pointers": {
+        "en": [
+          "Android Canary 2612 factory images started surfacing on Google's servers on 15 December 2026.",
+          "A Canary 2612 build appears to remain listed for the Pixel 6a even though Android 18 Beta 1 dropped Pixel 6a support.",
+          "Canary images are early testing builds and do not guarantee future public Beta or stable Android 18 support for the Pixel 6a."
+        ],
+        "id": [
+          "Factory image Android Canary 2612 mulai bermunculan di server Google pada 15 Desember 2026.",
+          "Sebuah build Canary 2612 tampak masih tersedia untuk Pixel 6a meski Android 18 Beta 1 sudah menghentikan dukungan ponsel tersebut.",
+          "Build Canary merupakan jalur uji coba awal dan tidak menjamin dukungan Beta publik atau rilis stabil Android 18 bagi Pixel 6a."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Google's latest early-testing software images, labeled Android Canary 2612, have started showing up on Google's servers, and there is a surprising detail for older Pixel owners. Even though the public Android 18 Beta 1 release dropped support for the Pixel 6a, Google's servers appear to list a Canary 2612 factory image for that exact phone. Think of Canary builds like an internal kitchen test menu before dishes ever reach the regular tasting counter. Seeing the Pixel 6a in this server batch does not promise that the phone will get the full Android 18 update later on, since Canary tracks internal testing rather than an official upgrade promise. Still, it shows Google has not completely pulled the Pixel 6a from every test server just yet.",
+          "id": "File sistem uji coba paling awal dari Google yang disebut Android Canary 2612 mulai muncul di server Google, dan ada satu hal menarik bagi pengguna Pixel lama. Meski versi Android 18 Beta 1 sudah menghentikan dukungan untuk Pixel 6a, daftar di server tersebut tampak masih menyediakan build Canary 2612 untuk ponsel itu. Bayangkan build Canary seperti dapur uji coba internal sebelum menu benar-benar disajikan ke meja tamu. Munculnya file untuk Pixel 6a ini tidak berarti ponsel tersebut otomatis dijanjikan mendapat pembaruan penuh Android 18 nantinya, karena Canary bukan jalur rilis resmi untuk pengguna umum. Namun setidaknya, temuan ini menunjukkan bahwa Pixel 6a masih dipakai dalam pengujian internal di server Google."
+        },
+        "enthusiast": {
+          "en": "Android Canary 2612 factory images have begun surfacing on Google's servers, revealing an unexpected twist regarding device eligibility. Although Android 18 Beta 1 recently dropped support for the Pixel 6a, a Canary 2612 build still appears to be available for the device on Google's servers. Because the Canary channel represents Google's bleeding-edge testing track rather than a consumer-facing beta milestone, the presence of a factory image does not overturn the Pixel 6a's exclusion from the Android 18 Beta 1 program or guarantee future public releases. However, for Pixel watchers and custom-ROM enthusiasts, seeing an active Canary 2612 build confirms that Google is still compiling internal or experimental images for the Pixel 6a alongside newer hardware for now.",
+          "id": "Factory image Android Canary 2612 mulai muncul di server Google dan membawa kejutan kecil soal dukungan perangkat. Walaupun Android 18 Beta 1 telah menghentikan dukungan bagi Pixel 6a, build Canary 2612 ternyata masih tampak tersedia untuk perangkat tersebut di server Google. Karena kanal Canary merupakan jalur uji coba paling awal dan bukan program beta untuk publik, keberadaan factory image ini tidak serta-merta membatalkan absennya Pixel 6a dari Android 18 Beta 1 ataupun menjamin rilis resmi berikutnya. Meski begitu, bagi pengamat ekosistem Pixel, munculnya build Canary 2612 ini menandakan Google masih sempat mengompilasi image pengujian internal untuk Pixel 6a di tengah fokus pada seri Pixel yang lebih baru."
+        },
+        "developer": {
+          "en": "Android Canary 2612 factory images have begun appearing on Google's servers, notably including a build targeting the Pixel 6a even though Android 18 Beta 1 dropped support for that device. For developers and device maintainers, the distinction between the Canary channel and the public Beta track matters: Canary images reflect active internal or bleeding-edge bring-up builds rather than official device-support commitments for upcoming platform releases. As a result, teams testing on Pixel hardware should still treat Android 18 Beta 1's supported device list as the authoritative baseline for target compatibility, while noting that a Canary 2612 Pixel 6a factory image surfaced on Google's servers without an accompanying official announcement or changelog.",
+          "id": "Factory image Android Canary 2612 mulai terlihat di server Google, dan menariknya masih menyertakan build untuk Pixel 6a meskipun Android 18 Beta 1 telah mencabut dukungan perangkat tersebut. Bagi developer maupun device maintainer, perbedaan antara kanal Canary dan Beta publik perlu dicermati: Canary mencerminkan build pengujian bleeding-edge internal, bukan komitmen resmi dukungan perangkat untuk rilis OS mendatang. Oleh karena itu, pengujian kompatibilitas aplikasi tetap harus mengacu pada daftar perangkat resmi Android 18 Beta 1 sebagai baseline. Keberadaan factory image Canary 2612 untuk Pixel 6a di server Google ini sendiri muncul tanpa pengumuman resmi maupun catatan perubahan yang menyertainya."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Checking Google's factory image servers for the latest Canary 2612 test builds",
+          "Tracking which legacy Pixel devices still appear in internal Canary channels after Beta support ends"
+        ],
+        "id": [
+          "Memeriksa server factory image Google untuk melihat build uji coba Canary 2612 terbaru",
+          "Memantau perangkat Pixel lama mana yang masih muncul di kanal Canary setelah dukungan Beta berakhir"
+        ]
+      },
+      "order": 100314,
+      "publishedAt": "2026-12-16"
     }
   ]
 }
