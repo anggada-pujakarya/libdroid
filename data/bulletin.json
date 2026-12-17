@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-16T12:29:44+07:00",
-  "lastContentUpdatedWib": "2026-12-16T08:05:00+07:00",
+  "lastCheckedWib": "2026-12-17T07:52:00+07:00",
+  "lastContentUpdatedWib": "2026-12-17T07:52:00+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -32,26 +32,26 @@
         "id": "next-qpr",
         "kind": "qpr",
         "title": {
-          "en": "Android 17 QPR3",
-          "id": "Android 17 QPR3"
+          "en": "Android 17 QPR3 (March 2027 Feature Drop)",
+          "id": "Android 17 QPR3 (Feature Drop Maret 2027)"
         },
         "window": {
-          "en": "Beta 5.1 out 11 Dec 2026 · stable expected around March 2027",
-          "id": "Beta 5.1 rilis 11 Des 2026 · stabil diperkirakan sekitar Maret 2027"
+          "en": "Beta 6 out 16 Dec 2026 · stable expected around March 2027",
+          "id": "Beta 6 rilis 16 Des 2026 · versi stabil diperkirakan sekitar Maret 2027"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Quarterly Platform Release 3 for Android 17 is currently in Beta 5.1 with stability fixes; stable rollout follows historical quarterly cadence.",
-          "id": "Quarterly Platform Release 3 untuk Android 17 saat ini berada di Beta 5.1 dengan perbaikan stabilitas; rilis stabil mengikuti pola kuartalan."
+          "en": "Android 17 QPR3 Beta 6 rolled out on 16 Dec 2026 with fixes for notification replies, Health Connect, and Bluetooth LE Audio; stable release is expected on Google's quarterly March cadence.",
+          "id": "Android 17 QPR3 Beta 6 meluncur pada 16 Des 2026 dengan perbaikan balasan notifikasi, Health Connect, dan Bluetooth LE Audio; rilis stabil diperkirakan mengikuti jadwal kuartalan Maret."
         }
       },
       {
         "id": "android-18-next-beta",
         "kind": "major",
         "title": {
-          "en": "Android 18 next beta",
-          "id": "Beta berikutnya Android 18"
+          "en": "Android 18 Beta 2",
+          "id": "Android 18 Beta 2"
         },
         "window": {
           "en": "Around 18 Dec 2026 if the biweekly rhythm holds",
@@ -60,8 +60,8 @@
         "targetDate": "2026-12-18",
         "status": "cadence",
         "detail": {
-          "en": "Projected from Android 18 Beta 1's 4 Dec 2026 release and biweekly cadence; meanwhile, Canary 2612 factory images have also appeared on Google's servers.",
-          "id": "Diproyeksikan dari rilis Android 18 Beta 1 pada 4 Des 2026 dan ritme dua mingguan; sementara itu, factory image Canary 2612 juga mulai muncul di server Google."
+          "en": "Projected next Android 18 beta build based on Google's biweekly cadence following Beta 1 on 4 Dec 2026; exact date unconfirmed.",
+          "id": "Perkiraan build beta Android 18 berikutnya berdasarkan ritme dua mingguan setelah Beta 1 pada 4 Des 2026; tanggal pastinya belum dikonfirmasi."
         }
       },
       {
@@ -78,34 +78,34 @@
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Official milestone when Android 18 finalizes SDK/NDK APIs and app-facing behaviors for developer compatibility testing.",
-          "id": "Tonggak resmi saat Android 18 memfinalkan API SDK/NDK dan perilaku aplikasi untuk uji kompatibilitas developer."
+          "en": "Official milestone when Android 18 locks down final API 38 SDK/NDK surfaces and app-facing behaviors.",
+          "id": "Tonggak resmi ketika Android 18 mengunci API 38 SDK/NDK final beserta perilaku sistem yang memengaruhi aplikasi."
         }
       },
       {
         "id": "android-18-stable",
         "kind": "major",
         "title": {
-          "en": "Android 18 stable release",
-          "id": "Rilis stabil Android 18"
+          "en": "Android 18 Stable Release",
+          "id": "Rilis Stabil Android 18"
         },
         "window": {
           "en": "Q2 2027, most likely June",
-          "id": "Q2 2027, kemungkinan besar Juni"
+          "id": "Kuartal II 2027, kemungkinan besar Juni"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Expected major stable launch window based on recent Android release cadence following Android 17's June 2026 release.",
-          "id": "Perkiraan jendela rilis stabil utama berdasarkan pola rilis Android terkini setelah Android 17 rilis pada Juni 2026."
+          "en": "Projected public release window based on recent Android major-version schedules.",
+          "id": "Perkiraan jadwal rilis publik berdasarkan pola jadwal rilis versi utama Android terkini."
         }
       },
       {
         "id": "rumor-app-lock",
         "kind": "major",
         "title": {
-          "en": "Individual app lock",
-          "id": "Kunci aplikasi individual"
+          "en": "Native individual app lock",
+          "id": "Kunci aplikasi individual bawaan"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
@@ -114,44 +114,44 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced native app-locking feature spotted in Canary builds and not yet present in stable releases.",
-          "id": "Fitur penguncian aplikasi bawaan yang belum diumumkan, terlihat di build Canary dan belum hadir di rilis stabil."
+          "en": "System-level per-app locking observed in Canary builds, not yet shipped in stable Android.",
+          "id": "Fitur penguncian per aplikasi di level sistem yang terlihat di build Canary dan belum hadir di versi stabil."
         }
       },
       {
         "id": "rumor-qi-revocation",
         "kind": "major",
         "title": {
-          "en": "Revoked Qi charger throttling",
+          "en": "Throttling revoked Qi wireless chargers",
           "id": "Pembatasan daya charger Qi yang dicabut sertifikasinya"
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
-          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · waktu aktivasi belum diketahui"
+          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · jadwal aktivasi belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Firmware in Android 18 Beta 1 prepares mechanisms to throttle revoked Qi wireless chargers.",
-          "id": "Firmware di Android 18 Beta 1 menyiapkan mekanisme untuk membatasi daya charger nirkabel Qi yang sertifikasinya dicabut."
+          "en": "Firmware preparations to throttle non-compliant or revoked Qi wireless chargers.",
+          "id": "Persiapan firmware untuk membatasi daya pengisian pada charger nirkabel Qi yang sertifikasinya dicabut."
         }
       },
       {
         "id": "rumor-wireless-charging-hal",
         "kind": "major",
         "title": {
-          "en": "Standard wireless charging HAL",
-          "id": "HAL pengisian daya nirkabel standar"
+          "en": "Standardized wireless charging HAL",
+          "id": "HAL pengisian daya nirkabel terstandarisasi"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
-          "id": "Terlihat di teardown APK Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Terlihat di APK teardown Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "APK teardown hints at a standardized wireless charging Hardware Abstraction Layer in Android 18 Beta 1.",
-          "id": "Teardown APK mengisyaratkan hadirnya Hardware Abstraction Layer pengisian daya nirkabel standar di Android 18 Beta 1."
+          "en": "Hints at a standardized hardware abstraction layer for wireless charging management.",
+          "id": "Indikasi lapisan abstraksi perangkat keras standar untuk pengelolaan pengisian nirkabel."
         }
       },
       {
@@ -168,52 +168,52 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Early groundwork for AV2 video codec support spotted in Android 18 Beta 1 without official rollout details.",
-          "id": "Fondasi awal dukungan codec video AV2 ditemukan di Android 18 Beta 1 tanpa rincian jadwal rilis resmi."
+          "en": "Early platform groundwork for next-generation AV2 video decoding support.",
+          "id": "Fondasi awal di level platform untuk dukungan dekode video generasi berikutnya, AV2."
         }
       },
       {
         "id": "rumor-prefix-call-blocking",
         "kind": "major",
         "title": {
-          "en": "Area code and prefix call blocking",
+          "en": "Call blocking by area code or prefix",
           "id": "Blokir panggilan berdasarkan kode area atau awalan nomor"
         },
         "window": {
           "en": "Spotted in APK teardown for Android 18 · timing unknown",
-          "id": "Terlihat di teardown APK Android 18 · jadwal belum diketahui"
+          "id": "Terlihat di APK teardown Android 18 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown code points toward blocking calls by area code or prefix, though Google has not announced it.",
-          "id": "Kode hasil teardown mengarah pada pemblokiran panggilan berdasarkan kode area atau awalan nomor, namun belum diumumkan Google."
+          "en": "Teardown hints at native filtering rules for blocking calls matching specific number prefixes.",
+          "id": "Temuan teardown mengisyaratkan aturan penyaringan bawaan untuk memblokir panggilan dengan awalan nomor tertentu."
         }
       },
       {
         "id": "rumor-screen-recording-audio-tracks",
         "kind": "major",
         "title": {
-          "en": "Separate audio tracks in screen recordings",
-          "id": "Trek audio terpisah pada rekaman layar"
+          "en": "Separate voice and device audio tracks in screen recordings",
+          "id": "Trek audio suara dan perangkat terpisah di rekaman layar"
         },
         "window": {
           "en": "Working via APK teardown in Android 18 Beta 1 · timing unknown",
-          "id": "Terlihat di teardown APK Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Berfungsi lewat APK teardown di Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Hidden code in Android 18 Beta 1 separates voice and device audio tracks during screen recordings.",
-          "id": "Kode tersembunyi di Android 18 Beta 1 memisahkan trek audio suara dan perangkat saat merekam layar."
+          "en": "In-development screen recorder option to isolate microphone voice from internal device audio.",
+          "id": "Opsi perekam layar dalam pengembangan untuk memisahkan suara mikrofon dari audio internal perangkat."
         }
       },
       {
         "id": "rumor-approximate-location-ui",
         "kind": "major",
         "title": {
-          "en": "Stricter approximate-location Settings switch",
-          "id": "Sakelar lokasi perkiraan lebih ketat di Setelan"
+          "en": "Stricter approximate-location controls and Settings clarity",
+          "id": "Kontrol lokasi perkiraan lebih ketat dan kejelasan di Setelan"
         },
         "window": {
           "en": "Hidden switch spotted in Android 18 Beta 1 teardown · timing unknown",
@@ -222,16 +222,16 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android 18 Beta 1 clarifies approximate-location apps in Settings and includes a hidden stricter toggle in teardown code.",
-          "id": "Android 18 Beta 1 memperjelas daftar aplikasi lokasi perkiraan di Setelan dan menyimpan sakelar lebih ketat dalam kode teardown."
+          "en": "Hidden Settings controls clarifying which apps use approximate location and adding a stricter toggle.",
+          "id": "Kontrol tersembunyi di Setelan untuk memperjelas aplikasi pengguna lokasi perkiraan beserta opsi pembatasan lebih ketat."
         }
       },
       {
         "id": "rumor-quantum-resistant-encryption",
         "kind": "major",
         "title": {
-          "en": "Quantum-resistant app encryption",
-          "id": "Enkripsi aplikasi tahan komputasi kuantum"
+          "en": "Default quantum-resistant app encryption",
+          "id": "Enkripsi aplikasi tahan-kuantum secara bawaan"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 code teardown · unannounced",
@@ -240,26 +240,44 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android 18 Beta 1 teardown code shows default support for quantum-resistant app encryption, pending official confirmation.",
-          "id": "Kode teardown Android 18 Beta 1 menunjukkan dukungan bawaan untuk enkripsi aplikasi tahan komputasi kuantum tanpa konfirmasi resmi."
+          "en": "Code references in Android 18 Beta 1 enabling post-quantum cryptographic protections by default.",
+          "id": "Referensi kode di Android 18 Beta 1 yang mengaktifkan perlindungan kriptografi pasca-kuantum secara bawaan."
         }
       },
       {
         "id": "rumor-third-party-assistant-roles",
         "kind": "major",
         "title": {
-          "en": "Gemini-like privileges for rival AI assistants",
-          "id": "Hak akses ala Gemini untuk asisten AI pesaing"
+          "en": "Gemini-like system privileges for rival AI assistants",
+          "id": "Hak akses sistem setara Gemini untuk asisten AI pihak ketiga"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · unannounced",
-          "id": "Terlihat di teardown APK Android 18 Beta 1 · belum diumumkan"
+          "id": "Terlihat di APK teardown Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android 18 Beta 1 code points to Circle to Search-style screen capture, wake words, and app control capabilities for third-party AI assistants.",
-          "id": "Kode Android 18 Beta 1 mengarah pada tangkap layar ala Circle to Search, wake word, dan kontrol aplikasi bagi asisten AI pihak ketiga."
+          "en": "APK teardown indications that competing AI assistants could gain broader system-level privileges.",
+          "id": "Indikasi dari APK teardown bahwa asisten AI pesaing berpotensi memperoleh hak akses sistem yang lebih luas."
+        }
+      },
+      {
+        "id": "rumor-gemini-find-hub-people",
+        "kind": "major",
+        "title": {
+          "en": "Locate friends and family via Gemini in Find Hub",
+          "id": "Lacak teman dan keluarga via Gemini di Find Hub"
+        },
+        "window": {
+          "en": "Spotted in APK teardown · may require Android 16 or newer · timing unknown",
+          "id": "Terlihat di APK teardown · kemungkinan butuh Android 16 ke atas · jadwal belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Unannounced integration spotted in APK teardown to let Gemini locate people through Find Hub, potentially limited to Android 16 and newer.",
+          "id": "Integrasi belum resmi yang ditemukan di APK teardown agar Gemini bisa melacak orang melalui Find Hub, berpotensi terbatas untuk Android 16 ke atas."
         }
       }
     ]
@@ -842,6 +860,25 @@
       "tagline": {
         "en": "Late-cycle QPR3 stability beta ahead of the expected March 2027 stable release",
         "id": "Beta stabilitas QPR3 fase akhir menjelang target rilis stabil Maret 2027"
+      }
+    },
+    {
+      "id": "android-17-qpr3-beta6",
+      "section": "current",
+      "number": "17 QPR3 Beta 6",
+      "codename": "Cinnamon Bun QPR3",
+      "apiLevel": "Not announced",
+      "releaseDate": "16 Dec 2026",
+      "support": "beta",
+      "supportNote": {
+        "en": "Released five days after Beta 5.1 ahead of the expected March 2027 QPR3 stable rollout.",
+        "id": "Dirilis lima hari setelah Beta 5.1 menjelang target rilis stabil QPR3 sekitar Maret 2027."
+      },
+      "era": "",
+      "order": 5,
+      "tagline": {
+        "en": "Rapid follow-up beta resolving notification reply, Health Connect, and Bluetooth LE Audio bugs.",
+        "id": "Beta lanjutan cepat yang membereskan bug balasan notifikasi, Health Connect, dan Bluetooth LE Audio."
       }
     }
   ],
@@ -4243,6 +4280,116 @@
       },
       "order": 100314,
       "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "auto-a17-qpr3-beta-6",
+      "versionId": "android-17-qpr3-beta6",
+      "tag": "Beta",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/02/Android-17-stock-image.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-17-qpr3-beta-6-3747422/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 17 QPR3 Beta 6 arrives with notification reply, Health Connect, and LE Audio fixes",
+        "id": "Android 17 QPR3 Beta 6 hadir membawa perbaikan balasan notifikasi, Health Connect, dan LE Audio"
+      },
+      "summary": {
+        "en": "Google followed up Beta 5.1 just five days later with Android 17 QPR3 Beta 6 on 16 December 2026, targeting bugs in notification replies, Health Connect, and Bluetooth LE Audio.",
+        "id": "Google merilis Android 17 QPR3 Beta 6 pada 16 Desember 2026—hanya lima hari setelah Beta 5.1—untuk memperbaiki bug pada balasan notifikasi, Health Connect, dan Bluetooth LE Audio."
+      },
+      "pointers": {
+        "en": [
+          "Released on 16 December 2026, five days after Android 17 QPR3 Beta 5.1",
+          "Fixes bugs affecting replying directly from notifications",
+          "Resolves Health Connect error issues and Bluetooth LE Audio problems"
+        ],
+        "id": [
+          "Dirilis pada 16 Desember 2026, lima hari setelah Android 17 QPR3 Beta 5.1",
+          "Memperbaiki bug saat membalas pesan langsung dari notifikasi",
+          "Menyelesaikan error Health Connect dan masalah pada Bluetooth LE Audio"
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Think of beta software like a test kitchen before a restaurant launches its seasonal menu. Android 17 QPR3 Beta 6 is Google's latest tune-up for testers ahead of the next quarterly update. Coming just five days after Beta 5.1, this release focuses on smoothing out everyday annoyances rather than adding flashy new buttons. Specifically, it addresses bugs that tripped people up when replying directly from notifications, resolves errors happening with Health Connect, and tackles glitches with Bluetooth LE Audio connections. If you are on a regular stable build, you do not need to do anything—testers are helping clear out these kinks so your phone works reliably when the finished update arrives around March 2027.",
+          "id": "Anggap saja versi beta itu seperti dapur uji coba sebelum sebuah restoran meluncurkan menu baru. Android 17 QPR3 Beta 6 adalah pembaruan penyempurnaan terbaru dari Google untuk para penguji sebelum pembaruan kuartalan berikutnya dirilis ke publik. Hadir hanya lima hari setelah Beta 5.1, rilis ini fokus membereskan gangguan harian alih-alih menambah fitur baru yang mencolok. Pembaruan ini memperbaiki bug saat kamu membalas pesan langsung dari notifikasi, mengatasi error pada Health Connect, serta membereskan masalah koneksi Bluetooth LE Audio. Jika kamu memakai Android versi stabil biasa, kamu tidak perlu melakukan apa pun karena para penguji sedang membantu merapikan masalah ini sebelum rilis resminya tiba sekitar Maret 2027."
+        },
+        "enthusiast": {
+          "en": "Google has followed up Android 17 QPR3 Beta 5.1 remarkably quickly, pushing Beta 6 on 16 December 2026 just five days after the previous point release. As a late-stage QPR beta ahead of the expected March 2027 stable drop, Beta 6 is squarely focused on polish and regression squashing rather than user-facing additions. According to Android Authority's coverage, the release targets three specific pain points: fixing bugs around replying directly within notifications, resolving Health Connect errors, and addressing Bluetooth LE Audio issues. For enthusiasts running the QPR3 beta track alongside or instead of the newer Android 18 Beta 1 branch, this quick turnaround signals Google is actively clearing remaining blockers before locking down the QPR3 build.",
+          "id": "Google merilis Android 17 QPR3 Beta 6 dengan tempo sangat cepat pada 16 Desember 2026, hanya lima hari setelah Beta 5.1 meluncur. Sebagai rilis beta tahap akhir menjelang versi stabil QPR3 yang diperkirakan hadir sekitar Maret 2027, Beta 6 berfokus penuh pada pemolesan dan perbaikan regresi, bukan penambahan fitur baru. Berdasarkan laporan Android Authority, pembaruan ini menargetkan tiga keluhan spesifik: perbaikan bug saat membalas pesan langsung dari notifikasi, penyelesaian error pada Health Connect, serta penanganan masalah pada Bluetooth LE Audio. Bagi para antusias yang tetap bertahan di jalur beta QPR3 alih-alih pindah ke Android 18 Beta 1, jeda rilis yang singkat ini menandakan Google sedang agresif membersihkan sisa kendala sebelum mengunci build final."
+        },
+        "developer": {
+          "en": "Released on 16 December 2026—just five days after Beta 5.1—Android 17 QPR3 Beta 6 is a targeted stabilization build in the Cinnamon Bun QPR3 cycle. While no new platform APIs or behavior changes are introduced here, the fixes are directly relevant if your app relies on inline notification actions, Health Connect data sharing, or Bluetooth LE Audio routing. Notification reply handling errors can break RemoteInput flows, and Health Connect or LE Audio regressions can distort test results on beta devices. Developers targeting Android 17 (API 37 / 37.1) should verify affected notification, Health Connect, and audio test suites on Beta 6 before QPR3 transitions toward its expected March 2027 stable release.",
+          "id": "Dirilis pada 16 Desember 2026—hanya lima hari setelah Beta 5.1—Android 17 QPR3 Beta 6 merupakan build stabilisasi lanjutan dalam siklus Cinnamon Bun QPR3. Meski tidak membawa API platform baru atau perubahan perilaku sistem, perbaikannya tetap relevan jika aplikasi kamu bergantung pada inline notification reply, integrasi Health Connect, atau routing Bluetooth LE Audio. Bug pada balasan notifikasi berpotensi mengganggu alur RemoteInput, sementara regresi pada Health Connect maupun LE Audio dapat mengacaukan hasil QA di perangkat penguji. Developer yang menargetkan Android 17 (API 37 / 37.1) sebaiknya menguji ulang skenario notifikasi, Health Connect, dan audio pada Beta 6 menjelang target rilis stabil sekitar Maret 2027."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Replying to incoming messages directly from the notification shade without errors",
+          "Syncing fitness and health records via Health Connect without encountering platform errors",
+          "Using Bluetooth LE Audio headphones or hearing devices with fewer connection glitches"
+        ],
+        "id": [
+          "Membalas pesan masuk langsung dari panel notifikasi tanpa gangguan",
+          "Menyinkronkan data kebugaran dan kesehatan lewat Health Connect tanpa error",
+          "Menggunakan earphone atau perangkat dengar Bluetooth LE Audio dengan gangguan koneksi yang lebih minim"
+        ]
+      },
+      "order": 100063,
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "auto-gemini-find-hub-people",
+      "versionId": "android-17",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/02/Google-Find-Hub-Real-Time-Location-Sharing-scaled.jpg",
+      "sourceUrl": "https://www.androidauthority.com/google-find-hub-gemini-expand-people-location-apk-teardown-3747208/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Gemini teardown hints at locating friends and family via Find Hub",
+        "id": "Temuan teardown Gemini mengisyaratkan fitur melacak teman dan keluarga lewat Find Hub"
+      },
+      "summary": {
+        "en": "An APK teardown suggests Google is preparing to let Gemini locate friends and family through Find Hub, with the upcoming capability potentially limited to Android 16 and newer.",
+        "id": "Sebuah APK teardown mengindikasikan Google tengah menyiapkan integrasi agar Gemini dapat menemukan lokasi teman dan keluarga via Find Hub, dengan kemungkinan batas minimum Android 16 ke atas."
+      },
+      "pointers": {
+        "en": [
+          "Spotted in an APK teardown; not yet officially announced or rolled out",
+          "Would allow Gemini to look up friends' and family members' locations via Find Hub",
+          "Reportedly may be restricted to devices running Android 16 and newer"
+        ],
+        "id": [
+          "Ditemukan dalam APK teardown; belum diumumkan atau dirilis secara resmi",
+          "Akan memungkinkan Gemini mencari lokasi teman dan keluarga melalui Find Hub",
+          "Dilaporkan berpotensi dibatasi hanya untuk perangkat dengan Android 16 ke atas"
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Imagine asking your phone assistant where your family members are when you are trying to coordinate a pickup, instead of opening a map app and tapping through menus. Based on an APK teardown reported by Android Authority, Google appears to be testing a way for Gemini to help you locate friends and family through Find Hub. Right now, this is still an unannounced work-in-progress spotted inside app code, not an official feature you can turn on today. Because Find Hub handles sensitive real-time location sharing, Google is reportedly building it so it may only work on phones running Android 16 or newer, though when or if it launches publicly remains unknown.",
+          "id": "Bayangkan kamu cukup bertanya ke asisten di ponsel soal posisi anggota keluarga saat hendak menjemput mereka, tanpa repot membuka aplikasi peta dan mengetuk berbagai menu. Berdasarkan temuan APK teardown yang dilaporkan Android Authority, Google tampaknya sedang menyiapkan kemampuan agar Gemini bisa membantumu melacak lokasi teman dan keluarga lewat Find Hub. Saat ini, fitur tersebut masih berupa rencana tersembunyi di balik kode aplikasi dan belum diumumkan resmi, jadi kamu belum bisa mencobanya sekarang. Karena berbagi lokasi melibatkan privasi yang sensitif, laporan itu menyebut fitur ini kemungkinan dibatasi untuk ponsel dengan Android 16 ke atas, meski jadwal rilisnya belum diketahui."
+        },
+        "enthusiast": {
+          "en": "An APK teardown reported by Android Authority indicates Google is working on deeper integration between Gemini and Find Hub, specifically to let users locate friends and family via the assistant. Find Hub already supports real-time people location sharing alongside device tracking, so wiring Gemini into that flow would bring conversational queries to Google's location-sharing network. Notably, the teardown suggests this upcoming capability may be restricted to devices running Android 16 and newer, hinting at platform-level dependencies or tighter security boundaries. As with any APK teardown, the feature is unannounced, inactive for end users, and carries no confirmed rollout timeline—it could still change or be shelved before launch.",
+          "id": "Sebuah APK teardown yang dilaporkan Android Authority mengungkap bahwa Google sedang menggarap integrasi lebih dalam antara Gemini dan Find Hub, khususnya agar pengguna dapat melacak lokasi teman maupun keluarga melalui asisten AI tersebut. Find Hub sendiri sudah mendukung berbagi lokasi orang secara real-time selain pelacakan perangkat, sehingga menghubungkan Gemini ke alur ini akan menghadirkan pencarian lokasi berbasis percakapan. Menariknya, temuan tersebut mengindikasikan fitur mendatang ini kemungkinan hanya tersedia untuk perangkat dengan Android 16 ke atas, yang menyiratkan adanya ketergantungan pada kemampuan atau batasan keamanan sistem terbaru. Seperti temuan teardown lainnya, fitur ini belum diumumkan resmi dan belum memiliki kepastian jadwal rilis."
+        },
+        "developer": {
+          "en": "According to an APK teardown covered by Android Authority, Google is developing an integration that would allow Gemini to surface friends' and family members' locations via Find Hub. While no public APIs, intents, or App Functions schemas have been documented, the report notes the upcoming feature may be gated to Android 16 and newer. That version floor suggests reliance on recent platform capabilities—such as updated location-sharing guards, Find Hub system hooks, or privileged assistant integration introduced in newer Android releases. Because this comes solely from static APK inspection, developers should treat it strictly as an unconfirmed rumor rather than an actionable platform target.",
+          "id": "Berdasarkan laporan APK teardown oleh Android Authority, Google sedang mengembangkan integrasi yang memungkinkan Gemini menampilkan lokasi teman dan keluarga melalui Find Hub. Meski belum ada dokumentasi API publik, intent, maupun skema integrasi asisten yang dirilis, laporan tersebut menyebut fitur ini kemungkinan dibatasi untuk Android 16 ke atas. Syarat versi minimum tersebut mengindikasikan adanya ketergantungan pada kapabilitas platform yang lebih baru—baik terkait pengamanan berbagi lokasi, hook sistem Find Hub, maupun hak akses asisten di Android modern. Karena informasi ini murni berasal dari inspeksi APK yang belum diumumkan resmi, developer sebaiknya memperlakukannya sebagai rumor awal yang belum bisa dijadikan acuan implementasi."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Asking Gemini where a family member is while coordinating an airport or school pickup (if launched)",
+          "Checking shared real-time Find Hub people locations through voice or assistant prompts on Android 16+"
+        ],
+        "id": [
+          "Menanyakan posisi anggota keluarga ke Gemini saat mengatur penjemputan (jika resmi dirilis)",
+          "Mengecek lokasi orang yang dibagikan di Find Hub secara cepat lewat perintah suara di perangkat Android 16+"
+        ]
+      },
+      "order": 100109,
+      "publishedAt": "2026-12-17"
     }
   ]
 }
