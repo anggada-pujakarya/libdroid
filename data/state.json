@@ -2,47 +2,47 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     },
     "dev-latest-updates": {
       "hash": "b0e05691b4988372e0684f6e6247de60bdc2681b867897503f8a2699e5e8d033",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     },
     "dev-blog": {
       "hash": "6076154867403b198124406323fd45ddfa44336f91655e85191d6181ed3dbda6",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     },
     "android-18-release-notes": {
       "hash": "300f0117def5e23eee8b0ddea74009063338b7b9995989a1d49811687aa5511a",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     },
     "9to5google-android": {
       "hash": "3cfe2c3c22bbd6ad63359e42b7bfeda1d390530a52f2d6937fa2bf42e2faa3d4",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     },
     "android-authority": {
-      "hash": "04f78444a269d6077cf030d4e9f21fb68bd05326330ab0ae761dbe2c61eeeff3",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "hash": "558b57758a2794fa6bd82c352077ac29fc0b07e8851ba59b87138131efc7fe2d",
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     },
     "android-police": {
-      "hash": "e374fd37336d56b07e3f1a10bc4cbb55c78eed07e8ac52ede80bb2bd13eca367",
-      "checkedAt": "2026-12-17T07:52:00+07:00"
+      "hash": "fcf4e33a2aa6d09835b8d4dcde6c0b2aeab1148bb6ff4f412903dfb759b9a618",
+      "checkedAt": "2026-12-17T12:32:21+07:00"
     }
   },
   "seenLinks": [
@@ -520,9 +520,12 @@
     "https://www.androidpolice.com/the-xteink-x4-classic-drops-down-to-just-58/",
     "https://www.androidpolice.com/geminis-free-tier-plus-google-calendar-commands-turned-my-phone-into-a-hands-free-daily-planner/",
     "https://www.androidpolice.com/text-with-gemini-in-google-messages/",
-    "https://www.androidpolice.com/i-moved-my-photo-library-from-google-photos-to-ente-heres-what-improved/"
+    "https://www.androidpolice.com/i-moved-my-photo-library-from-google-photos-to-ente-heres-what-improved/",
+    "https://www.androidauthority.com/spotify-listening-history-recents-home-screen-shortcut-3747458/",
+    "https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449/",
+    "https://www.androidpolice.com/google-home-finally-lets-you-tell-gemini-to-get-point/"
   ],
-  "lastRunWib": "2026-12-17T07:52:00+07:00",
+  "lastRunWib": "2026-12-17T12:32:21+07:00",
   "lastGeminiRunWib": "2026-12-17T07:52:00+07:00",
-  "lastGeminiFailureWib": "2026-12-15T13:28:47+07:00"
+  "lastGeminiFailureWib": "2026-12-17T12:32:21+07:00"
 }
