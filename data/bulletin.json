@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-17T12:32:21+07:00",
-  "lastContentUpdatedWib": "2026-12-17T07:52:00+07:00",
+  "lastCheckedWib": "2026-12-18T07:50:15+07:00",
+  "lastContentUpdatedWib": "2026-12-18T07:50:15+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -32,36 +32,36 @@
         "id": "next-qpr",
         "kind": "qpr",
         "title": {
-          "en": "Android 17 QPR3 (March 2027 Feature Drop)",
-          "id": "Android 17 QPR3 (Feature Drop Maret 2027)"
+          "en": "Android 17 QPR3 stable",
+          "id": "Android 17 QPR3 stabil"
         },
         "window": {
           "en": "Beta 6 out 16 Dec 2026 · stable expected around March 2027",
-          "id": "Beta 6 rilis 16 Des 2026 · versi stabil diperkirakan sekitar Maret 2027"
+          "id": "Beta 6 rilis 16 Des 2026 · rilis stabil diperkirakan sekitar Maret 2027"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Android 17 QPR3 Beta 6 rolled out on 16 Dec 2026 with fixes for notification replies, Health Connect, and Bluetooth LE Audio; stable release is expected on Google's quarterly March cadence.",
-          "id": "Android 17 QPR3 Beta 6 meluncur pada 16 Des 2026 dengan perbaikan balasan notifikasi, Health Connect, dan Bluetooth LE Audio; rilis stabil diperkirakan mengikuti jadwal kuartalan Maret."
+          "en": "Android 17 QPR3 Beta is winding down alongside the start of Android 18 Beta; stable QPR3 follows Google's March quarterly cadence.",
+          "id": "Android 17 QPR3 Beta mulai berakhir seiring dimulainya Android 18 Beta; rilis stabil mengikuti pola kuartalan Maret."
         }
       },
       {
         "id": "android-18-next-beta",
         "kind": "major",
         "title": {
-          "en": "Android 18 Beta 2",
-          "id": "Android 18 Beta 2"
+          "en": "Android 18 Beta 3 (next biweekly drop?)",
+          "id": "Android 18 Beta 3 (rilis dua mingguan berikutnya?)"
         },
         "window": {
-          "en": "Around 18 Dec 2026 if the biweekly rhythm holds",
-          "id": "Sekitar 18 Des 2026 jika ritme dua mingguan berlanjut"
+          "en": "Around 31 Dec 2026 if the biweekly rhythm after Beta 2 (17 Dec 2026) holds",
+          "id": "Sekitar 31 Des 2026 jika ritme dua mingguan setelah Beta 2 (17 Des 2026) berlanjut"
         },
-        "targetDate": "2026-12-18",
+        "targetDate": "2026-12-31",
         "status": "cadence",
         "detail": {
-          "en": "Projected next Android 18 beta build based on Google's biweekly cadence following Beta 1 on 4 Dec 2026; exact date unconfirmed.",
-          "id": "Perkiraan build beta Android 18 berikutnya berdasarkan ritme dua mingguan setelah Beta 1 pada 4 Des 2026; tanggal pastinya belum dikonfirmasi."
+          "en": "Google shipped Beta 1 on 3–4 Dec 2026 and Beta 2 on 17 Dec 2026 on its promised biweekly beta cadence.",
+          "id": "Google merilis Beta 1 pada 3–4 Des 2026 dan Beta 2 pada 17 Des 2026 sesuai jadwal beta dua mingguan."
         }
       },
       {
@@ -69,25 +69,25 @@
         "kind": "major",
         "title": {
           "en": "Android 18 Platform Stability",
-          "id": "Platform Stability Android 18"
+          "id": "Stabilitas Platform Android 18"
         },
         "window": {
-          "en": "Targeted for February 2027 (final SDK/NDK APIs; exact day unannounced)",
+          "en": "Targeted for February 2027 (final SDK/NDK APIs; exact day unannounced) (confirmed target, exact day TBA by Google/cadence: February 2027 · date TBC by Google/cadence (typical))",
           "id": "Ditargetkan Februari 2027 (API SDK/NDK final; tanggal pasti belum diumumkan)"
         },
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Official milestone when Android 18 locks down final API 38 SDK/NDK surfaces and app-facing behaviors.",
-          "id": "Tonggak resmi ketika Android 18 mengunci API 38 SDK/NDK final beserta perilaku sistem yang memengaruhi aplikasi."
+          "en": "Google's confirmed target month for final API 38 SDK/NDK surfaces and app-facing behaviors.",
+          "id": "Bulan target resmi dari Google untuk finalisasi API 38 SDK/NDK dan perilaku sistem bagi aplikasi."
         }
       },
       {
         "id": "android-18-stable",
         "kind": "major",
         "title": {
-          "en": "Android 18 Stable Release",
-          "id": "Rilis Stabil Android 18"
+          "en": "Android 18 stable release",
+          "id": "Rilis stabil Android 18"
         },
         "window": {
           "en": "Q2 2027, most likely June",
@@ -96,16 +96,16 @@
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Projected public release window based on recent Android major-version schedules.",
-          "id": "Perkiraan jadwal rilis publik berdasarkan pola jadwal rilis versi utama Android terkini."
+          "en": "Projected from Android 17's June 2026 stable release schedule; exact launch date not yet announced.",
+          "id": "Diproyeksikan dari jadwal rilis stabil Android 17 pada Juni 2026; tanggal pasti belum diumumkan."
         }
       },
       {
         "id": "rumor-app-lock",
         "kind": "major",
         "title": {
-          "en": "Native individual app lock",
-          "id": "Kunci aplikasi individual bawaan"
+          "en": "Individual app lock",
+          "id": "Kunci aplikasi individual"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
@@ -114,8 +114,8 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "System-level per-app locking observed in Canary builds, not yet shipped in stable Android.",
-          "id": "Fitur penguncian per aplikasi di level sistem yang terlihat di build Canary dan belum hadir di versi stabil."
+          "en": "Built-in app locking spotted in Canary testing, not yet released in stable Android.",
+          "id": "Fitur kunci aplikasi bawaan terlihat di pengujian Canary, belum hadir di rilis stabil."
         }
       },
       {
@@ -127,31 +127,31 @@
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
-          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · jadwal aktivasi belum diketahui"
+          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · jadwal aktif belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Firmware preparations to throttle non-compliant or revoked Qi wireless chargers.",
-          "id": "Persiapan firmware untuk membatasi daya pengisian pada charger nirkabel Qi yang sertifikasinya dicabut."
+          "en": "Firmware groundwork in Android 18 Beta 1 prepares to throttle wireless chargers whose Qi certification is revoked.",
+          "id": "Persiapan firmware di Android 18 Beta 1 untuk membatasi daya charger nirkabel yang sertifikasi Qi-nya dicabut."
         }
       },
       {
         "id": "rumor-wireless-charging-hal",
         "kind": "major",
         "title": {
-          "en": "Standardized wireless charging HAL",
-          "id": "HAL pengisian daya nirkabel terstandarisasi"
+          "en": "Standard wireless charging HAL",
+          "id": "HAL pengisian nirkabel standar"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
-          "id": "Terlihat di APK teardown Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Terlihat di teardown APK Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Hints at a standardized hardware abstraction layer for wireless charging management.",
-          "id": "Indikasi lapisan abstraksi perangkat keras standar untuk pengelolaan pengisian nirkabel."
+          "en": "Teardown hints at a standardized HAL for wireless charging across Android devices.",
+          "id": "Teardown mengindikasikan HAL standar untuk pengisian daya nirkabel di perangkat Android."
         }
       },
       {
@@ -159,35 +159,35 @@
         "kind": "major",
         "title": {
           "en": "AV2 video codec groundwork",
-          "id": "Fondasi codec video AV2"
+          "id": "Persiapan awal codec video AV2"
         },
         "window": {
           "en": "Groundwork spotted in Android 18 Beta 1 · official timing unknown",
-          "id": "Fondasi terlihat di Android 18 Beta 1 · jadwal resmi belum diketahui"
+          "id": "Persiapan terlihat di Android 18 Beta 1 · jadwal resmi belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Early platform groundwork for next-generation AV2 video decoding support.",
-          "id": "Fondasi awal di level platform untuk dukungan dekode video generasi berikutnya, AV2."
+          "en": "Early code references point to future AV2 media codec support.",
+          "id": "Referensi kode awal mengarah pada dukungan codec media AV2 di masa mendatang."
         }
       },
       {
         "id": "rumor-prefix-call-blocking",
         "kind": "major",
         "title": {
-          "en": "Call blocking by area code or prefix",
+          "en": "Blocking calls by area code or prefix",
           "id": "Blokir panggilan berdasarkan kode area atau awalan nomor"
         },
         "window": {
           "en": "Spotted in APK teardown for Android 18 · timing unknown",
-          "id": "Terlihat di APK teardown Android 18 · jadwal belum diketahui"
+          "id": "Terlihat di teardown APK Android 18 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown hints at native filtering rules for blocking calls matching specific number prefixes.",
-          "id": "Temuan teardown mengisyaratkan aturan penyaringan bawaan untuk memblokir panggilan dengan awalan nomor tertentu."
+          "en": "Unannounced call-blocking filters by prefix or area code spotted in teardown.",
+          "id": "Filter blokir panggilan berdasarkan awalan atau kode area ditemukan dalam teardown."
         }
       },
       {
@@ -195,25 +195,25 @@
         "kind": "major",
         "title": {
           "en": "Separate voice and device audio tracks in screen recordings",
-          "id": "Trek audio suara dan perangkat terpisah di rekaman layar"
+          "id": "Trek audio suara dan perangkat terpisah saat rekam layar"
         },
         "window": {
           "en": "Working via APK teardown in Android 18 Beta 1 · timing unknown",
-          "id": "Berfungsi lewat APK teardown di Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Berfungsi lewat teardown APK di Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "In-development screen recorder option to isolate microphone voice from internal device audio.",
-          "id": "Opsi perekam layar dalam pengembangan untuk memisahkan suara mikrofon dari audio internal perangkat."
+          "en": "Hidden screen recorder option to keep mic and internal audio on separate tracks.",
+          "id": "Opsi tersembunyi perekam layar untuk memisahkan trek mikrofon dan audio sistem."
         }
       },
       {
         "id": "rumor-approximate-location-ui",
         "kind": "major",
         "title": {
-          "en": "Stricter approximate-location controls and Settings clarity",
-          "id": "Kontrol lokasi perkiraan lebih ketat dan kejelasan di Setelan"
+          "en": "Stricter approximate-location toggle and clarity",
+          "id": "Sakelar lokasi perkiraan lebih ketat dan penjelasan baru"
         },
         "window": {
           "en": "Hidden switch spotted in Android 18 Beta 1 teardown · timing unknown",
@@ -222,16 +222,16 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Hidden Settings controls clarifying which apps use approximate location and adding a stricter toggle.",
-          "id": "Kontrol tersembunyi di Setelan untuk memperjelas aplikasi pengguna lokasi perkiraan beserta opsi pembatasan lebih ketat."
+          "en": "Settings clarity improvements and a hidden stricter switch for approximate location.",
+          "id": "Peningkatan kejelasan di Setelan dan sakelar tersembunyi yang lebih ketat untuk lokasi perkiraan."
         }
       },
       {
         "id": "rumor-quantum-resistant-encryption",
         "kind": "major",
         "title": {
-          "en": "Default quantum-resistant app encryption",
-          "id": "Enkripsi aplikasi tahan-kuantum secara bawaan"
+          "en": "Quantum-resistant app encryption by default",
+          "id": "Enkripsi aplikasi tahan kuantum secara default"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 code teardown · unannounced",
@@ -240,44 +240,62 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Code references in Android 18 Beta 1 enabling post-quantum cryptographic protections by default.",
-          "id": "Referensi kode di Android 18 Beta 1 yang mengaktifkan perlindungan kriptografi pasca-kuantum secara bawaan."
+          "en": "Code references in Beta 1 point toward quantum-resistant encryption defaults.",
+          "id": "Referensi kode di Beta 1 mengarah pada enkripsi tahan kuantum sebagai bawaan."
         }
       },
       {
         "id": "rumor-third-party-assistant-roles",
         "kind": "major",
         "title": {
-          "en": "Gemini-like system privileges for rival AI assistants",
-          "id": "Hak akses sistem setara Gemini untuk asisten AI pihak ketiga"
+          "en": "Gemini-like privileges for third-party AI assistants",
+          "id": "Hak istimewa setara Gemini untuk asisten AI pihak ketiga"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · unannounced",
-          "id": "Terlihat di APK teardown Android 18 Beta 1 · belum diumumkan"
+          "id": "Terlihat di teardown APK Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "APK teardown indications that competing AI assistants could gain broader system-level privileges.",
-          "id": "Indikasi dari APK teardown bahwa asisten AI pesaing berpotensi memperoleh hak akses sistem yang lebih luas."
+          "en": "Teardown suggests rival AI assistants could gain deeper system privileges.",
+          "id": "Teardown mengisyaratkan asisten AI pesaing dapat memperoleh hak akses sistem yang lebih dalam."
         }
       },
       {
         "id": "rumor-gemini-find-hub-people",
         "kind": "major",
         "title": {
-          "en": "Locate friends and family via Gemini in Find Hub",
-          "id": "Lacak teman dan keluarga via Gemini di Find Hub"
+          "en": "Locate friends and family via Gemini and Find Hub",
+          "id": "Lacak teman dan keluarga lewat Gemini dan Find Hub"
         },
         "window": {
           "en": "Spotted in APK teardown · may require Android 16 or newer · timing unknown",
-          "id": "Terlihat di APK teardown · kemungkinan butuh Android 16 ke atas · jadwal belum diketahui"
+          "id": "Terlihat di teardown APK · mungkin butuh Android 16+ · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced integration spotted in APK teardown to let Gemini locate people through Find Hub, potentially limited to Android 16 and newer.",
-          "id": "Integrasi belum resmi yang ditemukan di APK teardown agar Gemini bisa melacak orang melalui Find Hub, berpotensi terbatas untuk Android 16 ke atas."
+          "en": "Unannounced Gemini integration for checking friends and family locations through Find Hub.",
+          "id": "Integrasi Gemini yang belum diumumkan untuk melacak lokasi teman dan keluarga lewat Find Hub."
+        }
+      },
+      {
+        "id": "rumor-beta2-hilight-pin-hotspot",
+        "kind": "major",
+        "title": {
+          "en": "Pixel HiLight, forgotten PIN tools & hotspot device access",
+          "id": "Pixel HiLight, alat lupa PIN & akses perangkat hotspot"
+        },
+        "window": {
+          "en": "Spotted in preparation in Android 18 Beta 2 · timing unknown",
+          "id": "Terlihat dalam persiapan di Android 18 Beta 2 · jadwal belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Android Authority spotted early preparation in Beta 2 for Pixel HiLight updates, forgotten PIN tools, and easier Wi-Fi hotspot device access management.",
+          "id": "Android Authority menemukan persiapan awal di Beta 2 untuk pembaruan Pixel HiLight, alat bantu lupa PIN, dan pengaturan akses perangkat Wi-Fi hotspot yang lebih mudah."
         }
       }
     ]
@@ -879,6 +897,25 @@
       "tagline": {
         "en": "Rapid follow-up beta resolving notification reply, Health Connect, and Bluetooth LE Audio bugs.",
         "id": "Beta lanjutan cepat yang membereskan bug balasan notifikasi, Health Connect, dan Bluetooth LE Audio."
+      }
+    },
+    {
+      "id": "android-18-beta2",
+      "section": "current",
+      "number": "18 Beta 2",
+      "codename": "Not announced",
+      "apiLevel": "38",
+      "releaseDate": "17 Dec 2026",
+      "support": "beta",
+      "supportNote": {
+        "en": "Released 17 Dec 2026 (build DP21.261204.009, 2026-12-05 security patch) for supported Pixels and x86/ARM emulators; runs on a biweekly schedule.",
+        "id": "Dirilis 17 Des 2026 (build DP21.261204.009, patch keamanan 2026-12-05) untuk Pixel yang didukung dan emulator x86/ARM dengan jadwal dua mingguan."
+      },
+      "era": "",
+      "order": 6,
+      "tagline": {
+        "en": "Biweekly Beta 2 build focused on Beta 1 regressions and stability fixes",
+        "id": "Rilis Beta 2 dua mingguan yang berfokus pada perbaikan regresi dan stabilitas Beta 1"
       }
     }
   ],
@@ -4390,6 +4427,64 @@
       },
       "order": 100109,
       "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "auto-a18-beta2-hilight-pin-hotspot",
+      "versionId": "android-18-beta2",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/08/Pixel-11-HiLight-Studio-Rainbow-3-scaled.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-beta-2-whats-new-3747950/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 Beta 2 prepares Pixel HiLight updates, forgotten PIN tools, and hotspot access controls",
+        "id": "Android 18 Beta 2 siapkan fitur Pixel HiLight, alat bantu lupa PIN, dan kontrol akses hotspot"
+      },
+      "summary": {
+        "en": "Early inspection of Android 18 Beta 2 reveals unannounced work on Pixel HiLight functionality, forgotten PIN recovery tools, and easier Wi-Fi hotspot device access management.",
+        "id": "Penelusuran awal Android 18 Beta 2 mengungkap persiapan fitur yang belum diumumkan untuk Pixel HiLight, alat lupa PIN, dan pengelolaan akses perangkat Wi-Fi hotspot."
+      },
+      "pointers": {
+        "en": [
+          "Spotted in Android 18 Beta 2; not listed in Google's official Beta 2 release notes.",
+          "Points toward upcoming Pixel HiLight functionality and dedicated tools for forgotten PINs.",
+          "Suggests a simpler way to manage device access on a Wi-Fi hotspot.",
+          "Activation timing, final UI, and device availability remain unconfirmed."
+        ],
+        "id": [
+          "Ditemukan di Android 18 Beta 2 dan belum tercantum dalam catatan rilis resmi Google.",
+          "Mengarah pada pengembangan fungsionalitas baru Pixel HiLight dan alat bantu untuk skenario lupa PIN.",
+          "Mengindikasikan cara yang lebih mudah untuk mengatur akses perangkat pada Wi-Fi hotspot.",
+          "Jadwal pengaktifan, tampilan final, dan ketersediaan perangkat belum terkonfirmasi."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Even though Android 18 Beta 2 officially focuses on bug fixes, early inspections of the new software suggest Google is quietly building helpful quality-of-life upgrades behind the scenes. According to Android Authority, Beta 2 includes groundwork for three notable additions: new Pixel HiLight functionality, tools designed to help when you forget your PIN, and a simpler way to manage which devices can connect to your Wi-Fi hotspot. Think of the hotspot control like a guest list for your phone's internet—making it easier to see and control who is allowed to tether without digging through clunky menus. Because these pieces are still being prepared inside a beta build and Google has not formally announced them yet, there is no guarantee when they will turn on for everyday users or whether every Pixel model will receive them.",
+          "id": "Meski Android 18 Beta 2 secara resmi berfokus pada perbaikan bug, penelusuran awal terhadap pembaruan ini menunjukkan Google diam-diam sedang menyiapkan fitur praktis di balik layar. Menurut laporan Android Authority, Beta 2 menyimpan persiapan untuk tiga hal baru: fungsionalitas baru Pixel HiLight, alat bantu untuk mengatasi kondisi lupa PIN, serta cara yang lebih mudah untuk mengatur akses perangkat pada Wi-Fi hotspot. Bayangkan pengelolaan hotspot ini seperti daftar tamu untuk internet ponselmu—kamu bisa lebih mudah mengontrol perangkat mana saja yang boleh menumpang koneksi. Karena fitur-fitur ini masih dalam tahap persiapan di dalam versi beta dan belum diumumkan secara resmi oleh Google, belum ada kepastian kapan semuanya akan diaktifkan untuk pengguna umum atau apakah akan hadir langsung di rilis stabil."
+        },
+        "enthusiast": {
+          "en": "Beyond the official Beta 2 changelog, Android Authority reports that Android 18 Beta 2 contains early preparation work for several unannounced features. Specifically, the build points toward new Pixel HiLight functionality, dedicated tools for handling forgotten PINs, and a more straightforward way to manage device access on a Wi-Fi hotspot. Easier hotspot client management has been a long-standing request on stock Android and Pixel UI, where controlling connected devices has historically lagged behind some OEM skins. Similarly, recovery tools for forgotten PINs and expanded Pixel HiLight capabilities signal ongoing refinements across both core platform usability and Pixel-exclusive software. As with other features spotted in early Beta 2 groundwork rather than Google's official release notes, exact user interfaces, hardware eligibility, and activation timelines remain unconfirmed until Google enables them in a future beta or stable release.",
+          "id": "Di luar catatan rilis resmi Beta 2, Android Authority melaporkan bahwa Android 18 Beta 2 memuat persiapan awal untuk sejumlah fitur yang belum diumumkan. Secara spesifik, temuan dalam build ini mengarah pada fungsionalitas baru Pixel HiLight, alat bantu untuk skenario lupa PIN, serta cara yang lebih praktis untuk mengelola akses perangkat pada Wi-Fi hotspot. Pengaturan klien hotspot yang lebih mudah memang sudah lama dinantikan di Pixel UI karena kontrol perangkat terhubung pada Android bawaan selama ini terasa tertinggal dibanding beberapa antarmuka pabrikan lain. Sementara itu, alat bantu lupa PIN dan pengembangan Pixel HiLight menunjukkan penyempurnaan di sisi utilitas sistem maupun fitur khas Pixel. Karena masih berupa persiapan awal di Beta 2 dan belum tercantum di dokumentasi resmi Google, antarmuka final maupun jadwal rilisnya masih berstatus rumor."
+        },
+        "developer": {
+          "en": "While Google's official Android 18 Beta 2 release notes list only stability and compatibility fixes, Android Authority's examination of the build indicates unannounced work in progress across multiple system components. The findings point to groundwork for expanded Pixel HiLight functionality, new tooling around forgotten PIN recovery, and streamlined management of Wi-Fi hotspot device access. Because these capabilities are not documented in the Android 18 Beta 2 API overview or official changelog, developers should treat them as unconfirmed platform or Pixel-layer experiments rather than committed API 38 surface area. Their presence in Beta 2 suggests active staging in system apps or framework settings, though Google has not confirmed implementation details, behavioral changes, or whether any related APIs will ship before Android 18 reaches Platform Stability in February 2027.",
+          "id": "Meski release notes resmi Android 18 Beta 2 hanya mencantumkan perbaikan stabilitas dan kompatibilitas, pemeriksaan Android Authority terhadap build tersebut mengindikasikan pekerjaan yang belum diumumkan pada beberapa komponen sistem. Temuan tersebut mencakup persiapan fungsionalitas baru Pixel HiLight, tooling baru untuk penanganan lupa PIN, serta manajemen akses perangkat Wi-Fi hotspot yang lebih ringkas. Karena belum terdokumentasi di ringkasan API Android 18 Beta 2 maupun changelog resmi, developer sebaiknya memperlakukan temuan ini sebagai eksperimen platform atau lapisan Pixel yang belum terkonfirmasi, bukan bagian final dari surface API 38. Keberadaannya di Beta 2 menunjukkan proses staging aktif di aplikasi sistem atau framework Settings, namun Google belum mengonfirmasi detail teknis maupun apakah fitur tersebut akan aktif sebelum Platform Stability pada Februari 2027."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Managing which laptops or tablets are permitted to stay connected to a phone's Wi-Fi hotspot.",
+          "Relying on upcoming recovery tools if a device lock-screen PIN is forgotten.",
+          "Waiting to see whether Pixel HiLight additions arrive in later Android 18 betas or a Pixel Drop."
+        ],
+        "id": [
+          "Mengatur laptop atau tablet mana saja yang diizinkan tetap terhubung ke Wi-Fi hotspot ponsel.",
+          "Mengandalkan alat bantu pemulihan jika pengguna lupa PIN layar kunci.",
+          "Menunggu apakah pembaruan Pixel HiLight hadir di beta Android 18 berikutnya atau Pixel Drop."
+        ]
+      },
+      "order": 100065,
+      "publishedAt": "2026-12-18"
     }
   ]
 }
