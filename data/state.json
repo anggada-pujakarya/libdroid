@@ -2,47 +2,47 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     },
     "dev-latest-updates": {
       "hash": "b9a486000cca69b019f490e8430f3b74bdbb0012e0e03cd04719e1e80a95091a",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     },
     "dev-blog": {
       "hash": "55f3a118ffe45b2424cdb02582dc4c979c75e6e598fd078549b181aa96ceaaac",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     },
     "9to5google-android": {
       "hash": "cad3de4915789f229a72c1a20577d3dd9ac4f6eec36e9f0ff47bd8581ba68838",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     },
     "android-authority": {
       "hash": "99a54c96477a707d5063b96409441cde63c44b75dbea6caeae8f52a6a59c4533",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     },
     "android-police": {
       "hash": "5ce297745349ce999f2a7ff7d0741f476cd2014fd6499f7377ca4142bd401062",
-      "checkedAt": "2026-12-20T11:34:58+07:00"
+      "checkedAt": "2026-12-20T17:30:38+07:00"
     }
   },
   "seenLinks": [
@@ -645,7 +645,7 @@
     "https://www.androidpolice.com/i-know-how-motos-rival-can-beat-galaxy-z-fold-8/",
     "https://www.androidpolice.com/google-tasks-with-gemini-is-the-only-to-do-setup-i-need-for-solo-work/"
   ],
-  "lastRunWib": "2026-12-20T11:34:58+07:00",
+  "lastRunWib": "2026-12-20T17:30:38+07:00",
   "lastGeminiRunWib": "2026-12-18T07:50:15+07:00",
-  "lastGeminiFailureWib": "2026-12-20T11:34:58+07:00"
+  "lastGeminiFailureWib": "2026-12-20T17:30:38+07:00"
 }
