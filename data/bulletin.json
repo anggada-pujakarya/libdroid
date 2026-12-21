@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-21T11:59:41+07:00",
-  "lastContentUpdatedWib": "2026-12-18T07:50:15+07:00",
+  "lastCheckedWib": "2026-12-21T19:29:49+07:00",
+  "lastContentUpdatedWib": "2026-12-21T19:29:49+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -33,25 +33,25 @@
         "kind": "qpr",
         "title": {
           "en": "Android 17 QPR3 stable",
-          "id": "Android 17 QPR3 stabil"
+          "id": "Rilis stabil Android 17 QPR3"
         },
         "window": {
           "en": "Beta 6 out 16 Dec 2026 · stable expected around March 2027",
-          "id": "Beta 6 rilis 16 Des 2026 · rilis stabil diperkirakan sekitar Maret 2027"
+          "id": "Beta 6 rilis 16 Des 2026 · versi stabil diperkirakan sekitar Maret 2027"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Android 17 QPR3 Beta is winding down alongside the start of Android 18 Beta; stable QPR3 follows Google's March quarterly cadence.",
-          "id": "Android 17 QPR3 Beta mulai berakhir seiring dimulainya Android 18 Beta; rilis stabil mengikuti pola kuartalan Maret."
+          "en": "Follows the quarterly Pixel Feature Drop rhythm after Android 17 QPR2 (Nov/Dec 2026).",
+          "id": "Mengikuti siklus kuartalan Feature Drop setelah Android 17 QPR2 (Nov/Des 2026)."
         }
       },
       {
         "id": "android-18-next-beta",
         "kind": "major",
         "title": {
-          "en": "Android 18 Beta 3 (next biweekly drop?)",
-          "id": "Android 18 Beta 3 (rilis dua mingguan berikutnya?)"
+          "en": "Next Android 18 Beta",
+          "id": "Beta Android 18 berikutnya"
         },
         "window": {
           "en": "Around 31 Dec 2026 if the biweekly rhythm after Beta 2 (17 Dec 2026) holds",
@@ -60,8 +60,8 @@
         "targetDate": "2026-12-31",
         "status": "cadence",
         "detail": {
-          "en": "Google shipped Beta 1 on 3–4 Dec 2026 and Beta 2 on 17 Dec 2026 on its promised biweekly beta cadence.",
-          "id": "Google merilis Beta 1 pada 3–4 Des 2026 dan Beta 2 pada 17 Des 2026 sesuai jadwal beta dua mingguan."
+          "en": "Projected from Google's biweekly Android 18 beta cadence following Beta 2 on 17 December 2026.",
+          "id": "Proyeksi berdasarkan ritme rilis beta dua mingguan Google setelah Beta 2 pada 17 Desember 2026."
         }
       },
       {
@@ -69,17 +69,17 @@
         "kind": "major",
         "title": {
           "en": "Android 18 Platform Stability",
-          "id": "Stabilitas Platform Android 18"
+          "id": "Platform Stability Android 18"
         },
         "window": {
-          "en": "Targeted for February 2027 (final SDK/NDK APIs; exact day unannounced) (confirmed target, exact day TBA by Google/cadence: February 2027 · date TBC by Google/cadence (typical))",
-          "id": "Ditargetkan Februari 2027 (API SDK/NDK final; tanggal pasti belum diumumkan)"
+          "en": "Targeted for February 2027 (final SDK/NDK APIs; exact day unannounced)",
+          "id": "Ditargetkan pada Februari 2027 (SDK/NDK final; tanggal pasti belum diumumkan)"
         },
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Google's confirmed target month for final API 38 SDK/NDK surfaces and app-facing behaviors.",
-          "id": "Bulan target resmi dari Google untuk finalisasi API 38 SDK/NDK dan perilaku sistem bagi aplikasi."
+          "en": "Confirmed target month from Google for final SDK/NDK APIs and app-facing system behaviors, with the exact day TBA.",
+          "id": "Bulan target resmi dari Google untuk finalisasi API SDK/NDK dan perilaku sistem, sedangkan tanggal pastinya menyusul."
         }
       },
       {
@@ -96,26 +96,26 @@
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Projected from Android 17's June 2026 stable release schedule; exact launch date not yet announced.",
-          "id": "Diproyeksikan dari jadwal rilis stabil Android 17 pada Juni 2026; tanggal pasti belum diumumkan."
+          "en": "Estimated from Google's recent Q2 major Android release cadence; exact launch date unconfirmed.",
+          "id": "Perkiraan berdasarkan pola rilis utama Android pada Kuartal II belakangan ini; tanggal pasti belum dikonfirmasi."
         }
       },
       {
         "id": "rumor-app-lock",
         "kind": "major",
         "title": {
-          "en": "Individual app lock",
-          "id": "Kunci aplikasi individual"
+          "en": "Native individual app lock",
+          "id": "Penguncian aplikasi individual bawaan"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
-          "id": "Terlihat di build Canary · jadwal belum diketahui"
+          "id": "Terlihat di build Canary · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Built-in app locking spotted in Canary testing, not yet released in stable Android.",
-          "id": "Fitur kunci aplikasi bawaan terlihat di pengujian Canary, belum hadir di rilis stabil."
+          "en": "Unannounced feature seen in test builds; absent from Android 17 stable.",
+          "id": "Fitur belum diumumkan yang sempat muncul di build uji coba; belum hadir di Android 17 stabil."
         }
       },
       {
@@ -127,13 +127,13 @@
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
-          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · jadwal aktif belum diketahui"
+          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · waktu aktif belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Firmware groundwork in Android 18 Beta 1 prepares to throttle wireless chargers whose Qi certification is revoked.",
-          "id": "Persiapan firmware di Android 18 Beta 1 untuk membatasi daya charger nirkabel yang sertifikasi Qi-nya dicabut."
+          "en": "Firmware preparation spotted in Android 18 Beta 1; Google has not announced enforcement.",
+          "id": "Persiapan firmware ditemukan pada Android 18 Beta 1; Google belum mengumumkan penerapannya."
         }
       },
       {
@@ -141,17 +141,17 @@
         "kind": "major",
         "title": {
           "en": "Standard wireless charging HAL",
-          "id": "HAL pengisian nirkabel standar"
+          "id": "HAL pengisian daya nirkabel standar"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
-          "id": "Terlihat di teardown APK Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Terlihat di bongkar APK Android 18 Beta 1 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown hints at a standardized HAL for wireless charging across Android devices.",
-          "id": "Teardown mengindikasikan HAL standar untuk pengisian daya nirkabel di perangkat Android."
+          "en": "Early code hints at a unified wireless charging interface across Android devices.",
+          "id": "Kode awal mengisyaratkan antarmuka pengisian daya nirkabel yang lebih seragam di perangkat Android."
         }
       },
       {
@@ -159,35 +159,35 @@
         "kind": "major",
         "title": {
           "en": "AV2 video codec groundwork",
-          "id": "Persiapan awal codec video AV2"
+          "id": "Fondasi codec video AV2"
         },
         "window": {
           "en": "Groundwork spotted in Android 18 Beta 1 · official timing unknown",
-          "id": "Persiapan terlihat di Android 18 Beta 1 · jadwal resmi belum diketahui"
+          "id": "Fondasi terlihat di Android 18 Beta 1 · jadwal resmi belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Early code references point to future AV2 media codec support.",
-          "id": "Referensi kode awal mengarah pada dukungan codec media AV2 di masa mendatang."
+          "en": "Early media groundwork found in Beta 1 without an official rollout commitment.",
+          "id": "Persiapan media awal ditemukan di Beta 1 tanpa komitmen jadwal rilis resmi."
         }
       },
       {
         "id": "rumor-prefix-call-blocking",
         "kind": "major",
         "title": {
-          "en": "Blocking calls by area code or prefix",
-          "id": "Blokir panggilan berdasarkan kode area atau awalan nomor"
+          "en": "Area-code and prefix call blocking",
+          "id": "Pemblokiran panggilan berdasarkan kode area atau awalan nomor"
         },
         "window": {
           "en": "Spotted in APK teardown for Android 18 · timing unknown",
-          "id": "Terlihat di teardown APK Android 18 · jadwal belum diketahui"
+          "id": "Terlihat di bongkar APK untuk Android 18 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced call-blocking filters by prefix or area code spotted in teardown.",
-          "id": "Filter blokir panggilan berdasarkan awalan atau kode area ditemukan dalam teardown."
+          "en": "Teardown evidence suggests future support for blocking calls by prefix or area code.",
+          "id": "Temuan bongkar APK mengisyaratkan dukungan blokir panggilan berdasarkan awalan nomor di masa mendatang."
         }
       },
       {
@@ -195,35 +195,35 @@
         "kind": "major",
         "title": {
           "en": "Separate voice and device audio tracks in screen recordings",
-          "id": "Trek audio suara dan perangkat terpisah saat rekam layar"
+          "id": "Jalur audio suara dan perangkat terpisah di rekaman layar"
         },
         "window": {
           "en": "Working via APK teardown in Android 18 Beta 1 · timing unknown",
-          "id": "Berfungsi lewat teardown APK di Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Ditemukan lewat bongkar APK di Android 18 Beta 1 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Hidden screen recorder option to keep mic and internal audio on separate tracks.",
-          "id": "Opsi tersembunyi perekam layar untuk memisahkan trek mikrofon dan audio sistem."
+          "en": "Unannounced screen recorder enhancement spotted in Beta 1 teardown.",
+          "id": "Peningkatan perekam layar yang belum diumumkan, ditemukan melalui bongkar APK Beta 1."
         }
       },
       {
         "id": "rumor-approximate-location-ui",
         "kind": "major",
         "title": {
-          "en": "Stricter approximate-location toggle and clarity",
-          "id": "Sakelar lokasi perkiraan lebih ketat dan penjelasan baru"
+          "en": "Stricter approximate-location controls",
+          "id": "Kontrol lokasi perkiraan yang lebih ketat"
         },
         "window": {
           "en": "Hidden switch spotted in Android 18 Beta 1 teardown · timing unknown",
-          "id": "Sakelar tersembunyi terlihat di teardown Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Opsi tersembunyi terlihat di bongkar APK Android 18 Beta 1 · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Settings clarity improvements and a hidden stricter switch for approximate location.",
-          "id": "Peningkatan kejelasan di Setelan dan sakelar tersembunyi yang lebih ketat untuk lokasi perkiraan."
+          "en": "Hidden toggle discovered in Beta 1 teardown; not officially confirmed.",
+          "id": "Opsi tersembunyi ditemukan pada bongkar APK Beta 1; belum dikonfirmasi resmi."
         }
       },
       {
@@ -231,52 +231,52 @@
         "kind": "major",
         "title": {
           "en": "Quantum-resistant app encryption by default",
-          "id": "Enkripsi aplikasi tahan kuantum secara default"
+          "id": "Enkripsi aplikasi tahan-kuantum secara bawaan"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 code teardown · unannounced",
-          "id": "Terlihat di teardown kode Android 18 Beta 1 · belum diumumkan"
+          "id": "Terlihat di bongkar kode Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Code references in Beta 1 point toward quantum-resistant encryption defaults.",
-          "id": "Referensi kode di Beta 1 mengarah pada enkripsi tahan kuantum sebagai bawaan."
+          "en": "Code references point to post-quantum encryption defaults under testing in Beta 1.",
+          "id": "Referensi kode mengarah pada pengujian enkripsi pasca-kuantum bawaan di Beta 1."
         }
       },
       {
         "id": "rumor-third-party-assistant-roles",
         "kind": "major",
         "title": {
-          "en": "Gemini-like privileges for third-party AI assistants",
-          "id": "Hak istimewa setara Gemini untuk asisten AI pihak ketiga"
+          "en": "Gemini-like privileges for rival AI assistants",
+          "id": "Hak akses setara Gemini untuk asisten AI pihak ketiga"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · unannounced",
-          "id": "Terlihat di teardown APK Android 18 Beta 1 · belum diumumkan"
+          "id": "Terlihat di bongkar APK Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown suggests rival AI assistants could gain deeper system privileges.",
-          "id": "Teardown mengisyaratkan asisten AI pesaing dapat memperoleh hak akses sistem yang lebih dalam."
+          "en": "Teardown hints at expanded system privileges for third-party AI assistants.",
+          "id": "Temuan bongkar APK mengisyaratkan perluasan hak akses sistem untuk asisten AI pesaing."
         }
       },
       {
         "id": "rumor-gemini-find-hub-people",
         "kind": "major",
         "title": {
-          "en": "Locate friends and family via Gemini and Find Hub",
-          "id": "Lacak teman dan keluarga lewat Gemini dan Find Hub"
+          "en": "Gemini Find Hub people lookup",
+          "id": "Pencarian lokasi orang lewat Gemini dan Find Hub"
         },
         "window": {
           "en": "Spotted in APK teardown · may require Android 16 or newer · timing unknown",
-          "id": "Terlihat di teardown APK · mungkin butuh Android 16+ · jadwal belum diketahui"
+          "id": "Terlihat di bongkar APK · mungkin butuh Android 16 atau lebih baru · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced Gemini integration for checking friends and family locations through Find Hub.",
+          "en": "Unannounced Gemini integration for locating friends and family via Find Hub.",
           "id": "Integrasi Gemini yang belum diumumkan untuk melacak lokasi teman dan keluarga lewat Find Hub."
         }
       },
@@ -284,18 +284,54 @@
         "id": "rumor-beta2-hilight-pin-hotspot",
         "kind": "major",
         "title": {
-          "en": "Pixel HiLight, forgotten PIN tools & hotspot device access",
-          "id": "Pixel HiLight, alat lupa PIN & akses perangkat hotspot"
+          "en": "Pixel HiLight updates, forgotten PIN tools, and hotspot access controls",
+          "id": "Pembaruan Pixel HiLight, alat lupa PIN, dan kontrol akses hotspot"
         },
         "window": {
           "en": "Spotted in preparation in Android 18 Beta 2 · timing unknown",
-          "id": "Terlihat dalam persiapan di Android 18 Beta 2 · jadwal belum diketahui"
+          "id": "Terlihat sedang disiapkan di Android 18 Beta 2 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android Authority spotted early preparation in Beta 2 for Pixel HiLight updates, forgotten PIN tools, and easier Wi-Fi hotspot device access management.",
-          "id": "Android Authority menemukan persiapan awal di Beta 2 untuk pembaruan Pixel HiLight, alat bantu lupa PIN, dan pengaturan akses perangkat Wi-Fi hotspot yang lebih mudah."
+          "en": "In-progress features discovered inside Android 18 Beta 2; not yet publicly rolled out.",
+          "id": "Fitur dalam pengembangan yang ditemukan di Android 18 Beta 2; belum dirilis ke publik."
+        }
+      },
+      {
+        "id": "rumor-related-system-apps",
+        "kind": "major",
+        "title": {
+          "en": "Grouping system apps by shared services",
+          "id": "Pengelompokan aplikasi sistem berdasarkan layanan bersama"
+        },
+        "window": {
+          "en": "Spotted in Android 18 APK teardown (18 Dec 2026) · timing unknown",
+          "id": "Terlihat di bongkar APK Android 18 (18 Des 2026) · waktu rilis belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Android Authority teardown suggests Android 18 may group system apps by the services they provide.",
+          "id": "Temuan bongkar APK Android Authority menyebut Android 18 mungkin mengelompokkan aplikasi sistem sesuai layanannya."
+        }
+      },
+      {
+        "id": "rumor-thumbstick-deadzones",
+        "kind": "major",
+        "title": {
+          "en": "Native thumbstick sensitivity and deadzone tuning",
+          "id": "Pengaturan sensitivitas dan deadzone analog stik bawaan"
+        },
+        "window": {
+          "en": "Reported as an Android 18 rumor (18 Dec 2026) · timing unknown",
+          "id": "Dilaporkan sebagai rumor Android 18 (18 Des 2026) · waktu rilis belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Unconfirmed report suggests Android 18 could let gamers calibrate controller deadzones and sensitivity.",
+          "id": "Laporan belum resmi menyebut Android 18 berpotensi menghadirkan kalibrasi deadzone dan sensitivitas kontroler."
         }
       }
     ]
@@ -4485,6 +4521,174 @@
       },
       "order": 100065,
       "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "auto-a18-related-system-apps",
+      "versionId": "android-18-beta2",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/09/the-system-services-menu-on-a-pixel-8-pro-scaled.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-related-system-apps-apk-teardown-3748451/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 APK teardown hints at grouping system apps by the services they provide",
+        "id": "Bongkar APK Android 18 ungkap rencana pengelompokan aplikasi sistem berdasarkan layanannya"
+      },
+      "summary": {
+        "en": "An APK teardown reported by Android Authority suggests Google is exploring a clearer way in Android 18 to show which system apps work together by grouping them according to the services they provide. Because this was discovered in unfinished code, it remains a rumor and may change or never ship.",
+        "id": "Hasil bongkar APK yang dilaporkan Android Authority mengindikasikan Google sedang menyiapkan cara yang lebih jelas di Android 18 untuk menampilkan aplikasi sistem yang saling bekerja sama berdasarkan layanan yang disediakan. Karena masih berupa kode mentah, fitur ini berstatus rumor dan belum tentu dirilis."
+      },
+      "pointers": {
+        "en": [
+          "Rumor from an Android Authority APK teardown published on 18 December 2026",
+          "Could group background system apps by the underlying services they power together",
+          "Aims to make complex system app dependencies easier to understand in Settings",
+          "Unannounced by Google and not guaranteed to ship in the final Android 18 release"
+        ],
+        "id": [
+          "Rumor dari hasil bongkar APK oleh Android Authority yang terbit pada 18 Desember 2026",
+          "Berpotensi mengelompokkan aplikasi sistem sesuai layanan yang mereka jalankan bersama",
+          "Bertujuan membuat hubungan antar-aplikasi sistem lebih mudah dipahami di menu Pengaturan",
+          "Belum diumumkan resmi oleh Google dan belum tentu hadir di versi final Android 18"
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "If you ever open your phone's full app list and tap 'Show system apps,' you are greeted by dozens of mysterious entries with technical names that make no sense on their own. According to a new leak, Android 18 may tidy up that confusion by grouping those hidden helpers together based on what job they actually do for your phone. Think of it like organizing a kitchen: instead of tossing every random utensil into one giant drawer, spoons, whisks, and measuring cups are sorted by the meal prep task they share. Since this is still a rumor spotted inside test files, we will have to wait and see if Google makes it official.",
+          "id": "Kalau kamu pernah membuka daftar lengkap aplikasi di ponsel lalu memilih 'Tampilkan aplikasi sistem', kamu pasti melihat puluhan nama asing yang membingungkan. Menurut bocoran terbaru, Android 18 berencana merapikan daftar tersebut dengan mengelompokkan aplikasi-aplikasi tersembunyi itu sesuai tugas yang mereka jalankan bersama. Bayangkan seperti merapikan dapur: daripada menumpuk semua alat di satu laci besar, alat masak dikelompokkan berdasarkan fungsinya. Jadi, kalau ada layanan tertentu bermasalah, kamu lebih mudah melihat aplikasi pendukung mana saja yang ikut terlibat. Karena masih berupa rumor dari kode uji coba, kita tunggu saja apakah Google benar-benar merilisnya nanti."
+        },
+        "enthusiast": {
+          "en": "Power users who inspect Android's System Services or App Info screens know how fragmented modern Android internals have become, with core capabilities split across multiple modular system packages and updatable components. An APK teardown reported by Android Authority indicates Android 18 could organize these system apps according to the services they collectively provide. Rather than scrolling through an alphabetical wall of obscure packages, users troubleshooting battery drain, permissions, or background behavior could see related components clustered under one service umbrella. As with any APK teardown, this remains a rumor based on in-development strings and UI scaffolding, meaning Google could refine the layout or hold it past Android 18.",
+          "id": "Pengguna yang sering mengecek menu System Services atau Info Aplikasi pasti paham betapa terpecahnya komponen internal Android modern ke dalam berbagai paket sistem modular. Temuan bongkar APK dari Android Authority menunjukkan Android 18 mungkin akan mengelompokkan aplikasi sistem tersebut berdasarkan layanan yang mereka sediakan bersama. Alih-alih menggulir daftar alfabetis berisi puluhan nama paket teknis yang sulit ditebak fungsinya, pengguna yang melacak konsumsi baterai atau izin aplikasi bisa langsung melihat komponen yang saling terkait dalam satu kelompok layanan. Sebagai temuan bongkar APK, fitur ini masih berstatus rumor dari kode pengembangan dan bisa saja berubah sebelum rilis final."
+        },
+        "developer": {
+          "en": "Modern Android decouples platform functionality across Mainline modules, privileged system APKs, and companion service packages, which often confuses users and even developers inspecting Settings or System Services menus. Based on an Android Authority APK teardown, Android 18 appears to be exploring UI logic that groups system apps by the services they jointly provide. While exact package metadata, manifest declarations, or grouping heuristics have not been documented or confirmed by Google, this direction aligns with Android's broader push for transparency around modular system components. Treat this as a pre-announcement rumor: developers should not rely on specific Settings categorization behavior until official Android 18 documentation or Platform Stability builds confirm it.",
+          "id": "Arsitektur Android modern memisahkan fungsionalitas platform ke dalam modul Mainline, privileged system APK, dan berbagai paket layanan pendukung, yang sering membingungkan saat memeriksa menu Settings atau System Services. Berdasarkan bongkar APK oleh Android Authority, Android 18 tampaknya sedang menjajaki pengelompokan system apps berdasarkan layanan yang mereka sediakan secara bersamaan. Meski detail metadata paket, deklarasi manifest, maupun aturan pengelompokannya belum didokumentasikan secara resmi oleh Google, arah ini sejalan dengan upaya transparansi komponen sistem modular. Karena masih berupa rumor pra-pengumuman, developer sebaiknya tidak mengandalkan struktur kategori Settings tertentu sebelum ada konfirmasi di dokumentasi resmi Android 18."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Inspecting which background system packages work together when troubleshooting a feature",
+          "Understanding modular system app entries without guessing from obscure package names"
+        ],
+        "id": [
+          "Memeriksa paket sistem apa saja yang bekerja bersama saat melacak kendala pada suatu fitur",
+          "Memahami fungsi komponen sistem modular tanpa perlu menebak dari nama paket teknis"
+        ]
+      },
+      "order": 100066,
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "auto-a18-thumbstick-deadzones",
+      "versionId": "android-18-beta2",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2022/06/GameSir-X3-controller-with-Genshin-Impact.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-thumbstick-sensitivity-deadzone-controls-3748334/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 rumor points to native controller thumbstick sensitivity and deadzone controls",
+        "id": "Rumor Android 18 sebut adanya pengaturan sensitivitas dan deadzone stik kontroler bawaan"
+      },
+      "summary": {
+        "en": "A report from Android Authority indicates Android 18 may let players fine-tune analog thumbstick deadzones and sensitivity directly at the system level. Because Google has not officially announced this capability, it is currently treated as a rumor.",
+        "id": "Laporan dari Android Authority menyebut Android 18 berpotensi memberi pemain kendali langsung untuk mengatur deadzone dan sensitivitas analog stik di tingkat sistem. Karena Google belum mengumumkannya secara resmi, fitur ini masih berstatus rumor."
+      },
+      "pointers": {
+        "en": [
+          "Rumor reported by Android Authority on 18 December 2026",
+          "May add system-level tuning for analog thumbstick sensitivity and deadzones",
+          "Builds on Android 17's introduction of native game-controller button remapping",
+          "Unconfirmed by Google and could still be adjusted or dropped before Android 18 ships"
+        ],
+        "id": [
+          "Rumor yang dilaporkan Android Authority pada 18 Desember 2026",
+          "Berpotensi menghadirkan penyetelan sensitivitas dan deadzone analog stik langsung dari sistem",
+          "Melanjutkan fondasi pengaturan ulang tombol kontroler bawaan yang hadir di Android 17",
+          "Belum dikonfirmasi Google dan masih mungkin berubah sebelum Android 18 dirilis"
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "If you play mobile games with a physical controller, you might have experienced 'stick drift,' where your character slowly walks on their own even when your thumb is off the analog stick. Right now, fixing that usually requires hoping the game itself has special settings or buying an expensive controller with its own companion app. According to a new rumor, Android 18 could add built-in sliders so you can adjust how sensitive the thumbsticks feel and create a small 'deadzone' around the center that ignores tiny accidental nudges. Think of it like adjusting the steering looseness on a bicycle so it rides smoothly without wobbling. Keep in mind this is still a leak, not an official promise.",
+          "id": "Kalau kamu sering main game di ponsel pakai kontroler fisik, kamu mungkin pernah mengalami masalah saat karakter bergerak sendiri padahal jempolmu tidak menyentuh analog. Biasanya, masalah ini hanya bisa diakali kalau gamenya punya pengaturan khusus atau kontrolernya punya aplikasi pendamping. Menurut rumor terbaru, Android 18 mungkin akan menambahkan pengaturan bawaan agar kamu bisa menyesuaikan sensitivitas analog serta mengatur area tengah yang tidak sensitif terhadap guncangan kecil. Bayangkan seperti menyetel kekencangan setang sepeda supaya tidak goyang saat lurus. Perlu diingat, kabar ini masih berupa rumor dan belum diumumkan resmi oleh Google."
+        },
+        "enthusiast": {
+          "en": "Android 17 took a major step forward for mobile and large-screen gaming by introducing native game-controller remapping, and Android Authority reports that Android 18 could expand those built-in tools with analog thumbstick sensitivity and deadzone calibration. For gamers using telescopic controllers, standard console pads, or aging hardware starting to suffer from stick drift, OS-level deadzone tuning would work universally across games that lack granular input menus. It would also let competitive players dial in tighter response curves without relying on third-party manufacturer utilities. Because this information stems from pre-release findings rather than an official Google announcement, treat it as a promising rumor while Android 18 matures through its beta cycle.",
+          "id": "Android 17 sudah membawa kemajuan besar bagi gaming seluler lewat fitur remapping kontroler bawaan, dan kini Android Authority melaporkan Android 18 berpotensi melanjutkannya dengan kalibrasi sensitivitas serta deadzone untuk thumbstick analog. Bagi pemain yang memakai kontroler jepit atau gamepad lama yang mulai mengalami stick drift, pengaturan deadzone di tingkat sistem akan langsung berlaku di berbagai game meski game tersebut tidak menyediakan opsi kalibrasi sendiri. Pemain juga bisa menyesuaikan respons analog tanpa bergantung pada aplikasi bawaan merek kontroler. Karena belum ada pengumuman resmi dari Google, fitur ini masih berstatus rumor sambil menunggu perkembangan beta Android 18."
+        },
+        "developer": {
+          "en": "Following Android 17's native controller remapping framework, an Android Authority report suggests Android 18 may expose system-level configuration for analog thumbstick deadzones and sensitivity curves. Currently, many Android games implement ad-hoc deadzone filtering on raw MotionEvent axis values, leading to inconsistent feel across titles and devices, especially when paired with drifting hardware. OS-managed axis calibration could standardize input conditioning before events reach games, though Google has not published any APIs, InputDevice hooks, or confirmation yet. Because this remains an unverified rumor, game developers should continue handling axis normalization defensively and watch future Android 18 beta notes for official input pipeline changes.",
+          "id": "Melanjutkan kerangka kerja remapping kontroler bawaan di Android 17, laporan Android Authority mengindikasikan Android 18 mungkin menghadirkan pengaturan sistem untuk deadzone dan sensitivitas analog thumbstick. Selama ini, banyak game Android harus memfilter sendiri nilai axis MotionEvent secara manual sehingga respons kontrol terasa berbeda-beda antar-judul, terutama pada gamepad dengan hardware yang mulai aus. Kalibrasi axis di tingkat OS dapat menstandardisasi pemrosesan input sebelum diterima game, meski Google belum merilis dokumentasi API atau konfirmasi resmi. Karena masih berstatus rumor, developer game sebaiknya tetap menjaga normalisasi input di sisi aplikasi sambil memantau catatan rilis beta Android 18 mendatang."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Eliminating minor analog stick drift at the system level in games that lack deadzone sliders",
+          "Tuning thumbstick responsiveness universally across different mobile controllers and games"
+        ],
+        "id": [
+          "Mengatasi gejala stick drift ringan di tingkat sistem untuk game yang tidak punya pengaturan deadzone",
+          "Menyesuaikan responsivitas analog secara seragam untuk berbagai kontroler dan judul game"
+        ]
+      },
+      "order": 100067,
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "auto-december-2026-android-drop",
+      "versionId": "android-17",
+      "tag": "Platform",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_VideoThumbnail_2096x1182.max-600x600.format-webp.webp",
+      "sourceUrl": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+      "sourceName": "Google Android Blog",
+      "headline": {
+        "en": "December 2026 Android Drop brings tap-to-share photos, video maker, and 3D emoji",
+        "id": "Android Drop Desember 2026 hadirkan berbagi foto sekali ketuk, pembuat video, dan emoji 3D"
+      },
+      "summary": {
+        "en": "Alongside the December 2026 platform release, Google announced the December Android Drop featuring tap-to-share photo sharing, a new video maker for creating polished clips, and expressive 3D emoji updates across Android devices.",
+        "id": "Bersamaan dengan rilis platform Desember 2026, Google mengumumkan Android Drop Desember yang membawa fitur berbagi foto sekali ketuk, pembuat video untuk mengolah klip lebih rapi, serta pembaruan emoji 3D untuk perangkat Android."
+      },
+      "pointers": {
+        "en": [
+          "Officially announced on Google's Android blog on 1 December 2026",
+          "Adds tap-to-share capability for quickly sharing photos with others",
+          "Introduces tools to create polished videos and express yourself using 3D emoji",
+          "Delivered as part of Android's seasonal Feature Drop cadence independent of major OS numbers"
+        ],
+        "id": [
+          "Diumumkan resmi melalui blog Android Google pada 1 Desember 2026",
+          "Menambahkan fitur tap-to-share untuk mengirim momen foto secara cepat",
+          "Menghadirkan pembuat video yang rapi serta ekspresi baru menggunakan emoji 3D",
+          "Dirilis melalui siklus Android Drop berkala di luar pembaruan versi utama sistem operasi"
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "You do not always have to wait for a giant yearly system update to get fun new tricks on your phone. Google's December 2026 Android Drop brings fresh everyday features straight to Android users right in time for the holidays. You can share photos quickly with a simple tap, turn your clips into polished videos using a built-in video maker, and spice up your chats with new 3D emoji. Think of it like your favorite phone getting a seasonal gift box of creative tools without needing to learn a whole new operating system. Availability rolls out across Android apps and services rather than requiring a major Android version upgrade.",
+          "id": "Kamu tidak perlu selalu menunggu pembaruan sistem tahunan yang besar untuk menikmati fitur baru di ponsel. Lewat Android Drop Desember 2026, Google menghadirkan sejumlah fitur praktis langsung ke pengguna Android. Kamu bisa berbagi momen foto dengan cepat hanya lewat sekali ketuk, merapikan rekaman menjadi video yang lebih menarik dengan pembuat video, serta mengekspresikan diri memakai emoji 3D baru. Anggap saja seperti paket kejutan musiman yang menambah alat kreatif di ponselmu tanpa harus mengubah tampilan sistem secara besar-besaran. Fitur-fitur ini disalurkan secara bertahap melalui pembaruan layanan Android."
+        },
+        "enthusiast": {
+          "en": "Published on 1 December 2026 alongside the Android 17 December release, the December Android Drop highlights how Google splits platform-level changes from broader ecosystem features. While Android 17 QPR2 focuses on OS settings like custom accent hues, Auracast voice broadcast, and Advanced Protection guards, the December Android Drop targets everyday sharing and media creation across the wider Android install base. Key additions highlighted by Google include tap-to-share photo transfers, a video maker for producing polished clips, and 3D emoji expression. Because these arrive via Android's modular app and system service updates, users on a wide range of devices can benefit without waiting for OEM firmware schedules.",
+          "id": "Diumumkan pada 1 Desember 2026 berbarengan dengan pembaruan Desember Android 17, Android Drop Desember menegaskan cara Google memisahkan pembaruan inti OS dari fitur ekosistem yang lebih luas. Saat Android 17 QPR2 berfokus pada pengaturan sistem seperti warna aksen kustom, siaran suara Auracast, dan perlindungan lanjutan, Android Drop Desember menyasar kemudahan berbagi dan pembuatan konten di lebih banyak perangkat Android. Sorotan utamanya meliputi berbagi foto sekali ketuk, pembuat video yang lebih rapi, dan emoji 3D. Karena disalurkan lewat pembaruan aplikasi dan layanan sistem modular, lebih banyak pengguna bisa menikmatinya tanpa harus menunggu jadwal update firmware dari masing-masing merek ponsel."
+        },
+        "developer": {
+          "en": "The December 2026 Android Drop reinforces Google's decoupled delivery model, pairing an OS milestone (Android 17 QPR2) with unbundled ecosystem updates distributed via Play services and first-party apps. Announced on 1 December 2026, the drop focuses on consumer-facing media and sharing workflows: tap-to-share photo exchange, video creation tools for polished output, and 3D emoji support. For developers, these seasonal Feature Drops are a reminder that Google increasingly ships high-visibility user experiences outside the traditional AOSP API-level boundary, making consistent testing against updated Google Play services and modern media sharing intents essential even when targeting older Android platform levels.",
+          "id": "Android Drop Desember 2026 kembali menegaskan strategi distribusi terpisah Google, yang memadukan rilis OS seperti Android 17 QPR2 dengan pembaruan ekosistem di luar inti sistem melalui Play services dan aplikasi bawaan. Diumumkan pada 1 Desember 2026, pembaruan ini menitikberatkan pada alur berbagi foto lewat tap-to-share, pembuatan video yang lebih rapi, serta dukungan emoji 3D. Bagi developer, siklus Feature Drop ini menjadi pengingat bahwa fitur populer kini sering hadir di luar batas API level AOSP tradisional, sehingga pengujian kompatibilitas terhadap pembaruan layanan Google Play dan intent berbagi media modern tetap penting meski aplikasi menargetkan versi Android lebih lama."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Sharing holiday or event photos quickly with nearby friends using tap-to-share",
+          "Assembling short clips into polished videos and reacting with 3D emoji in everyday messaging"
+        ],
+        "id": [
+          "Mengirim foto acara atau liburan dengan cepat ke teman di sekitar lewat fitur sekali ketuk",
+          "Mengolah rekaman singkat menjadi video yang rapi dan merespons obrolan dengan emoji 3D"
+        ]
+      },
+      "order": 100110,
+      "publishedAt": "2026-12-21"
     }
   ]
 }
