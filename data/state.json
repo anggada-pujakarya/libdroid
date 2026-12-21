@@ -2,61 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     },
     "dev-latest-updates": {
       "hash": "b9a486000cca69b019f490e8430f3b74bdbb0012e0e03cd04719e1e80a95091a",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     },
     "dev-blog": {
       "hash": "55f3a118ffe45b2424cdb02582dc4c979c75e6e598fd078549b181aa96ceaaac",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     },
     "9to5google-android": {
       "hash": "cad3de4915789f229a72c1a20577d3dd9ac4f6eec36e9f0ff47bd8581ba68838",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     },
     "android-authority": {
-      "hash": "99a54c96477a707d5063b96409441cde63c44b75dbea6caeae8f52a6a59c4533",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "hash": "69c17605ad16d11474f9b132b8b96f30c89561ab23cdd9c51cda7fa1e2994988",
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     },
     "android-police": {
-      "hash": "5ce297745349ce999f2a7ff7d0741f476cd2014fd6499f7377ca4142bd401062",
-      "checkedAt": "2026-12-20T17:30:38+07:00"
+      "hash": "9d97edb5d44ded262b4a97a7e1eda3010002d93f5d687d54f9c1cf937397a1ca",
+      "checkedAt": "2026-12-21T11:59:41+07:00"
     }
   },
   "seenLinks": [
-    "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
-    "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
-    "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
-    "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-    "https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections/",
-    "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-    "https://blog.google/products-and-platforms/products/messages/updated-icons-messages-phone-contacts/",
-    "https://blog.google/products-and-platforms/platforms/android/xreal-aura/",
-    "https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence/",
-    "https://blog.google/products-and-platforms/platforms/android/android-earthquake-alerts-expansion-2026/",
-    "https://blog.google/products-and-platforms/platforms/android/cars-with-google-built-in-google-play-updates/",
     "https://blog.google/products-and-platforms/platforms/android/switch-password-managers/",
     "https://blog.google/products-and-platforms/platforms/android/android-drop-september-2026/",
     "https://blog.google/products-and-platforms/devices/pixel/american-sign-language-sign-to-text-pixel-11/",
@@ -643,9 +632,22 @@
     "https://www.androidpolice.com/i-tested-the-future-of-phone-batteries-and-im-not-waiting-for-it/",
     "https://www.androidpolice.com/i-stopped-using-ai-chatbots-after-moving-to-an-ai-folder-structure-method/",
     "https://www.androidpolice.com/i-know-how-motos-rival-can-beat-galaxy-z-fold-8/",
-    "https://www.androidpolice.com/google-tasks-with-gemini-is-the-only-to-do-setup-i-need-for-solo-work/"
+    "https://www.androidpolice.com/google-tasks-with-gemini-is-the-only-to-do-setup-i-need-for-solo-work/",
+    "https://www.androidauthority.com/open-ai-hey-chatgpt-wake-word-samsung-phones-3748523/",
+    "https://www.androidauthority.com/motorola-razr-flex-27-hands-on-video-leak-3748510/",
+    "https://www.androidauthority.com/google-search-ai-photo-editing-3748154/",
+    "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534/",
+    "https://www.androidpolice.com/stopped-treating-gemini-like-chatgpt-it-became-infinitely-more-useful/",
+    "https://www.androidpolice.com/gamified-obsidian-notes-free-plugin-writing-more/",
+    "https://www.androidpolice.com/ditched-android-launcher-for-claude-build-home-screen-works-better/",
+    "https://www.androidpolice.com/brave-android-app-crucial-settings-change-install/",
+    "https://www.androidpolice.com/googles-now-playing-needs-on-device-detection-to-make-its-listening-stats-useful/",
+    "https://www.androidpolice.com/i-love-my-pixel-but-google-pixel-12-needs-these-6-upgrades-to-excite-me/",
+    "https://www.androidpolice.com/scam-proof-new-android-phone/",
+    "https://www.androidpolice.com/claude-duet-is-replacing-google-gemini-on-my-android/",
+    "https://www.androidpolice.com/clear-sms-open-source-expense-tracker/"
   ],
-  "lastRunWib": "2026-12-20T17:30:38+07:00",
+  "lastRunWib": "2026-12-21T11:59:41+07:00",
   "lastGeminiRunWib": "2026-12-18T07:50:15+07:00",
-  "lastGeminiFailureWib": "2026-12-20T17:30:38+07:00"
+  "lastGeminiFailureWib": "2026-12-21T11:59:41+07:00"
 }
