@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-23T12:39:32+07:00",
-  "lastContentUpdatedWib": "2026-12-22T19:20:14+07:00",
+  "lastCheckedWib": "2026-12-23T18:56:29+07:00",
+  "lastContentUpdatedWib": "2026-12-23T18:56:29+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -32,26 +32,26 @@
         "id": "next-qpr",
         "kind": "qpr",
         "title": {
-          "en": "Android 17 QPR3 stable",
-          "id": "Rilis stabil Android 17 QPR3"
+          "en": "Android 17 QPR3 Stable",
+          "id": "Android 17 QPR3 Stabil"
         },
         "window": {
           "en": "Beta 6 out 16 Dec 2026 · stable expected around March 2027",
-          "id": "Beta 6 rilis 16 Des 2026 · versi stabil diperkirakan sekitar Maret 2027"
+          "id": "Beta 6 rilis 16 Des 2026 · stabil diperkirakan sekitar Maret 2027"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Follows the quarterly Pixel Feature Drop rhythm after Android 17 QPR2 (Nov/Dec 2026).",
-          "id": "Mengikuti siklus kuartalan Feature Drop setelah Android 17 QPR2 (Nov/Des 2026)."
+          "en": "Quarterly platform release following Android 17 QPR3 Beta 6 based on historical QPR cadence.",
+          "id": "Rilis kuartalan setelah Android 17 QPR3 Beta 6 berdasarkan pola jadwal QPR sebelumnya."
         }
       },
       {
         "id": "android-18-next-beta",
         "kind": "major",
         "title": {
-          "en": "Next Android 18 Beta",
-          "id": "Beta Android 18 berikutnya"
+          "en": "Android 18 Next Beta",
+          "id": "Android 18 Beta Berikutnya"
         },
         "window": {
           "en": "Around 31 Dec 2026 if the biweekly rhythm after Beta 2 (17 Dec 2026) holds",
@@ -60,8 +60,8 @@
         "targetDate": "2026-12-31",
         "status": "cadence",
         "detail": {
-          "en": "Projected from Google's biweekly Android 18 beta cadence following Beta 2 on 17 December 2026.",
-          "id": "Proyeksi berdasarkan ritme rilis beta dua mingguan Google setelah Beta 2 pada 17 Desember 2026."
+          "en": "Projected next beta build based on the biweekly cadence following Android 18 Beta 2.",
+          "id": "Proyeksi build beta berikutnya berdasarkan ritme dua mingguan setelah Android 18 Beta 2."
         }
       },
       {
@@ -69,25 +69,25 @@
         "kind": "major",
         "title": {
           "en": "Android 18 Platform Stability",
-          "id": "Platform Stability Android 18"
+          "id": "Stabilitas Platform Android 18"
         },
         "window": {
           "en": "Targeted for February 2027 (final SDK/NDK APIs; exact day unannounced)",
-          "id": "Ditargetkan pada Februari 2027 (SDK/NDK final; tanggal pasti belum diumumkan)"
+          "id": "Ditargetkan Februari 2027 (API SDK/NDK final; tanggal pasti belum diumumkan)"
         },
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Confirmed target month from Google for final SDK/NDK APIs and app-facing system behaviors, with the exact day TBA.",
-          "id": "Bulan target resmi dari Google untuk finalisasi API SDK/NDK dan perilaku sistem, sedangkan tanggal pastinya menyusul."
+          "en": "Confirmed official milestone window when final Android 18 SDK/NDK APIs and app-facing behaviors lock.",
+          "id": "Jendela tonggak resmi yang telah dikonfirmasi saat API SDK/NDK final dan perilaku aplikasi Android 18 dikunci."
         }
       },
       {
         "id": "android-18-stable",
         "kind": "major",
         "title": {
-          "en": "Android 18 stable release",
-          "id": "Rilis stabil Android 18"
+          "en": "Android 18 Stable Release",
+          "id": "Rilis Stabil Android 18"
         },
         "window": {
           "en": "Q2 2027, most likely June",
@@ -96,16 +96,16 @@
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Estimated from Google's recent Q2 major Android release cadence; exact launch date unconfirmed.",
-          "id": "Perkiraan berdasarkan pola rilis utama Android pada Kuartal II belakangan ini; tanggal pasti belum dikonfirmasi."
+          "en": "Expected stable launch window inferred from Google's recent Android release cadence.",
+          "id": "Perkiraan jendela rilis stabil berdasarkan pola peluncuran Android terbaru dari Google."
         }
       },
       {
         "id": "rumor-app-lock",
         "kind": "major",
         "title": {
-          "en": "Native individual app lock",
-          "id": "Penguncian aplikasi individual bawaan"
+          "en": "Native App Lock",
+          "id": "Kunci Aplikasi Bawaan"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
@@ -114,52 +114,52 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced feature seen in test builds; absent from Android 17 stable.",
-          "id": "Fitur belum diumumkan yang sempat muncul di build uji coba; belum hadir di Android 17 stabil."
+          "en": "Unannounced individual app lock capability spotted during Canary testing.",
+          "id": "Kemampuan mengunci aplikasi individual yang belum diumumkan resmi dan terlihat di pengujian Canary."
         }
       },
       {
         "id": "rumor-qi-revocation",
         "kind": "major",
         "title": {
-          "en": "Throttling revoked Qi wireless chargers",
-          "id": "Pembatasan daya charger Qi yang dicabut sertifikasinya"
+          "en": "Revoked Qi Charger Throttling",
+          "id": "Pembatasan Pengisi Daya Qi yang Dicabut Sertifikasinya"
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
-          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · waktu aktif belum diketahui"
+          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · waktu aktivasi belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Firmware preparation spotted in Android 18 Beta 1; Google has not announced enforcement.",
-          "id": "Persiapan firmware ditemukan pada Android 18 Beta 1; Google belum mengumumkan penerapannya."
+          "en": "Firmware references preparing to throttle revoked Qi wireless chargers.",
+          "id": "Referensi firmware yang bersiap membatasi daya pengisi daya nirkabel Qi yang sertifikasinya dicabut."
         }
       },
       {
         "id": "rumor-wireless-charging-hal",
         "kind": "major",
         "title": {
-          "en": "Standard wireless charging HAL",
-          "id": "HAL pengisian daya nirkabel standar"
+          "en": "Standard Wireless Charging HAL",
+          "id": "HAL Pengisian Nirkabel Standar"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
-          "id": "Terlihat di bongkar APK Android 18 Beta 1 · waktu rilis belum diketahui"
+          "id": "Terlihat di APK teardown Android 18 Beta 1 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Early code hints at a unified wireless charging interface across Android devices.",
-          "id": "Kode awal mengisyaratkan antarmuka pengisian daya nirkabel yang lebih seragam di perangkat Android."
+          "en": "Teardown evidence pointing to a standardized wireless charging HAL.",
+          "id": "Temuan teardown yang mengarah pada standarisasi HAL pengisian daya nirkabel."
         }
       },
       {
         "id": "rumor-av2-codec",
         "kind": "major",
         "title": {
-          "en": "AV2 video codec groundwork",
-          "id": "Fondasi codec video AV2"
+          "en": "AV2 Video Codec Groundwork",
+          "id": "Fondasi Codec Video AV2"
         },
         "window": {
           "en": "Groundwork spotted in Android 18 Beta 1 · official timing unknown",
@@ -168,124 +168,124 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Early media groundwork found in Beta 1 without an official rollout commitment.",
-          "id": "Persiapan media awal ditemukan di Beta 1 tanpa komitmen jadwal rilis resmi."
+          "en": "Early platform groundwork for future AV2 video codec support.",
+          "id": "Fondasi awal platform untuk dukungan codec video AV2 di masa mendatang."
         }
       },
       {
         "id": "rumor-prefix-call-blocking",
         "kind": "major",
         "title": {
-          "en": "Area-code and prefix call blocking",
-          "id": "Pemblokiran panggilan berdasarkan kode area atau awalan nomor"
+          "en": "Prefix and Area Code Call Blocking",
+          "id": "Blokir Panggilan Berdasarkan Awalan atau Kode Area"
         },
         "window": {
           "en": "Spotted in APK teardown for Android 18 · timing unknown",
-          "id": "Terlihat di bongkar APK untuk Android 18 · waktu rilis belum diketahui"
+          "id": "Terlihat di APK teardown untuk Android 18 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown evidence suggests future support for blocking calls by prefix or area code.",
-          "id": "Temuan bongkar APK mengisyaratkan dukungan blokir panggilan berdasarkan awalan nomor di masa mendatang."
+          "en": "Unannounced call blocking option filtered by area code or number prefix.",
+          "id": "Opsi pemblokiran panggilan yang belum diumumkan berdasarkan kode area atau awalan nomor."
         }
       },
       {
         "id": "rumor-screen-recording-audio-tracks",
         "kind": "major",
         "title": {
-          "en": "Separate voice and device audio tracks in screen recordings",
-          "id": "Jalur audio suara dan perangkat terpisah di rekaman layar"
+          "en": "Separate Screen Recording Audio Tracks",
+          "id": "Trek Audio Terpisah pada Perekaman Layar"
         },
         "window": {
           "en": "Working via APK teardown in Android 18 Beta 1 · timing unknown",
-          "id": "Ditemukan lewat bongkar APK di Android 18 Beta 1 · waktu rilis belum diketahui"
+          "id": "Berfungsi lewat APK teardown di Android 18 Beta 1 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced screen recorder enhancement spotted in Beta 1 teardown.",
-          "id": "Peningkatan perekam layar yang belum diumumkan, ditemukan melalui bongkar APK Beta 1."
+          "en": "Teardown discovery allowing separate voice and device audio tracks in screen recordings.",
+          "id": "Temuan teardown yang memungkinkan pemisahan trek audio suara dan perangkat saat merekam layar."
         }
       },
       {
         "id": "rumor-approximate-location-ui",
         "kind": "major",
         "title": {
-          "en": "Stricter approximate-location controls",
-          "id": "Kontrol lokasi perkiraan yang lebih ketat"
+          "en": "Stricter Approximate Location Controls",
+          "id": "Kontrol Lokasi Perkiraan yang Lebih Ketat"
         },
         "window": {
           "en": "Hidden switch spotted in Android 18 Beta 1 teardown · timing unknown",
-          "id": "Opsi tersembunyi terlihat di bongkar APK Android 18 Beta 1 · waktu belum diketahui"
+          "id": "Sakelar tersembunyi terlihat di teardown Android 18 Beta 1 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Hidden toggle discovered in Beta 1 teardown; not officially confirmed.",
-          "id": "Opsi tersembunyi ditemukan pada bongkar APK Beta 1; belum dikonfirmasi resmi."
+          "en": "Hidden Settings switch and clarified UI for approximate-location apps.",
+          "id": "Sakelar tersembunyi di Setelan dan tampilan yang diperjelas untuk aplikasi pengguna lokasi perkiraan."
         }
       },
       {
         "id": "rumor-quantum-resistant-encryption",
         "kind": "major",
         "title": {
-          "en": "Quantum-resistant app encryption by default",
-          "id": "Enkripsi aplikasi tahan-kuantum secara bawaan"
+          "en": "Quantum-Resistant App Encryption",
+          "id": "Enkripsi Aplikasi Tahan Kuantum"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 code teardown · unannounced",
-          "id": "Terlihat di bongkar kode Android 18 Beta 1 · belum diumumkan"
+          "id": "Terlihat di teardown kode Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Code references point to post-quantum encryption defaults under testing in Beta 1.",
-          "id": "Referensi kode mengarah pada pengujian enkripsi pasca-kuantum bawaan di Beta 1."
+          "en": "Code teardown showing quantum-resistant app encryption enabled by default in testing.",
+          "id": "Teardown kode yang menunjukkan enkripsi aplikasi tahan kuantum aktif secara default dalam pengujian."
         }
       },
       {
         "id": "rumor-third-party-assistant-roles",
         "kind": "major",
         "title": {
-          "en": "Gemini-like privileges for rival AI assistants",
-          "id": "Hak akses setara Gemini untuk asisten AI pihak ketiga"
+          "en": "Expanded Privileges for Rival AI Assistants",
+          "id": "Hak Akses Diperluas untuk Asisten AI Pihak Ketiga"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · unannounced",
-          "id": "Terlihat di bongkar APK Android 18 Beta 1 · belum diumumkan"
+          "id": "Terlihat di APK teardown Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown hints at expanded system privileges for third-party AI assistants.",
-          "id": "Temuan bongkar APK mengisyaratkan perluasan hak akses sistem untuk asisten AI pesaing."
+          "en": "Teardown hinting at Gemini-like system privileges for third-party AI assistants.",
+          "id": "Teardown yang mengisyaratkan hak akses sistem setara Gemini bagi asisten AI pihak ketiga."
         }
       },
       {
         "id": "rumor-gemini-find-hub-people",
         "kind": "major",
         "title": {
-          "en": "Gemini Find Hub people lookup",
-          "id": "Pencarian lokasi orang lewat Gemini dan Find Hub"
+          "en": "Gemini Find Hub People Locator",
+          "id": "Pelacakan Kontak Find Hub via Gemini"
         },
         "window": {
           "en": "Spotted in APK teardown · may require Android 16 or newer · timing unknown",
-          "id": "Terlihat di bongkar APK · mungkin butuh Android 16 atau lebih baru · waktu belum diketahui"
+          "id": "Terlihat di APK teardown · mungkin butuh Android 16 atau lebih baru · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced Gemini integration for locating friends and family via Find Hub.",
-          "id": "Integrasi Gemini yang belum diumumkan untuk melacak lokasi teman dan keluarga lewat Find Hub."
+          "en": "Teardown suggesting Gemini integration to locate friends and family via Find Hub.",
+          "id": "Teardown yang mengarah pada integrasi Gemini untuk mencari lokasi teman dan keluarga lewat Find Hub."
         }
       },
       {
         "id": "rumor-beta2-hilight-pin-hotspot",
         "kind": "major",
         "title": {
-          "en": "Pixel HiLight updates, forgotten PIN tools, and hotspot access controls",
-          "id": "Pembaruan Pixel HiLight, alat lupa PIN, dan kontrol akses hotspot"
+          "en": "Pixel HiLight, Forgotten PIN, and Hotspot Controls",
+          "id": "Pixel HiLight, Lupa PIN, dan Kontrol Hotspot"
         },
         "window": {
           "en": "Spotted in preparation in Android 18 Beta 2 · timing unknown",
@@ -294,34 +294,34 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "In-progress features discovered inside Android 18 Beta 2; not yet publicly rolled out.",
-          "id": "Fitur dalam pengembangan yang ditemukan di Android 18 Beta 2; belum dirilis ke publik."
+          "en": "In-development changes spotted around Android 18 Beta 2 for Pixel HiLight, forgotten PIN tools, and hotspot access.",
+          "id": "Perubahan yang sedang disiapkan di Android 18 Beta 2 terkait Pixel HiLight, alat lupa PIN, dan kontrol akses hotspot."
         }
       },
       {
         "id": "rumor-related-system-apps",
         "kind": "major",
         "title": {
-          "en": "Grouping system apps by shared services",
-          "id": "Pengelompokan aplikasi sistem berdasarkan layanan bersama"
+          "en": "Grouping Related System Apps by Service",
+          "id": "Pengelompokan Aplikasi Sistem Berdasarkan Layanan"
         },
         "window": {
           "en": "Spotted in Android 18 APK teardown (18 Dec 2026) · timing unknown",
-          "id": "Terlihat di bongkar APK Android 18 (18 Des 2026) · waktu rilis belum diketahui"
+          "id": "Terlihat di APK teardown Android 18 (18 Des 2026) · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android Authority teardown suggests Android 18 may group system apps by the services they provide.",
-          "id": "Temuan bongkar APK Android Authority menyebut Android 18 mungkin mengelompokkan aplikasi sistem sesuai layanannya."
+          "en": "APK teardown hinting at grouping system apps according to the services they provide.",
+          "id": "APK teardown yang mengisyaratkan pengelompokan aplikasi sistem sesuai layanan yang disediakan."
         }
       },
       {
         "id": "rumor-thumbstick-deadzones",
         "kind": "major",
         "title": {
-          "en": "Native thumbstick sensitivity and deadzone tuning",
-          "id": "Pengaturan sensitivitas dan deadzone analog stik bawaan"
+          "en": "Native Controller Thumbstick Deadzone Controls",
+          "id": "Kontrol Deadzone Thumbstick Stik Bawaan"
         },
         "window": {
           "en": "Reported as an Android 18 rumor (18 Dec 2026) · timing unknown",
@@ -330,8 +330,26 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unconfirmed report suggests Android 18 could let gamers calibrate controller deadzones and sensitivity.",
-          "id": "Laporan belum resmi menyebut Android 18 berpotensi menghadirkan kalibrasi deadzone dan sensitivitas kontroler."
+          "en": "Rumor pointing to native sensitivity and deadzone calibration for game controller thumbsticks.",
+          "id": "Rumor yang mengarah pada pengaturan sensitivitas dan deadzone bawaan untuk thumbstick pengontrol gim."
+        }
+      },
+      {
+        "id": "rumor-home-timezone-dst-notifications",
+        "kind": "major",
+        "title": {
+          "en": "Home Time Zone DST Change Notifications",
+          "id": "Notifikasi Perubahan DST Zona Waktu Asal"
+        },
+        "window": {
+          "en": "Spotted in Android 18 APK teardown (22 Dec 2026) · timing unknown",
+          "id": "Terlihat di APK teardown Android 18 (22 Des 2026) · waktu rilis belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "APK teardown suggesting Android 18 could notify users of daylight saving time shifts in their home time zone and show the next clock change.",
+          "id": "APK teardown yang mengisyaratkan Android 18 dapat memberi notifikasi perubahan daylight saving time di zona waktu asal dan menampilkan jadwal pergantian jam berikutnya."
         }
       }
     ]
@@ -4689,6 +4707,60 @@
       },
       "order": 100110,
       "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "auto-a18-home-timezone-dst-notifications",
+      "versionId": "android-18-beta2",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/03/google-pixel-10a-review-lock-screen-1-scaled.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-daylight-saving-time-zone-notifications-apk-teardown-3749290/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 teardown hints at home time zone daylight saving notifications",
+        "id": "Teardown Android 18 mengisyaratkan notifikasi daylight saving untuk zona waktu asal"
+      },
+      "summary": {
+        "en": "An APK teardown suggests Android 18 could alert users when daylight saving time shifts in their home time zone and display when the next clock change happens.",
+        "id": "Sebuah APK teardown mengindikasikan Android 18 dapat memberi tahu pengguna saat daylight saving time berubah di zona waktu asal dan menampilkan jadwal pergantian jam berikutnya."
+      },
+      "pointers": {
+        "en": [
+          "Reported via an Android Authority APK teardown on 22 Dec 2026 (unannounced rumor).",
+          "Android 18 could notify users about daylight saving time changes back in their home time zone.",
+          "Users could also view when the next clock change will occur in their home time zone."
+        ],
+        "id": [
+          "Dilaporkan melalui APK teardown Android Authority pada 22 Des 2026 (rumor belum resmi).",
+          "Android 18 berpotensi mengirim notifikasi terkait perubahan daylight saving time di zona waktu asal.",
+          "Pengguna juga disebut dapat melihat kapan pergantian jam berikutnya terjadi di zona waktu asal."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "When you travel to another country or live away from family, it is easy to forget when daylight saving time starts or ends back home, suddenly throwing off your usual call times by an hour. According to a new rumor based on an APK teardown, Android 18 could notify you whenever daylight saving time changes in your home time zone. It may also let you see the date of the next clock shift in advance, so you do not have to search online or guess why your friends are suddenly an hour ahead or behind. Because this was spotted in unfinished app code rather than an official Google announcement, it is still just a rumor and might change or not ship at all.",
+          "id": "Saat kamu bepergian ke luar negeri atau tinggal jauh dari keluarga, perubahan waktu musim panas atau daylight saving time di zona waktu rumah sering kali terlewat begitu saja, lalu jadwal telepon mendadak bergeser satu jam. Berdasarkan rumor dari pembongkaran file aplikasi atau APK teardown, Android 18 berpotensi memberi notifikasi saat aturan waktu musim panas di zona waktu asalmu berubah. Kamu juga disebut bisa melihat kapan pergantian jam berikutnya terjadi, jadi tidak perlu menebak-nebak atau mencari tahu secara manual mengapa keluarga di rumah tiba-tiba lebih cepat atau lebih lambat satu jam. Namun, karena temuan ini baru muncul dari kode yang belum diumumkan resmi oleh Google, fitur ini masih berstatus rumor dan belum tentu langsung dirilis."
+        },
+        "enthusiast": {
+          "en": "Keeping track of daylight saving time transitions across regions is a quiet pain point for frequent travelers and anyone coordinating across borders, especially since different countries shift clocks on different dates, or do not observe DST at all. An APK teardown reported by Android Authority suggests Google is exploring native Android 18 notifications for daylight saving time changes in a user's home time zone, along with a way to check when the next clock change is scheduled to happen. As with all teardown discoveries, the presence of early code does not confirm user-facing availability, final design, or whether it will debut in an upcoming Android 18 beta or wait for a later release.",
+          "id": "Memantau pergeseran daylight saving time lintas wilayah sering merepotkan bagi pelancong maupun pengguna yang rutin berkoordinasi lintas negara, apalagi tiap negara memiliki jadwal perubahan jam berbeda, atau bahkan tidak menerapkannya sama sekali. Laporan APK teardown dari Android Authority mengindikasikan bahwa Google sedang menjajaki notifikasi pada Android 18 terkait perubahan daylight saving time di zona waktu asal pengguna, termasuk informasi kapan pergeseran jam berikutnya terjadi. Seperti temuan teardown lainnya, kemunculan kode awal di dalam paket aplikasi belum menjamin fitur tersebut akan diaktifkan secara publik, baik di rilis beta Android 18 berikutnya maupun pada versi stabil nanti."
+        },
+        "developer": {
+          "en": "Cross-timezone UX often breaks down around daylight saving time transitions, particularly when a user's physical location differs from their home time zone—such as living in a non-DST region while coordinating with DST-observing zones, or vice versa. This APK teardown rumor suggests Android 18 may surface notifications for upcoming home time zone DST shifts and show the next transition date. Since the report stems from an unofficial teardown with no documented platform APIs or official Android 18 Beta release notes attached, developers should treat this strictly as unconfirmed exploratory work and avoid assuming any new public time-zone APIs or notification hooks.",
+          "id": "Pengalaman pengguna lintas zona waktu sering bermasalah saat transisi daylight saving time, terutama ketika lokasi fisik perangkat berbeda dari zona waktu asal—misalnya berada di wilayah tanpa DST sambil berkoordinasi dengan zona waktu yang menerapkannya. Rumor dari APK teardown ini mengisyaratkan Android 18 mungkin menghadirkan notifikasi terkait perubahan DST di zona waktu asal serta menampilkan jadwal pergeseran jam berikutnya. Karena informasi ini berasal dari teardown tidak resmi tanpa dokumentasi API publik maupun catatan rilis resmi Android 18 Beta, developer sebaiknya menganggapnya sebatas eksplorasi awal dan tidak bergantung pada perilaku atau hook API baru yang belum diumumkan."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Receiving a heads-up while traveling abroad when clocks shift back home so calls are not missed.",
+          "Checking when the next clock change occurs in your home time zone before scheduling international meetings."
+        ],
+        "id": [
+          "Menerima pengingat saat berada di luar negeri ketika jam di zona waktu asal berubah agar jadwal telepon tidak meleset.",
+          "Mengecek kapan pergantian jam berikutnya terjadi di zona waktu asal sebelum menyusun jadwal rapat lintas negara."
+        ]
+      },
+      "order": 100068,
+      "publishedAt": "2026-12-23"
     }
   ]
 }

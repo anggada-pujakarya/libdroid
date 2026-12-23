@@ -2,71 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     },
     "dev-latest-updates": {
       "hash": "b9a486000cca69b019f490e8430f3b74bdbb0012e0e03cd04719e1e80a95091a",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     },
     "dev-blog": {
       "hash": "55f3a118ffe45b2424cdb02582dc4c979c75e6e598fd078549b181aa96ceaaac",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     },
     "9to5google-android": {
       "hash": "b9d67197935d55997ca7be77081547985636310364ec7a7434c2b365d24f320e",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     },
     "android-authority": {
-      "hash": "ba50b145651c273d3905002c00d5d9014d8f8ab0a464c282859d3c96b6e9de45",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "hash": "064443c50d1163a91cadad06340d1e50129b3e9cd63ee6a0d82b2b99009a6512",
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     },
     "android-police": {
-      "hash": "94cb052fe8fdf6299d34e6b788a9fb25b403a0ab97245875e7136e8ba5f74843",
-      "checkedAt": "2026-12-23T12:39:32+07:00"
+      "hash": "145e1b8f150dea08d53bf08a1fe1b6e18463bbb30786d0800587115966f4e1db",
+      "checkedAt": "2026-12-23T18:56:29+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidauthority.com/calling-card-nano-banana-remix-3745325/",
-    "https://www.androidauthority.com/gemini-connected-apps-december-rollout-3745334/",
-    "https://www.androidauthority.com/google-app-search-live-visual-responses-3745314/",
-    "https://www.androidauthority.com/youtube-tv-10-million-subscribers-price-hikes-3745288/",
-    "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
-    "https://www.androidauthority.com/gemini-chrome-skills-updates-3745151/",
-    "https://www.androidauthority.com/logitech-g-pro-x2-superstrike-deal-3745292/",
-    "https://www.androidauthority.com/baseus-picogo-am71-deal-3745291/",
-    "https://www.androidauthority.com/apple-watch-series-12-gps-deal-3745290/",
-    "https://www.androidauthority.com/google-chrome-new-tab-page-widgets-layouts-3745256/",
-    "https://www.androidauthority.com/soundcore-q31i-deal-3745289/",
-    "https://www.androidauthority.com/samsung-galaxy-book-6-deal-amazon-2-3745220/",
-    "https://www.androidauthority.com/amazon-alexa-mobile-devices-2027-3745215/",
-    "https://www.androidauthority.com/meta-adventurer-deal-3745217/",
-    "https://www.androidauthority.com/android-18-beta-1-revoked-qi-wireless-chargers-apk-teardown-3745236/",
-    "https://www.androidauthority.com/fitbit-versa-4-smartwatch-deal-3745214/",
-    "https://www.androidauthority.com/shokz-opendots-2-deal-3745212/",
-    "https://www.androidauthority.com/tech-gift-deals-under-100-3744819/",
-    "https://www.androidauthority.com/google-messages-mms-support-response-3745185/",
-    "https://www.androidauthority.com/huawei-freebuds-7-review-3743204/",
-    "https://www.androidauthority.com/google-intelligent-eyewear-review-3744660/",
     "https://www.androidauthority.com/ultimate-ears-wonderboom-4-amazon-deal-3745213/",
     "https://www.androidauthority.com/garmin-forerunner-170-amazon-deal-3745216/",
     "https://www.androidauthority.com/sony-wh-1000xm4c-amazon-deal-3745211/",
@@ -645,9 +624,30 @@
     "https://www.androidpolice.com/passkeys-vs-ai-pin-guessing/",
     "https://www.androidpolice.com/samsung-exynos-2700-specs/",
     "https://www.androidpolice.com/if-youre-a-parent-make-these-changes-to-secure-your-play-store-now/",
-    "https://www.androidpolice.com/refra-open-source-gallery-app-ai-features-replace-google-photos/"
+    "https://www.androidpolice.com/refra-open-source-gallery-app-ai-features-replace-google-photos/",
+    "https://9to5google.com/2026/12/09/android-scam-detection-feedback/",
+    "https://9to5google.com/2026/12/08/android-airdrop-expansion-list-of-devices/",
+    "https://www.androidauthority.com/samsung-galaxy-s23-fe-one-ui-9-beta-builds-3749611/",
+    "https://www.androidauthority.com/google-messages-gemini-connector-search-summarize-3749582/",
+    "https://www.androidauthority.com/chatgpt-access-dot-android-power-button-apk-teardown-3749602/",
+    "https://www.androidauthority.com/google-pixel-search-expanded-how-to-use-3746758/",
+    "https://www.androidauthority.com/md-companion-sega-genesis-emulator-dual-screen-3749581/",
+    "https://www.androidauthority.com/vivo-15000mah-battery-phone-leak-3749587/",
+    "https://www.androidauthority.com/nvidia-shield-tv-poll-results-3749065/",
+    "https://www.androidauthority.com/google-ai-search-website-traffic-deleted-blog-post-3749537/",
+    "https://www.androidauthority.com/claude-saved-logins-feature-3749521/",
+    "https://www.androidauthority.com/amazon-kindle-recaps-feature-3749553/",
+    "https://www.androidauthority.com/t-mobile-t-life-app-t-mix-plan-warning-3749529/",
+    "https://www.androidauthority.com/armsx2-ps2-emulator-copy-game-to-ram-3749532/",
+    "https://www.androidauthority.com/youtube-desktop-mobile-ui-changes-backlash-3749512/",
+    "https://www.androidauthority.com/google-pixel-now-playing-explore-song-3749484/",
+    "https://www.androidauthority.com/gemini-model-selection-auto-switching-bug-3749481/",
+    "https://www.androidauthority.com/bixby-app-automation-3749477/",
+    "https://www.androidauthority.com/android-18-daylight-saving-time-zone-notifications-apk-teardown-3749290/",
+    "https://www.androidpolice.com/your-pixels-now-playing-is-quietly-turning-into-a-music-discovery-app/",
+    "https://www.androidpolice.com/yearly-app-usage-recap/"
   ],
-  "lastRunWib": "2026-12-23T12:39:32+07:00",
-  "lastGeminiRunWib": "2026-12-22T19:20:14+07:00",
+  "lastRunWib": "2026-12-23T18:56:29+07:00",
+  "lastGeminiRunWib": "2026-12-23T18:56:29+07:00",
   "lastGeminiFailureWib": "2026-12-23T12:39:32+07:00"
 }
