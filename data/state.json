@@ -2,86 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     },
     "dev-latest-updates": {
       "hash": "b9a486000cca69b019f490e8430f3b74bdbb0012e0e03cd04719e1e80a95091a",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     },
     "dev-blog": {
-      "hash": "55f3a118ffe45b2424cdb02582dc4c979c75e6e598fd078549b181aa96ceaaac",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "hash": "565d3bd8cf28de8dbc1dbb0a28b2559270fc98b2c00e62834802ff548d0ab9ae",
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     },
     "9to5google-android": {
-      "hash": "b9d67197935d55997ca7be77081547985636310364ec7a7434c2b365d24f320e",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "hash": "07366d93938611cf4a3695aa3dbc0ecf898a39ed3e20d8be604a7464f92cc764",
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     },
     "android-authority": {
-      "hash": "064443c50d1163a91cadad06340d1e50129b3e9cd63ee6a0d82b2b99009a6512",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "hash": "9fb1063b48c31d8f8b15ca3d6b68d46c35af1482c5ff598219e610188286b455",
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     },
     "android-police": {
-      "hash": "145e1b8f150dea08d53bf08a1fe1b6e18463bbb30786d0800587115966f4e1db",
-      "checkedAt": "2026-12-23T18:56:29+07:00"
+      "hash": "b52198c4892f223f9aa9e07626fc41fcb5a4ae7c6bd93a3aa78e88eaf42afd94",
+      "checkedAt": "2026-12-24T12:42:15+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidauthority.com/ultimate-ears-wonderboom-4-amazon-deal-3745213/",
-    "https://www.androidauthority.com/garmin-forerunner-170-amazon-deal-3745216/",
-    "https://www.androidauthority.com/sony-wh-1000xm4c-amazon-deal-3745211/",
-    "https://www.androidauthority.com/tech-gift-deals-under-50-3744775/",
-    "https://www.androidauthority.com/norton-vpn-content-anywhere-launch-3744846/",
-    "https://www.androidauthority.com/viture-luma-cyber-ultra-3744845/",
-    "https://www.androidauthority.com/google-messages-adds-instinct-ai-assistant-3745107/",
-    "https://www.androidauthority.com/oneplus-turbo-7-pro-cooling-fan-case-3745085/",
-    "https://www.androidauthority.com/ultrahuman-victory-against-oura-patent-claim-3745096/",
-    "https://www.androidauthority.com/huawei-pura-x-max-global-launch-2-3743440/",
-    "https://www.androidauthority.com/huawei-freebuds-7-anc-open-ear-launch-3743476/",
-    "https://www.androidpolice.com/fossify-documents-office-apps-android/",
-    "https://www.androidpolice.com/this-android-auto-box-is-the-ultimate-upgrade-for-you-car/",
-    "https://www.androidpolice.com/the-tcl-tab-a1-is-the-affordable-to-get-that-wont-disappoint/",
-    "https://www.androidpolice.com/my-pixel-wont-get-rambler-i-found-free-alternative-that-works-on-android-phone/",
-    "https://www.androidpolice.com/youtube-tv-has-over-10-million-subscribers/",
-    "https://www.androidpolice.com/automated-meal-planning-daily-outfits-news-using-gemini-scheduled-actions/",
-    "https://www.androidpolice.com/set-up-this-tasker-template-to-make-calls-for-me-using-my-own-voice/",
-    "https://www.androidpolice.com/samsungs-galaxy-z-fold-9-could-bring-two-changes/",
-    "https://www.androidpolice.com/challenged-gemini-to-build-onenote-samsung-notes-rival-the-result-deserves-spot-on-play-store/",
-    "https://www.androidpolice.com/video/you-re-grossly-overlooking-this-brilliant-phone-video/",
-    "https://www.androidauthority.com/android-17-qpr3-beta-5-1-3745467/",
-    "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
-    "https://www.androidauthority.com/pixel-11-pro-512gb-deal-3745837/",
-    "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
-    "https://www.androidauthority.com/youtube-music-split-screen-lyrics-3745802/",
-    "https://www.androidauthority.com/android-tv-box-maker-firmware-update-3745805/",
-    "https://www.androidauthority.com/android-auto-redesign-highlights-detailed-3745790/",
-    "https://www.androidauthority.com/kindle-paperwhite-colorsoft-deals-3745795/",
-    "https://www.androidauthority.com/whatsapp-sim-binding-3745690/",
-    "https://www.androidauthority.com/youtube-tv-locking-nba-4k-content-3745762/",
-    "https://www.androidauthority.com/idroid-run-ios-on-android-3745743/",
-    "https://www.androidauthority.com/sonos-arc-ultra-offer-3745760/",
-    "https://www.androidauthority.com/marshall-emberton-iii-amazon-deal-3745759/",
-    "https://www.androidauthority.com/cmf-headphone-pro-amazon-deal-3745712/",
-    "https://www.androidauthority.com/motorola-camera-equipped-earbuds-3745722/",
     "https://www.androidauthority.com/cmf-watch-3-pro-offer-3745709/",
     "https://www.androidauthority.com/nothing-phone-3-512gb-deal-3745707/",
     "https://www.androidauthority.com/spotify-disco-ball-icon-return-android-3745675/",
@@ -645,9 +609,45 @@
     "https://www.androidauthority.com/bixby-app-automation-3749477/",
     "https://www.androidauthority.com/android-18-daylight-saving-time-zone-notifications-apk-teardown-3749290/",
     "https://www.androidpolice.com/your-pixels-now-playing-is-quietly-turning-into-a-music-discovery-app/",
-    "https://www.androidpolice.com/yearly-app-usage-recap/"
+    "https://www.androidpolice.com/yearly-app-usage-recap/",
+    "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/",
+    "https://www.androidauthority.com/aether-android-apps-macos-without-emulator-3749865/",
+    "https://www.androidauthority.com/roku-home-screen-promoting-fox-3749859/",
+    "https://www.androidauthority.com/youtube-buffering-playback-issues-3749843/",
+    "https://www.androidauthority.com/galaxy-fit-4-early-retail-listing-3749822/",
+    "https://www.androidauthority.com/skullcandy-crusher-540-active-amazon-deal-3749850/",
+    "https://www.androidauthority.com/gemini-voice-alarm-3749812/",
+    "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
+    "https://www.androidauthority.com/samsung-wallet-redesign-3749809/",
+    "https://www.androidauthority.com/gemini-bug-causes-gibberish-responses-3749774/",
+    "https://www.androidauthority.com/ipad-air-m4-11-inch-deal-3749790/",
+    "https://www.androidauthority.com/moto-g88-design-leak-3749742/",
+    "https://www.androidauthority.com/tcl-q65h-deal-3749793/",
+    "https://www.androidauthority.com/garmin-forerunner-265-deal-3749789/",
+    "https://www.androidauthority.com/oakley-meta-vanguard-deal-3749764/",
+    "https://www.androidauthority.com/soundpeats-cove-pro-deal-3749766/",
+    "https://www.androidauthority.com/tcl-85-inch-a400u-tv-deal-3749765/",
+    "https://www.androidauthority.com/bose-sport-open-earbuds-deal-3749724/",
+    "https://www.androidauthority.com/spotify-library-doctor-playlist-cleanup-apk-teardown-3749667/",
+    "https://www.androidauthority.com/jbl-xtreme-5-amazon-deal-3749723/",
+    "https://www.androidauthority.com/galaxy-watch-8-classic-amazon-deal-3749722/",
+    "https://www.androidauthority.com/amazon-deal-sennheiser-momentum-4-3749721/",
+    "https://www.androidauthority.com/galaxy-s26-ultra-under-1000-deal-3749720/",
+    "https://www.androidauthority.com/google-ai-pro-black-friday-subscription-cancellations-3749660/",
+    "https://www.androidauthority.com/motorola-signature-27-grapheneos-camera-3749652/",
+    "https://www.androidauthority.com/spotify-song-music-video-clipping-apk-teardown-3749627/",
+    "https://www.androidpolice.com/galaxy-fit-4-shows-up-on-retail-website-showing-off-images-and-specs/",
+    "https://www.androidpolice.com/ive-used-android-file-managers-but-none-understood-my-files-like-this-one/",
+    "https://www.androidpolice.com/figured-out-which-chatgpt-model-to-use-after-chat-and-work-merger/",
+    "https://www.androidpolice.com/lawnchair-16-beta-android-launcher-foldable-phone-support/",
+    "https://www.androidpolice.com/your-next-vlogging-camera-just-got-a-100-discount/",
+    "https://www.androidpolice.com/tcl-85-inch-google-tv-drops-to-just-600-for-just-one-day/",
+    "https://www.androidpolice.com/youtube-music-pin-to-library/",
+    "https://www.androidpolice.com/google-keep-gemini-list-create-prompts/",
+    "https://www.androidpolice.com/score-the-google-fitbit-air-with-an-extra-band-for-just-89/",
+    "https://www.androidpolice.com/chatgpt-gemini-and-claude-turned-my-2027-goals-into-a-real-plan-one-gave-me-something-id-stick-to/"
   ],
-  "lastRunWib": "2026-12-23T18:56:29+07:00",
-  "lastGeminiRunWib": "2026-12-23T18:56:29+07:00",
+  "lastRunWib": "2026-12-24T12:42:15+07:00",
+  "lastGeminiRunWib": "2026-12-24T12:42:15+07:00",
   "lastGeminiFailureWib": "2026-12-23T12:39:32+07:00"
 }
