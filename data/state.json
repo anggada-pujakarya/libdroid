@@ -2,53 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     },
     "dev-latest-updates": {
       "hash": "b9a486000cca69b019f490e8430f3b74bdbb0012e0e03cd04719e1e80a95091a",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     },
     "dev-blog": {
       "hash": "565d3bd8cf28de8dbc1dbb0a28b2559270fc98b2c00e62834802ff548d0ab9ae",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     },
     "9to5google-android": {
       "hash": "07366d93938611cf4a3695aa3dbc0ecf898a39ed3e20d8be604a7464f92cc764",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     },
     "android-authority": {
-      "hash": "e06cea7d923939d2beff9e5442bd0cd285c074df1fc9fc4449451520c9357576",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "hash": "77480d8cf354d168dd1886f945764ca6239273ddff2774cfdf52655fff15aff8",
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     },
     "android-police": {
-      "hash": "faf674d4af53b2cb0f01a6ff6c3be6e4d46ed248a0eeae68949f41da6c71ce1d",
-      "checkedAt": "2026-12-25T12:31:46+07:00"
+      "hash": "4e80244c1c586835fcd4c209479ed4c4106cccfa09ed351794b96373df4c6f98",
+      "checkedAt": "2026-12-25T18:53:31+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidauthority.com/youtube-premium-app-icon-3745530/",
-    "https://www.androidauthority.com/zwo-15th-anniversary-sale-3745101/",
-    "https://www.androidauthority.com/yaber-l3-projector-launch-3745499/",
     "https://www.androidauthority.com/youtube-ads-direct-checkout-us-3745494/",
     "https://www.androidauthority.com/strava-year-in-sport-2026-3745454/",
     "https://www.androidauthority.com/xiaomi-18-launch-3745460/",
@@ -645,9 +642,12 @@
     "https://www.androidpolice.com/samsungs-android-laptop-breaks-cover/",
     "https://www.androidpolice.com/passkeys-fix-the-worst-modern-trend-but-i-still-refuse-to-use-them/",
     "https://www.androidpolice.com/recover-lost-google-keep-files-hidden-feature/",
-    "https://www.androidpolice.com/whatsapp-post-quantum-encryption-ai-cyberattacks/"
+    "https://www.androidpolice.com/whatsapp-post-quantum-encryption-ai-cyberattacks/",
+    "https://www.androidauthority.com/set-up-new-galaxy-pixel-phone-3748099/",
+    "https://www.androidpolice.com/5-accounts-need-passkeys/",
+    "https://www.androidpolice.com/i-changed-hidden-settings-on-old-android-it-feels-brand-new/"
   ],
-  "lastRunWib": "2026-12-25T12:31:46+07:00",
+  "lastRunWib": "2026-12-25T18:53:31+07:00",
   "lastGeminiRunWib": "2026-12-24T12:42:15+07:00",
   "lastGeminiFailureWib": "2026-12-23T12:39:32+07:00"
 }
