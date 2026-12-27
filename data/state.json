@@ -2,61 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     },
     "dev-latest-updates": {
       "hash": "b9a486000cca69b019f490e8430f3b74bdbb0012e0e03cd04719e1e80a95091a",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     },
     "dev-blog": {
       "hash": "565d3bd8cf28de8dbc1dbb0a28b2559270fc98b2c00e62834802ff548d0ab9ae",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     },
     "9to5google-android": {
-      "hash": "530737036d14b799eb12c245ffe98395fd263bbb26b0116c49b79a08c9dc6e79",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "hash": "83cee7543db310c044d4f400e09be95a8be97b1c33704cf8a3c2769e6a15eb31",
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     },
     "android-authority": {
       "hash": "a34563ce793d907db0ebfd0e701d915fe3f4e5705ed00e45ea06295f009278e9",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     },
     "android-police": {
-      "hash": "36b9e5a9972ea186a888f305de1a2981c695edf149a56f5e1b817bca74b12bc5",
-      "checkedAt": "2026-12-26T18:23:23+07:00"
+      "hash": "4cee4e472bbb40256a3873c3597c03f45524e0bec91bb2bf24eb2de66c97652a",
+      "checkedAt": "2026-12-27T12:16:11+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidpolice.com/i-used-chatgpt-to-turn-my-messy-meeting-notes-into-a-clear-plan-for-a-week-and-it-beat-google-keep/",
-    "https://www.androidpolice.com/motorola-next-wireless-earbuds-could-get-weirdest-ai-feature-yet/",
-    "https://www.androidauthority.com/youtube-mobile-data-usage-3745189/",
-    "https://www.androidauthority.com/iphone-galaxy-pixel-battery-test-3744670/",
-    "https://www.androidauthority.com/google-nest-shutdown-january-25-3744851/",
-    "https://www.androidpolice.com/i-used-this-third-party-youtube-music-player-for-a-year-and-now-i-cant-go-back/",
-    "https://www.androidpolice.com/i-stopped-chasing-snapdragon-benchmarks-after-a-year-with-my-pixel-9-pro-xl-proved-reliability-wins/",
-    "https://www.androidpolice.com/google-keep-needs-these-samsung-notes-features/",
-    "https://www.androidpolice.com/i-bought-new-android-phone-restored-backup-why-setting-everything-up-again/",
-    "https://www.androidpolice.com/google-contacts-more-than-store-numbers/",
-    "https://www.androidpolice.com/replaced-android-autos-most-popular-apps-with-better-alternatives-now-i-can-not-go-back/",
     "https://www.androidpolice.com/droppy-mac-android-utility-file-sharing/",
     "https://www.androidpolice.com/google-fitbit-air-latest-update-fixes-most-frustrating-issue-but-users-cannot-install-it/",
     "https://www.androidpolice.com/panasonic-new-microwave-im-obsessed/",
@@ -645,9 +634,20 @@
     "https://www.androidpolice.com/ninja-crispi-microwave-air-fryer-3-months-favorite-kitchen-gadget-ever/",
     "https://www.androidpolice.com/hide-private-details-screenshots-google-photos/",
     "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078/",
-    "https://www.androidpolice.com/ran-ios-27-on-galaxy-5-android-features-pulled-me-back/"
+    "https://www.androidpolice.com/ran-ios-27-on-galaxy-5-android-features-pulled-me-back/",
+    "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
+    "https://www.androidpolice.com/gboard-beat-samsung-keyboard-on-my-galaxy-im-not-switching-back/",
+    "https://www.androidpolice.com/forget-spotify-wrapped-gemini-build-2026-recap/",
+    "https://www.androidpolice.com/google-search-edits-photos-now-so-i-tested-it-against-google-photos-and-gemini/",
+    "https://www.androidpolice.com/claude-duet-wrong-use-60-hours-what-not-to-do/",
+    "https://www.androidpolice.com/android-auto-offline-apps-road-trip/",
+    "https://www.androidpolice.com/score-this-85-inch-smart-tv-for-just/",
+    "https://www.androidpolice.com/offline-video-subtitle-editor/",
+    "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude/",
+    "https://www.androidpolice.com/do-you-need-an-ai-agent/",
+    "https://www.androidpolice.com/my-next-phone-is-going-to-be-a-samsung-galaxy-ultra-just-because-of-this-single-feature/"
   ],
-  "lastRunWib": "2026-12-26T18:23:23+07:00",
+  "lastRunWib": "2026-12-27T12:16:11+07:00",
   "lastGeminiRunWib": "2026-12-24T12:42:15+07:00",
   "lastGeminiFailureWib": "2026-12-23T12:39:32+07:00"
 }
