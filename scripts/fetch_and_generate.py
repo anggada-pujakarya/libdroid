@@ -2,7 +2,8 @@
 """
 LibDroid daily auto-pilot content pipeline.
 
-Runs from GitHub Actions at 00:00 UTC (07:00 WIB):
+Runs from GitHub Actions (.github/workflows/daily-update.yml) at 23:07, 04:37 and 12:00 WIB,
+early enough for the app's 07:05 WIB sync even when GitHub starts the runs hours late:
 
   1. Fetch authoritative Android sources (JSON, official pages, RSS feeds).
   2. Compare content signatures and seen links against data/state.json.

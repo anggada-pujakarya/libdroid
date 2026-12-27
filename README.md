@@ -4,7 +4,7 @@ An auto-updating Android learning bulletin covering Android's history (1.0 → 1
 
 - **Package:** `com.anggada.libdroid` · **minSdk** 26 · **compile/targetSdk** 36
 - **Stack:** Kotlin, Jetpack Compose, Material 3, Material 3 Adaptive (`ListDetailPaneScaffold`), WindowManager `FoldingFeature`, Room, DataStore, WorkManager, Ktor, Coil 3, kotlinx.serialization
-- **Auto-pilot:** GitHub Actions regenerates `data/bulletin.json` daily at **07:00 WIB**, and the app syncs it at **07:05 WIB**. There's no refresh button and no pull-to-refresh.
+- **Auto-pilot:** GitHub Actions regenerates `data/bulletin.json` every night, and the app syncs it at **07:05 WIB**. There's no refresh button and no pull-to-refresh.
 
 ## Repository layout
 
@@ -12,7 +12,7 @@ An auto-updating Android learning bulletin covering Android's history (1.0 → 1
 libdroid/
 ├── .github/workflows/
 │   ├── build-apk.yml            # builds + publishes libdroid-latest.apk to Release "latest"
-│   └── daily-update.yml         # 00:00 UTC (07:00 WIB) Gemini content pipeline
+│   └── daily-update.yml         # 23:07, 04:37, 12:00 WIB Gemini content pipeline
 ├── app/
 │   ├── build.gradle.kts         # signing + run-number versionCode (upgrade-safe)
 │   ├── debug-fallback.keystore  # PUBLIC fallback key, used only when no KEYSTORE_* secrets exist
@@ -91,7 +91,7 @@ With the GitHub CLI you can set the secrets from a terminal instead:
 
 ### 4. Test the daily pipeline once
 
-Go to **Actions → Daily bulletin update (07:00 WIB) → Run workflow**, tick **force_generate**, then click **Run**. This calls Gemini immediately and commits `data/bulletin.json` + `data/state.json`. Without the tick, the first run only records a baseline of all sources.
+Go to **Actions → Daily bulletin update (before 07:05 WIB) → Run workflow**, tick **force_generate**, then click **Run**. This calls Gemini immediately and commits `data/bulletin.json` + `data/state.json`. Without the tick, the first run only records a baseline of all sources.
 
 ### 5. Install on your Galaxy Z Fold8 Wide
 
@@ -103,11 +103,11 @@ Go to **Actions → Daily bulletin update (07:00 WIB) → Run workflow**, tick *
 
 ## How the auto-pilot works
 
-1. **07:00 WIB:** `daily-update.yml` runs `scripts/fetch_and_generate.py`. It fetches endoflife.date, AOSP build numbers and security bulletins, the Android Developers updates/blog, the Android 18 release notes, the Google Android blog RSS, Wikipedia, 9to5Google, Android Authority and Android Police.
+1. **23:07, 04:37 and 12:00 WIB:** `daily-update.yml` runs `scripts/fetch_and_generate.py`. It fetches endoflife.date, AOSP build numbers and security bulletins, the Android Developers updates/blog, the Android 18 release notes, the Google Android blog RSS, Wikipedia, 9to5Google, Android Authority and Android Police.
 2. It compares page signatures and RSS links with `data/state.json`. Gemini is called **only** when there's genuinely new Android platform news (betas, QPRs, patches, features or rumours). Gemini returns schema-constrained JSON with new or updated topic cards in EN + ID × three levels, plus refreshed radar entries.
 3. Some facts are computed in code rather than by the model: the next security-bulletin date (the first-Monday cadence), the latest patch level (parsed from the AOSP bulletin page) and EOL status (from endoflife.date).
 4. The result is validated against `data/bulletin.schema.json` and committed. If validation fails, the previous bulletin is kept and the run fails, so you get GitHub's failure email.
-5. **07:05 WIB:** the app's WorkManager job downloads the bulletin into Room. If GitHub started the scheduled run late, the app retries quietly with backoff (15 min → 4 h). If the phone was off at 07:05, it catches up the next time you open the app. All of this is silent; the footer just shows `Auto-synced • 07:05 WIB`.
+5. **07:05 WIB:** the app's WorkManager job downloads the bulletin into Room. The night runs are scheduled hours ahead because GitHub often starts them late. If neither has finished, or the bulletin was last checked before 07:00, the app retries quietly with backoff (15 min → 4 h). If the phone was off at 07:05, it catches up the next time you open the app. All of this is silent; the footer just shows `Auto-synced • 07:05 WIB`.
 
 Commits that only touch `data/` don't rebuild the APK, because new content reaches the app over the air.
 

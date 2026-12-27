@@ -1,11 +1,15 @@
-name: Daily bulletin update (07:00 WIB)
+name: Daily bulletin update (before 07:05 WIB)
 
 on:
   schedule:
-    # 00:00 UTC = 07:00 Asia/Jakarta (WIB). The app pulls the result at 07:05 WIB
-    # and quietly retries with backoff if GitHub starts this run late.
-    - cron: "0 0 * * *"
-    # 12:00 WIB safety net: retries anything the morning run could not process.
+    # The app pulls the bulletin at 07:05 WIB. GitHub starts scheduled runs late: 1-2 hours
+    # until 17 December 2026, 4.5-7.5 hours since then. So there are two morning runs.
+    # 16:07 UTC = 23:07 WIB the night before: ready by 07:05 even when GitHub is 7.5 hours late.
+    - cron: "7 16 * * *"
+    # 21:37 UTC = 04:37 WIB: picks up overnight (US daytime) news when GitHub is only 1-2 hours late.
+    # When GitHub is very late, this run lands mid-morning and the app's quiet retries find it.
+    - cron: "37 21 * * *"
+    # 12:00 WIB safety net: retries anything the morning runs could not process.
     - cron: "0 5 * * *"
   workflow_dispatch:
     inputs:
