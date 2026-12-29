@@ -2,52 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     },
     "dev-latest-updates": {
       "hash": "686063f2224c23c95632da2299396fccf40e0858e028860b6c2ff295d03ac687",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     },
     "dev-blog": {
       "hash": "565d3bd8cf28de8dbc1dbb0a28b2559270fc98b2c00e62834802ff548d0ab9ae",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     },
     "9to5google-android": {
-      "hash": "a3f7703f3475d610f2fbe21ebbed221359752af9e2bfded1aa5194a2ff8c9307",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "hash": "d779b34ec5f389a0446e80bdd0ec0c9d841a6f7cee0b2cb0da0cc325a8ea50db",
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     },
     "android-authority": {
-      "hash": "c2f7bf73affbd7cafa2468cfb4064d3f32a899ce6478d0499dbd60bace53138d",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "hash": "299d5da2a4bfdf51fa6b69fdc7ab557b2056bc79459c70bc4ac94e7343f55e19",
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     },
     "android-police": {
       "hash": "f48660df58d3295563ce8bf34ac295fe4206534765c6bc6f5a13ff83ddc276fe",
-      "checkedAt": "2026-12-29T07:36:55+07:00"
+      "checkedAt": "2026-12-29T10:56:58+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidauthority.com/oneplus-pad-3-android-tablet-macos-3746071/",
-    "https://www.androidauthority.com/scrcpy-5-1-android-17-virtual-display-app-fix-3746114/",
     "https://www.androidauthority.com/samsung-notes-import-end-of-service-3746099/",
     "https://www.androidauthority.com/apple-homeview-vs-nest-hub-3744941/",
     "https://www.androidauthority.com/chatgpt-dots-explained-3746009/",
@@ -645,9 +643,11 @@
     "https://www.androidpolice.com/brave-nextdns-phishing-links-test/",
     "https://www.androidpolice.com/android-file-picker-preview/",
     "https://www.androidpolice.com/the-pixel-11-is-now-just-365/",
-    "https://www.androidpolice.com/i-still-miss-my-chromecast-audio-so-i-replaced-it-with-an-open-source-alternative/"
+    "https://www.androidpolice.com/i-still-miss-my-chromecast-audio-so-i-replaced-it-with-an-open-source-alternative/",
+    "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
+    "https://www.androidauthority.com/dolphin-emulator-2612-snapdragon-graphics-fix-hotkeys-3750434/"
   ],
-  "lastRunWib": "2026-12-29T07:36:55+07:00",
+  "lastRunWib": "2026-12-29T10:56:58+07:00",
   "lastGeminiRunWib": "2026-12-29T07:36:55+07:00",
   "lastGeminiFailureWib": "2026-12-23T12:39:32+07:00"
 }
