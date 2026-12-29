@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-28T20:49:13+07:00",
-  "lastContentUpdatedWib": "2026-12-23T18:56:29+07:00",
+  "lastCheckedWib": "2026-12-29T07:36:55+07:00",
+  "lastContentUpdatedWib": "2026-12-29T07:36:55+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -32,26 +32,26 @@
         "id": "next-qpr",
         "kind": "qpr",
         "title": {
-          "en": "Android 17 QPR3 Stable",
-          "id": "Android 17 QPR3 Stabil"
+          "en": "Android 17 QPR3 (Stable)",
+          "id": "Android 17 QPR3 (Stabil)"
         },
         "window": {
           "en": "Beta 6 out 16 Dec 2026 · stable expected around March 2027",
-          "id": "Beta 6 rilis 16 Des 2026 · stabil diperkirakan sekitar Maret 2027"
+          "id": "Beta 6 rilis 16 Des 2026 · versi stabil diperkirakan sekitar Maret 2027"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Quarterly platform release following Android 17 QPR3 Beta 6 based on historical QPR cadence.",
-          "id": "Rilis kuartalan setelah Android 17 QPR3 Beta 6 berdasarkan pola jadwal QPR sebelumnya."
+          "en": "Quarterly platform update currently in late beta testing; stable rollout follows Google's typical Q1 QPR cadence.",
+          "id": "Pembaruan platform triwulanan yang saat ini berada di fase beta akhir; rilis stabil mengikuti pola QPR kuartal pertama Google."
         }
       },
       {
         "id": "android-18-next-beta",
         "kind": "major",
         "title": {
-          "en": "Android 18 Next Beta",
-          "id": "Android 18 Beta Berikutnya"
+          "en": "Next Android 18 Beta",
+          "id": "Android 18 Beta berikutnya"
         },
         "window": {
           "en": "Around 31 Dec 2026 if the biweekly rhythm after Beta 2 (17 Dec 2026) holds",
@@ -60,8 +60,8 @@
         "targetDate": "2026-12-31",
         "status": "cadence",
         "detail": {
-          "en": "Projected next beta build based on the biweekly cadence following Android 18 Beta 2.",
-          "id": "Proyeksi build beta berikutnya berdasarkan ritme dua mingguan setelah Android 18 Beta 2."
+          "en": "Projected from Android 18's biweekly beta cadence following Beta 2 on 17 Dec 2026.",
+          "id": "Diproyeksikan dari ritme beta dua mingguan Android 18 setelah Beta 2 pada 17 Des 2026."
         }
       },
       {
@@ -73,57 +73,57 @@
         },
         "window": {
           "en": "Targeted for February 2027 (final SDK/NDK APIs; exact day unannounced)",
-          "id": "Ditargetkan Februari 2027 (API SDK/NDK final; tanggal pasti belum diumumkan)"
+          "id": "Ditargetkan pada Februari 2027 (API SDK/NDK final; tanggal pasti belum diumumkan)"
         },
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Confirmed official milestone window when final Android 18 SDK/NDK APIs and app-facing behaviors lock.",
-          "id": "Jendela tonggak resmi yang telah dikonfirmasi saat API SDK/NDK final dan perilaku aplikasi Android 18 dikunci."
+          "en": "Confirmed target month when Android 18 finalizes SDK/NDK APIs and app-facing behaviors.",
+          "id": "Bulan target resmi saat Android 18 memfinalisasi API SDK/NDK dan perilaku yang berdampak pada aplikasi."
         }
       },
       {
         "id": "android-18-stable",
         "kind": "major",
         "title": {
-          "en": "Android 18 Stable Release",
-          "id": "Rilis Stabil Android 18"
+          "en": "Android 18 (Stable)",
+          "id": "Android 18 (Stabil)"
         },
         "window": {
           "en": "Q2 2027, most likely June",
-          "id": "Kuartal II 2027, kemungkinan besar Juni"
+          "id": "Q2 2027, kemungkinan besar Juni"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Expected stable launch window inferred from Google's recent Android release cadence.",
-          "id": "Perkiraan jendela rilis stabil berdasarkan pola peluncuran Android terbaru dari Google."
+          "en": "Estimated public stable release window based on Google's current major Android release schedule.",
+          "id": "Perkiraan jendela rilis stabil untuk publik berdasarkan jadwal rilis utama Android terbaru."
         }
       },
       {
         "id": "rumor-app-lock",
         "kind": "major",
         "title": {
-          "en": "Native App Lock",
-          "id": "Kunci Aplikasi Bawaan"
+          "en": "Native individual app lock",
+          "id": "Kunci aplikasi individual bawaan"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
-          "id": "Terlihat di build Canary · waktu rilis belum diketahui"
+          "id": "Ditemukan di build Canary · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced individual app lock capability spotted during Canary testing.",
-          "id": "Kemampuan mengunci aplikasi individual yang belum diumumkan resmi dan terlihat di pengujian Canary."
+          "en": "Built-in per-app locking discovered in early Canary builds without an official release commitment.",
+          "id": "Penguncian per aplikasi bawaan yang ditemukan di build Canary awal tanpa kepastian jadwal rilis resmi."
         }
       },
       {
         "id": "rumor-qi-revocation",
         "kind": "major",
         "title": {
-          "en": "Revoked Qi Charger Throttling",
-          "id": "Pembatasan Pengisi Daya Qi yang Dicabut Sertifikasinya"
+          "en": "Throttling revoked Qi chargers",
+          "id": "Pembatasan pengisi daya Qi yang dicabut"
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
@@ -132,224 +132,242 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Firmware references preparing to throttle revoked Qi wireless chargers.",
-          "id": "Referensi firmware yang bersiap membatasi daya pengisi daya nirkabel Qi yang sertifikasinya dicabut."
+          "en": "Firmware strings in Android 18 Beta 1 point to throttling uncertified or revoked Qi wireless chargers.",
+          "id": "Kode firmware di Android 18 Beta 1 mengarah pada pembatasan daya untuk pengisi daya nirkabel Qi yang dicabut sertifikasinya."
         }
       },
       {
         "id": "rumor-wireless-charging-hal",
         "kind": "major",
         "title": {
-          "en": "Standard Wireless Charging HAL",
-          "id": "HAL Pengisian Nirkabel Standar"
+          "en": "Standard wireless charging HAL",
+          "id": "HAL pengisian daya nirkabel standar"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
-          "id": "Terlihat di APK teardown Android 18 Beta 1 · waktu rilis belum diketahui"
+          "id": "Ditemukan di teardown APK Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown evidence pointing to a standardized wireless charging HAL.",
-          "id": "Temuan teardown yang mengarah pada standarisasi HAL pengisian daya nirkabel."
+          "en": "Unannounced wireless charging HAL groundwork observed in Android 18 Beta 1.",
+          "id": "Fondasi HAL pengisian nirkabel yang belum diumumkan terpantau di Android 18 Beta 1."
         }
       },
       {
         "id": "rumor-av2-codec",
         "kind": "major",
         "title": {
-          "en": "AV2 Video Codec Groundwork",
-          "id": "Fondasi Codec Video AV2"
+          "en": "AV2 video codec groundwork",
+          "id": "Fondasi dukungan codec video AV2"
         },
         "window": {
           "en": "Groundwork spotted in Android 18 Beta 1 · official timing unknown",
-          "id": "Fondasi terlihat di Android 18 Beta 1 · jadwal resmi belum diketahui"
+          "id": "Fondasi terpantau di Android 18 Beta 1 · jadwal resmi belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Early platform groundwork for future AV2 video codec support.",
-          "id": "Fondasi awal platform untuk dukungan codec video AV2 di masa mendatang."
+          "en": "Early references to AV2 video support spotted in Android 18 Beta 1 without an official rollout timeline.",
+          "id": "Referensi awal dukungan video AV2 ditemukan di Android 18 Beta 1 tanpa jadwal peluncuran resmi."
         }
       },
       {
         "id": "rumor-prefix-call-blocking",
         "kind": "major",
         "title": {
-          "en": "Prefix and Area Code Call Blocking",
-          "id": "Blokir Panggilan Berdasarkan Awalan atau Kode Area"
+          "en": "Call blocking by area code or prefix",
+          "id": "Pemblokiran panggilan berdasarkan kode area atau prefiks"
         },
         "window": {
           "en": "Spotted in APK teardown for Android 18 · timing unknown",
-          "id": "Terlihat di APK teardown untuk Android 18 · waktu rilis belum diketahui"
+          "id": "Ditemukan di teardown APK untuk Android 18 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced call blocking option filtered by area code or number prefix.",
-          "id": "Opsi pemblokiran panggilan yang belum diumumkan berdasarkan kode area atau awalan nomor."
+          "en": "Teardown evidence suggests filtering incoming calls by prefix or area code.",
+          "id": "Temuan teardown mengindikasikan fitur penyaringan panggilan masuk berdasarkan prefiks atau kode area."
         }
       },
       {
         "id": "rumor-screen-recording-audio-tracks",
         "kind": "major",
         "title": {
-          "en": "Separate Screen Recording Audio Tracks",
-          "id": "Trek Audio Terpisah pada Perekaman Layar"
+          "en": "Separate voice and device audio tracks in screen recordings",
+          "id": "Trek audio suara dan perangkat terpisah pada rekaman layar"
         },
         "window": {
           "en": "Working via APK teardown in Android 18 Beta 1 · timing unknown",
-          "id": "Berfungsi lewat APK teardown di Android 18 Beta 1 · waktu rilis belum diketahui"
+          "id": "Berfungsi lewat teardown APK di Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown discovery allowing separate voice and device audio tracks in screen recordings.",
-          "id": "Temuan teardown yang memungkinkan pemisahan trek audio suara dan perangkat saat merekam layar."
+          "en": "In-development screen recorder option separating microphone voice and internal device audio.",
+          "id": "Opsi perekam layar dalam pengembangan yang memisahkan audio mikrofon dan audio internal perangkat."
         }
       },
       {
         "id": "rumor-approximate-location-ui",
         "kind": "major",
         "title": {
-          "en": "Stricter Approximate Location Controls",
-          "id": "Kontrol Lokasi Perkiraan yang Lebih Ketat"
+          "en": "Stricter approximate-location Settings switch",
+          "id": "Sakelar lokasi perkiraan lebih ketat di Setelan"
         },
         "window": {
           "en": "Hidden switch spotted in Android 18 Beta 1 teardown · timing unknown",
-          "id": "Sakelar tersembunyi terlihat di teardown Android 18 Beta 1 · waktu rilis belum diketahui"
+          "id": "Sakelar tersembunyi terpantau di teardown Android 18 Beta 1 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Hidden Settings switch and clarified UI for approximate-location apps.",
-          "id": "Sakelar tersembunyi di Setelan dan tampilan yang diperjelas untuk aplikasi pengguna lokasi perkiraan."
+          "en": "Hidden location privacy controls uncovered in Android 18 Beta 1 teardowns.",
+          "id": "Kontrol privasi lokasi tersembunyi ditemukan dalam teardown Android 18 Beta 1."
         }
       },
       {
         "id": "rumor-quantum-resistant-encryption",
         "kind": "major",
         "title": {
-          "en": "Quantum-Resistant App Encryption",
-          "id": "Enkripsi Aplikasi Tahan Kuantum"
+          "en": "Default quantum-resistant app encryption",
+          "id": "Enkripsi aplikasi tahan kuantum secara default"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 code teardown · unannounced",
-          "id": "Terlihat di teardown kode Android 18 Beta 1 · belum diumumkan"
+          "id": "Ditemukan di teardown kode Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Code teardown showing quantum-resistant app encryption enabled by default in testing.",
-          "id": "Teardown kode yang menunjukkan enkripsi aplikasi tahan kuantum aktif secara default dalam pengujian."
+          "en": "Code changes in Android 18 Beta 1 point toward default quantum-resistant app encryption.",
+          "id": "Perubahan kode di Android 18 Beta 1 mengarah pada enkripsi aplikasi tahan kuantum secara default."
         }
       },
       {
         "id": "rumor-third-party-assistant-roles",
         "kind": "major",
         "title": {
-          "en": "Expanded Privileges for Rival AI Assistants",
-          "id": "Hak Akses Diperluas untuk Asisten AI Pihak Ketiga"
+          "en": "Expanded privileges for third-party AI assistants",
+          "id": "Hak istimewa lebih luas untuk asisten AI pihak ketiga"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · unannounced",
-          "id": "Terlihat di APK teardown Android 18 Beta 1 · belum diumumkan"
+          "id": "Ditemukan di teardown APK Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown hinting at Gemini-like system privileges for third-party AI assistants.",
-          "id": "Teardown yang mengisyaratkan hak akses sistem setara Gemini bagi asisten AI pihak ketiga."
+          "en": "Teardown hints at Gemini-level assistant privileges becoming accessible to rival AI assistants.",
+          "id": "Teardown mengindikasikan hak akses setara Gemini berpotensi dibuka untuk asisten AI pesaing."
         }
       },
       {
         "id": "rumor-gemini-find-hub-people",
         "kind": "major",
         "title": {
-          "en": "Gemini Find Hub People Locator",
-          "id": "Pelacakan Kontak Find Hub via Gemini"
+          "en": "Gemini integration for Find Hub people location",
+          "id": "Integrasi Gemini untuk melacak lokasi orang di Find Hub"
         },
         "window": {
           "en": "Spotted in APK teardown · may require Android 16 or newer · timing unknown",
-          "id": "Terlihat di APK teardown · mungkin butuh Android 16 atau lebih baru · waktu belum diketahui"
+          "id": "Ditemukan di teardown APK · kemungkinan butuh Android 16 atau lebih baru · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown suggesting Gemini integration to locate friends and family via Find Hub.",
-          "id": "Teardown yang mengarah pada integrasi Gemini untuk mencari lokasi teman dan keluarga lewat Find Hub."
+          "en": "Unannounced teardown showing Gemini locating friends and family through Find Hub.",
+          "id": "Temuan teardown yang belum diumumkan terkait Gemini mencari lokasi teman dan keluarga lewat Find Hub."
         }
       },
       {
         "id": "rumor-beta2-hilight-pin-hotspot",
         "kind": "major",
         "title": {
-          "en": "Pixel HiLight, Forgotten PIN, and Hotspot Controls",
-          "id": "Pixel HiLight, Lupa PIN, dan Kontrol Hotspot"
+          "en": "Pixel HiLight updates, forgotten PIN tools, and hotspot controls",
+          "id": "Pembaruan Pixel HiLight, alat lupa PIN, dan kontrol hotspot"
         },
         "window": {
           "en": "Spotted in preparation in Android 18 Beta 2 · timing unknown",
-          "id": "Terlihat sedang disiapkan di Android 18 Beta 2 · waktu rilis belum diketahui"
+          "id": "Terpantau sedang disiapkan di Android 18 Beta 2 · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "In-development changes spotted around Android 18 Beta 2 for Pixel HiLight, forgotten PIN tools, and hotspot access.",
-          "id": "Perubahan yang sedang disiapkan di Android 18 Beta 2 terkait Pixel HiLight, alat lupa PIN, dan kontrol akses hotspot."
+          "en": "In-progress features discovered inside Android 18 Beta 2 builds awaiting official launch.",
+          "id": "Fitur yang sedang disiapkan di dalam build Android 18 Beta 2 dan menunggu peluncuran resmi."
         }
       },
       {
         "id": "rumor-related-system-apps",
         "kind": "major",
         "title": {
-          "en": "Grouping Related System Apps by Service",
-          "id": "Pengelompokan Aplikasi Sistem Berdasarkan Layanan"
+          "en": "Grouping system apps by the services they provide",
+          "id": "Pengelompokan aplikasi sistem berdasarkan layanan"
         },
         "window": {
           "en": "Spotted in Android 18 APK teardown (18 Dec 2026) · timing unknown",
-          "id": "Terlihat di APK teardown Android 18 (18 Des 2026) · waktu rilis belum diketahui"
+          "id": "Ditemukan di teardown APK Android 18 (18 Des 2026) · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "APK teardown hinting at grouping system apps according to the services they provide.",
-          "id": "APK teardown yang mengisyaratkan pengelompokan aplikasi sistem sesuai layanan yang disediakan."
+          "en": "APK teardown hinting at organizing system apps by their underlying services.",
+          "id": "Teardown APK yang mengisyaratkan pengelompokan aplikasi sistem menurut layanan yang disediakan."
         }
       },
       {
         "id": "rumor-thumbstick-deadzones",
         "kind": "major",
         "title": {
-          "en": "Native Controller Thumbstick Deadzone Controls",
-          "id": "Kontrol Deadzone Thumbstick Stik Bawaan"
+          "en": "Native controller thumbstick sensitivity and deadzone controls",
+          "id": "Kontrol sensitivitas dan deadzone thumbstick bawaan"
         },
         "window": {
           "en": "Reported as an Android 18 rumor (18 Dec 2026) · timing unknown",
-          "id": "Dilaporkan sebagai rumor Android 18 (18 Des 2026) · waktu rilis belum diketahui"
+          "id": "Dilaporkan sebagai rumor Android 18 (18 Des 2026) · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Rumor pointing to native sensitivity and deadzone calibration for game controller thumbsticks.",
-          "id": "Rumor yang mengarah pada pengaturan sensitivitas dan deadzone bawaan untuk thumbstick pengontrol gim."
+          "en": "Rumored OS-level gamepad tuning options for thumbstick sensitivity and deadzones.",
+          "id": "Rumor opsi penyetelan gamepad tingkat OS untuk sensitivitas dan deadzone thumbstick."
         }
       },
       {
         "id": "rumor-home-timezone-dst-notifications",
         "kind": "major",
         "title": {
-          "en": "Home Time Zone DST Change Notifications",
-          "id": "Notifikasi Perubahan DST Zona Waktu Asal"
+          "en": "Home time zone daylight saving notifications",
+          "id": "Notifikasi daylight saving zona waktu asal"
         },
         "window": {
           "en": "Spotted in Android 18 APK teardown (22 Dec 2026) · timing unknown",
-          "id": "Terlihat di APK teardown Android 18 (22 Des 2026) · waktu rilis belum diketahui"
+          "id": "Ditemukan di teardown APK Android 18 (22 Des 2026) · jadwal belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "APK teardown suggesting Android 18 could notify users of daylight saving time shifts in their home time zone and show the next clock change.",
-          "id": "APK teardown yang mengisyaratkan Android 18 dapat memberi notifikasi perubahan daylight saving time di zona waktu asal dan menampilkan jadwal pergantian jam berikutnya."
+          "en": "Teardown finding pointing to notifications when your home time zone switches for daylight saving.",
+          "id": "Temuan teardown yang mengarah pada notifikasi saat zona waktu asal berganti ke daylight saving."
+        }
+      },
+      {
+        "id": "rumor-file-picker-previews",
+        "kind": "major",
+        "title": {
+          "en": "Full-screen file picker previews for PDFs, photos, and videos",
+          "id": "Pratinjau layar penuh pemilih file untuk PDF, foto, dan video"
+        },
+        "window": {
+          "en": "Spotted in Android Canary 2612 APK teardown (28 Dec 2026) · timing unknown",
+          "id": "Ditemukan di teardown APK Android Canary 2612 (28 Des 2026) · jadwal belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "Unannounced file picker redesign feature adding full-screen previews and long-press file details.",
+          "id": "Fitur desain ulang pemilih file yang belum diumumkan dengan pratinjau layar penuh dan detail file lewat tekan-lama."
         }
       }
     ]
@@ -4761,6 +4779,64 @@
       },
       "order": 100068,
       "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "auto-canary-2612-file-picker-previews",
+      "versionId": "android-18-beta2",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/05/Android-robot-on-phone-stock-photo-1.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-file-picker-preview-files-apk-teardown-3750264/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android Canary 2612 teardown reveals full-screen file picker previews for PDFs, photos, and videos",
+        "id": "Teardown Android Canary 2612 ungkap pratinjau layar penuh pemilih file untuk PDF, foto, dan video"
+      },
+      "summary": {
+        "en": "An APK teardown of Android Canary 2612 shows Android's redesigned file picker adding full-screen previews for PDFs, photos, and videos, plus key file details on long-press.",
+        "id": "Analisis APK teardown Android Canary 2612 menunjukkan desain ulang pemilih file Android menambahkan pratinjau layar penuh untuk PDF, foto, dan video, serta detail penting saat ditekan lama."
+      },
+      "pointers": {
+        "en": [
+          "Discovered by Android Authority in an APK teardown of Android Canary 2612 (published 28 Dec 2026).",
+          "Extends Android's file picker redesign with full-screen previews for PDFs, photos, and videos.",
+          "Long-pressing a file inside the picker surfaces the file's key details.",
+          "Unannounced Canary finding with no confirmed beta or stable release date."
+        ],
+        "id": [
+          "Ditemukan oleh Android Authority lewat teardown APK Android Canary 2612 (rilis laporan 28 Des 2026).",
+          "Memperluas desain ulang pemilih file Android dengan pratinjau layar penuh untuk PDF, foto, dan video.",
+          "Menekan lama sebuah file di pemilih akan menampilkan detail pentingnya.",
+          "Temuan Canary yang belum diumumkan resmi sehingga belum ada kepastian jadwal rilis beta atau stabil."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "When you attach a document or pick a video to upload in an app, Android opens a built-in file picker so you can browse what is stored on your phone. Right now, tiny thumbnails or plain file names can make it hard to tell similar files apart before you hit send. According to an Android Authority discovery in an early test build called Android Canary 2612, Google is testing a file picker redesign that lets you open full-screen previews for PDFs, photos, and videos right inside the picker. Pressing and holding a file also pops up its key details, much like flipping over a printed photo or folder tab to check what is inside before handing it over. Since this appeared in an unannounced test build, it is still a rumor and may change or arrive later.",
+          "id": "Saat kamu mau melampirkan dokumen atau memilih video untuk dikirim di sebuah aplikasi, Android akan membuka pemilih file bawaan agar kamu bisa mencari file di ponselmu. Masalahnya, gambar mini atau nama file yang mirip sering bikin kamu ragu apakah file yang dipilih sudah benar sebelum dikirim. Menurut temuan Android Authority di versi uji awal Android Canary 2612, Google sedang menguji desain ulang pemilih file yang memungkinkan kamu melihat pratinjau layar penuh untuk PDF, foto, dan video langsung dari jendela pemilih tersebut. Jika kamu menekan dan menahan sebuah file, detail pentingnya juga akan muncul, mirip seperti mengecek isi amplop sebelum menyerahkannya ke orang lain. Karena fitur ini baru ditemukan lewat pengujian internal yang belum diumumkan resmi, statusnya masih rumor dan bisa saja berubah."
+        },
+        "enthusiast": {
+          "en": "Spotted by Android Authority inside Android Canary 2612, Android's upcoming file picker redesign is gaining full-screen previews for PDFs, photos, and videos alongside a long-press gesture that surfaces key file details. Anyone who relies on the system file picker instead of app-specific galleries knows how awkward it can be to verify multi-page PDFs or nearly identical video clips from small grid thumbnails alone. Bringing full-screen previewing and quick detail inspection directly into the picker cuts down on switching back and forth to a separate viewer app just to confirm you grabbed the right file. Because this functionality was uncovered in a Canary build teardown and Google has not announced it officially, there is no confirmed timeline for when—or in which Android release—it will reach beta or stable channels.",
+          "id": "Temuan Android Authority pada build Android Canary 2612 mengungkap bahwa desain ulang pemilih file Android kini mendukung pratinjau layar penuh untuk PDF, foto, dan video, lengkap dengan gestur tekan-lama untuk menampilkan detail penting file. Bagi pengguna yang sering memakai pemilih file bawaan sistem, mengecek dokumen PDF atau membedakan klip video yang mirip dari thumbnail kecil sering terasa merepotkan. Dengan adanya pratinjau layar penuh dan inspeksi detail langsung di dalam pemilih file, pengguna tidak perlu lagi bolak-balik membuka aplikasi penampil terpisah hanya untuk memastikan file yang dipilih sudah tepat. Namun, karena perubahan ini baru ditemukan melalui pembongkaran build Canary dan belum diumumkan Google secara resmi, belum ada kepastian kapan fitur ini akan hadir di kanal beta maupun stabil."
+        },
+        "developer": {
+          "en": "An APK teardown by Android Authority of Android Canary 2612 revealed updates to Android's redesigned system file picker, adding full-screen previews for PDFs, photos, and videos plus a long-press action to inspect key file details. While this report does not disclose specific API changes, improvements to the system file picker directly benefit apps that delegate document and media selection to the OS rather than bundling custom file browsers or requesting broad storage permissions. Giving users full-screen verification inside the picker reduces mis-selected uploads and cuts down on error handling in your import flows, particularly for multi-page PDFs and similar-looking media assets. As this was observed in an unannounced Canary build teardown, treat it as an experimental rumor with no guaranteed release window or API timeline yet.",
+          "id": "Analisis APK teardown oleh Android Authority pada Android Canary 2612 menemukan pembaruan pada desain ulang system file picker Android yang menambahkan pratinjau layar penuh untuk PDF, foto, dan video, serta aksi long-press untuk melihat detail utama file. Meski laporan ini belum merinci perubahan API tertentu, peningkatan pada system file picker tetap berdampak positif bagi aplikasi yang menyerahkan proses pemilihan dokumen dan media ke OS alih-alih membangun file browser sendiri atau meminta izin penyimpanan yang luas. Verifikasi layar penuh langsung di dalam picker membantu menekan kesalahan pemilihan file oleh pengguna dalam alur import di aplikasimu, terutama untuk dokumen PDF dan aset media yang tampak serupa. Karena temuan ini berasal dari teardown build Canary yang belum diumumkan resmi, perlakukan sebagai rumor eksperimental tanpa jadwal rilis yang pasti."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Checking a PDF contract full-screen inside the picker before attaching it to an email.",
+          "Previewing two similar video clips full-screen so you upload the right take.",
+          "Long-pressing a downloaded file to verify its key details before sharing it in chat."
+        ],
+        "id": [
+          "Mengecek kontrak PDF dalam tampilan layar penuh di pemilih file sebelum melampirkannya ke email.",
+          "Mempratinjau dua klip video yang mirip secara layar penuh agar kamu tidak salah unggah rekaman.",
+          "Menekan lama file unduhan untuk memeriksa detail pentingnya sebelum mengirimkannya ke obrolan."
+        ]
+      },
+      "order": 100069,
+      "publishedAt": "2026-12-29"
     }
   ]
 }
