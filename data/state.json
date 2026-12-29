@@ -2,67 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     },
     "dev-latest-updates": {
       "hash": "686063f2224c23c95632da2299396fccf40e0858e028860b6c2ff295d03ac687",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     },
     "dev-blog": {
       "hash": "565d3bd8cf28de8dbc1dbb0a28b2559270fc98b2c00e62834802ff548d0ab9ae",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     },
     "9to5google-android": {
       "hash": "d779b34ec5f389a0446e80bdd0ec0c9d841a6f7cee0b2cb0da0cc325a8ea50db",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     },
     "android-authority": {
-      "hash": "299d5da2a4bfdf51fa6b69fdc7ab557b2056bc79459c70bc4ac94e7343f55e19",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "hash": "26f185dc6ed37a31b8f4a5723d25c20f7a9232cb0194dea4fbdc5226545ca339",
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     },
     "android-police": {
-      "hash": "f48660df58d3295563ce8bf34ac295fe4206534765c6bc6f5a13ff83ddc276fe",
-      "checkedAt": "2026-12-29T10:56:58+07:00"
+      "hash": "55a34486ae2a77c5665c19e7116ce9a7c04ee3d4643aa20487c5f4479535761a",
+      "checkedAt": "2026-12-29T20:13:50+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidauthority.com/samsung-notes-import-end-of-service-3746099/",
-    "https://www.androidauthority.com/apple-homeview-vs-nest-hub-3744941/",
-    "https://www.androidauthority.com/chatgpt-dots-explained-3746009/",
-    "https://www.androidauthority.com/apksim-run-android-apps-on-mac-without-emulator-3746024/",
-    "https://www.androidpolice.com/lenovo-idea-tab-pro-gen-2-is-now-400/",
-    "https://www.androidpolice.com/google-rolls-out-gemini-agent/",
-    "https://www.androidpolice.com/replaced-android-home-screen-minimalist-open-source-launcher/",
-    "https://www.androidpolice.com/samsungs-rollable-phone-could-be-called-z-flex/",
-    "https://www.androidpolice.com/2026-year-i-finally-stopped-typing-android-phone/",
-    "https://www.androidpolice.com/i-replaced-gmail-app-with-spark-mail-on-android-to-reach-inbox-zero-without-missing-urgent-emails/",
-    "https://www.androidpolice.com/i-built-a-guest-guide-with-claude/",
-    "https://www.androidpolice.com/use-these-apps-for-missing-pixel-features/",
-    "https://www.androidpolice.com/my-inbox-is-spam-free-now-thanks-to-one-proton-mail-trick/",
-    "https://www.androidpolice.com/could-not-find-an-android-app-to-manage-my-car-so-asked-gemini-to-build-one-it-blew-my-mind/",
-    "https://www.androidauthority.com/whatsapp-call-screening-3746456/",
-    "https://www.androidauthority.com/openai-skydive-computer-use-3746433/",
-    "https://www.androidauthority.com/google-messages-inbox-categories-apk-teardown-3746405/",
     "https://www.androidauthority.com/google-photos-stacks-web-version-3746420/",
     "https://www.androidauthority.com/motorola-razr-flex-2027-vs-iphone-duo-images-3746402/",
     "https://www.androidpolice.com/claude-build-android-widget-always-wanted/",
@@ -645,9 +628,26 @@
     "https://www.androidpolice.com/the-pixel-11-is-now-just-365/",
     "https://www.androidpolice.com/i-still-miss-my-chromecast-audio-so-i-replaced-it-with-an-open-source-alternative/",
     "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
-    "https://www.androidauthority.com/dolphin-emulator-2612-snapdragon-graphics-fix-hotkeys-3750434/"
+    "https://www.androidauthority.com/dolphin-emulator-2612-snapdragon-graphics-fix-hotkeys-3750434/",
+    "https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/",
+    "https://www.androidauthority.com/google-one-storage-upgrade-android-notifications-3750575/",
+    "https://www.androidauthority.com/via-browser-lightweight-chrome-alternative-android-3749932/",
+    "https://www.androidauthority.com/ultrahuman-ring-air-pro-blood-oxygen-tracking-disabled-3750563/",
+    "https://www.androidauthority.com/samsung-tips-one-ui-9-5-text-copying-one-tap-framing-3750543/",
+    "https://www.androidauthority.com/withings-blocks-grapheneos-3750519/",
+    "https://www.androidauthority.com/samsung-galaxy-s27-ultra-bad-3x-photos-3750496/",
+    "https://www.androidauthority.com/samsung-android-laptops-bixby-key-3750503/",
+    "https://www.androidauthority.com/spotify-two-factor-authentication-upgrade-3750480/",
+    "https://www.androidauthority.com/armsx2-3-1-dual-screen-ps2-games-3750449/",
+    "https://www.androidauthority.com/honor-800-wide-screen-phone-rear-display-3750445/",
+    "https://www.androidauthority.com/samsung-android-updates-tracker-1148888/",
+    "https://www.androidpolice.com/first-try-with-a-folding-phone-i-realized-why-they-havent-caught-on/",
+    "https://www.androidpolice.com/localsend-file-transfer/",
+    "https://www.androidpolice.com/android-auto-apps-worth-sideloading/",
+    "https://www.androidpolice.com/the-galaxy-s27-ultra-could-make-you-miss-samsungs-worst-camera/",
+    "https://www.androidpolice.com/galaxy-z-fold-9-could-fix-one-of-samsung-biggest-foldable-mistakes/"
   ],
-  "lastRunWib": "2026-12-29T10:56:58+07:00",
+  "lastRunWib": "2026-12-29T20:13:50+07:00",
   "lastGeminiRunWib": "2026-12-29T07:36:55+07:00",
-  "lastGeminiFailureWib": "2026-12-23T12:39:32+07:00"
+  "lastGeminiFailureWib": "2026-12-29T20:13:50+07:00"
 }
