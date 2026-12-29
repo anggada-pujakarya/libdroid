@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-29T20:13:50+07:00",
-  "lastContentUpdatedWib": "2026-12-29T07:36:55+07:00",
+  "lastCheckedWib": "2026-12-30T05:11:22+07:00",
+  "lastContentUpdatedWib": "2026-12-30T05:11:22+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -32,8 +32,8 @@
         "id": "next-qpr",
         "kind": "qpr",
         "title": {
-          "en": "Android 17 QPR3 (Stable)",
-          "id": "Android 17 QPR3 (Stabil)"
+          "en": "Android 17 QPR3 stable",
+          "id": "Android 17 QPR3 stabil"
         },
         "window": {
           "en": "Beta 6 out 16 Dec 2026 · stable expected around March 2027",
@@ -42,8 +42,8 @@
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Quarterly platform update currently in late beta testing; stable rollout follows Google's typical Q1 QPR cadence.",
-          "id": "Pembaruan platform triwulanan yang saat ini berada di fase beta akhir; rilis stabil mengikuti pola QPR kuartal pertama Google."
+          "en": "Quarterly Platform Release 3 is currently in beta testing (Beta 6 released 16 Dec 2026), with stable rollout expected in March 2027 based on Google's quarterly cadence.",
+          "id": "Quarterly Platform Release 3 saat ini berada di tahap beta (Beta 6 rilis 16 Des 2026), dengan rilis stabil diperkirakan pada Maret 2027 mengikuti siklus kuartalan Google."
         }
       },
       {
@@ -60,8 +60,8 @@
         "targetDate": "2026-12-31",
         "status": "cadence",
         "detail": {
-          "en": "Projected from Android 18's biweekly beta cadence following Beta 2 on 17 Dec 2026.",
-          "id": "Diproyeksikan dari ritme beta dua mingguan Android 18 setelah Beta 2 pada 17 Des 2026."
+          "en": "Projected next Android 18 beta build based on the biweekly cadence observed after Beta 2 on 17 Dec 2026.",
+          "id": "Proyeksi rilis beta Android 18 berikutnya berdasarkan pola dua mingguan setelah Beta 2 pada 17 Des 2026."
         }
       },
       {
@@ -69,35 +69,35 @@
         "kind": "major",
         "title": {
           "en": "Android 18 Platform Stability",
-          "id": "Stabilitas Platform Android 18"
+          "id": "Platform Stability Android 18"
         },
         "window": {
           "en": "Targeted for February 2027 (final SDK/NDK APIs; exact day unannounced)",
-          "id": "Ditargetkan pada Februari 2027 (API SDK/NDK final; tanggal pasti belum diumumkan)"
+          "id": "Ditargetkan Februari 2027 (SDK/NDK API final; tanggal pasti belum diumumkan)"
         },
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Confirmed target month when Android 18 finalizes SDK/NDK APIs and app-facing behaviors.",
-          "id": "Bulan target resmi saat Android 18 memfinalisasi API SDK/NDK dan perilaku yang berdampak pada aplikasi."
+          "en": "Confirmed milestone target for final Android 18 SDK and NDK APIs; exact release day has not been announced.",
+          "id": "Target resmi untuk finalisasi SDK dan NDK API Android 18; tanggal rilis spesifik belum diumumkan."
         }
       },
       {
         "id": "android-18-stable",
         "kind": "major",
         "title": {
-          "en": "Android 18 (Stable)",
-          "id": "Android 18 (Stabil)"
+          "en": "Android 18 stable release",
+          "id": "Rilis stabil Android 18"
         },
         "window": {
           "en": "Q2 2027, most likely June",
-          "id": "Q2 2027, kemungkinan besar Juni"
+          "id": "Kuartal II 2027, kemungkinan besar Juni"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Estimated public stable release window based on Google's current major Android release schedule.",
-          "id": "Perkiraan jendela rilis stabil untuk publik berdasarkan jadwal rilis utama Android terbaru."
+          "en": "Expected stable launch window for Android 18 following historical mid-year release cadence.",
+          "id": "Perkiraan jendela rilis stabil Android 18 mengikuti jadwal peluncuran pertengahan tahun Google."
         }
       },
       {
@@ -109,21 +109,21 @@
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
-          "id": "Ditemukan di build Canary · jadwal belum diketahui"
+          "id": "Terlihat di build Canary · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Built-in per-app locking discovered in early Canary builds without an official release commitment.",
-          "id": "Penguncian per aplikasi bawaan yang ditemukan di build Canary awal tanpa kepastian jadwal rilis resmi."
+          "en": "Unannounced feature observed in Canary builds; not yet shipped in stable Android.",
+          "id": "Fitur yang belum diumumkan resmi dan terlihat di build Canary; belum hadir di versi stabil."
         }
       },
       {
         "id": "rumor-qi-revocation",
         "kind": "major",
         "title": {
-          "en": "Throttling revoked Qi chargers",
-          "id": "Pembatasan pengisi daya Qi yang dicabut"
+          "en": "Throttling revoked Qi wireless chargers",
+          "id": "Pembatasan daya charger Qi yang dicabut sertifikasinya"
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
@@ -132,8 +132,8 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Firmware strings in Android 18 Beta 1 point to throttling uncertified or revoked Qi wireless chargers.",
-          "id": "Kode firmware di Android 18 Beta 1 mengarah pada pembatasan daya untuk pengisi daya nirkabel Qi yang dicabut sertifikasinya."
+          "en": "Firmware preparation found in Android 18 Beta 1; official activation timing is unconfirmed.",
+          "id": "Persiapan firmware ditemukan di Android 18 Beta 1; waktu aktivasi resmi belum dikonfirmasi."
         }
       },
       {
@@ -141,35 +141,35 @@
         "kind": "major",
         "title": {
           "en": "Standard wireless charging HAL",
-          "id": "HAL pengisian daya nirkabel standar"
+          "id": "HAL pengisian nirkabel standar"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
-          "id": "Ditemukan di teardown APK Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Terlihat di APK teardown Android 18 Beta 1 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced wireless charging HAL groundwork observed in Android 18 Beta 1.",
-          "id": "Fondasi HAL pengisian nirkabel yang belum diumumkan terpantau di Android 18 Beta 1."
+          "en": "Teardown evidence from Android 18 Beta 1 pointing to standardized wireless charging hardware abstraction.",
+          "id": "Temuan teardown di Android 18 Beta 1 yang mengarah pada standardisasi lapisan perangkat keras pengisian nirkabel."
         }
       },
       {
         "id": "rumor-av2-codec",
         "kind": "major",
         "title": {
-          "en": "AV2 video codec groundwork",
-          "id": "Fondasi dukungan codec video AV2"
+          "en": "Early AV2 video codec groundwork",
+          "id": "Fondasi awal codec video AV2"
         },
         "window": {
           "en": "Groundwork spotted in Android 18 Beta 1 · official timing unknown",
-          "id": "Fondasi terpantau di Android 18 Beta 1 · jadwal resmi belum diketahui"
+          "id": "Fondasi terlihat di Android 18 Beta 1 · jadwal resmi belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Early references to AV2 video support spotted in Android 18 Beta 1 without an official rollout timeline.",
-          "id": "Referensi awal dukungan video AV2 ditemukan di Android 18 Beta 1 tanpa jadwal peluncuran resmi."
+          "en": "Early code references spotted in Android 18 Beta 1 without an official announcement.",
+          "id": "Referensi kode awal terlihat di Android 18 Beta 1 tanpa pengumuman resmi."
         }
       },
       {
@@ -177,17 +177,17 @@
         "kind": "major",
         "title": {
           "en": "Call blocking by area code or prefix",
-          "id": "Pemblokiran panggilan berdasarkan kode area atau prefiks"
+          "id": "Pemblokiran panggilan berdasarkan kode area atau awalan nomor"
         },
         "window": {
           "en": "Spotted in APK teardown for Android 18 · timing unknown",
-          "id": "Ditemukan di teardown APK untuk Android 18 · jadwal belum diketahui"
+          "id": "Terlihat di APK teardown untuk Android 18 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown evidence suggests filtering incoming calls by prefix or area code.",
-          "id": "Temuan teardown mengindikasikan fitur penyaringan panggilan masuk berdasarkan prefiks atau kode area."
+          "en": "Unannounced feature found via APK teardown for Android 18.",
+          "id": "Fitur yang belum diumumkan resmi dan ditemukan lewat APK teardown untuk Android 18."
         }
       },
       {
@@ -195,17 +195,17 @@
         "kind": "major",
         "title": {
           "en": "Separate voice and device audio tracks in screen recordings",
-          "id": "Trek audio suara dan perangkat terpisah pada rekaman layar"
+          "id": "Trek audio suara dan perangkat terpisah di rekaman layar"
         },
         "window": {
           "en": "Working via APK teardown in Android 18 Beta 1 · timing unknown",
-          "id": "Berfungsi lewat teardown APK di Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Berfungsi lewat APK teardown di Android 18 Beta 1 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "In-development screen recorder option separating microphone voice and internal device audio.",
-          "id": "Opsi perekam layar dalam pengembangan yang memisahkan audio mikrofon dan audio internal perangkat."
+          "en": "In-development screen recording audio separation uncovered in Android 18 Beta 1 teardown.",
+          "id": "Pemisahan trek audio rekaman layar yang sedang dikembangkan dan ditemukan di teardown Android 18 Beta 1."
         }
       },
       {
@@ -213,35 +213,35 @@
         "kind": "major",
         "title": {
           "en": "Stricter approximate-location Settings switch",
-          "id": "Sakelar lokasi perkiraan lebih ketat di Setelan"
+          "id": "Opsi lokasi perkiraan lebih ketat di Pengaturan"
         },
         "window": {
           "en": "Hidden switch spotted in Android 18 Beta 1 teardown · timing unknown",
-          "id": "Sakelar tersembunyi terpantau di teardown Android 18 Beta 1 · jadwal belum diketahui"
+          "id": "Opsi tersembunyi terlihat di teardown Android 18 Beta 1 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Hidden location privacy controls uncovered in Android 18 Beta 1 teardowns.",
-          "id": "Kontrol privasi lokasi tersembunyi ditemukan dalam teardown Android 18 Beta 1."
+          "en": "Hidden privacy UI toggle spotted in Android 18 Beta 1 teardown; official launch unconfirmed.",
+          "id": "Pengaturan privasi tersembunyi terlihat di teardown Android 18 Beta 1; rilis resmi belum dikonfirmasi."
         }
       },
       {
         "id": "rumor-quantum-resistant-encryption",
         "kind": "major",
         "title": {
-          "en": "Default quantum-resistant app encryption",
-          "id": "Enkripsi aplikasi tahan kuantum secara default"
+          "en": "Quantum-resistant app encryption by default",
+          "id": "Enkripsi aplikasi tahan kuantum secara bawaan"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 code teardown · unannounced",
-          "id": "Ditemukan di teardown kode Android 18 Beta 1 · belum diumumkan"
+          "id": "Terlihat di teardown kode Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Code changes in Android 18 Beta 1 point toward default quantum-resistant app encryption.",
-          "id": "Perubahan kode di Android 18 Beta 1 mengarah pada enkripsi aplikasi tahan kuantum secara default."
+          "en": "Code teardown finding in Android 18 Beta 1 pointing to default quantum-resistant app encryption.",
+          "id": "Temuan teardown kode di Android 18 Beta 1 yang mengindikasikan enkripsi aplikasi tahan kuantum secara bawaan."
         }
       },
       {
@@ -249,35 +249,35 @@
         "kind": "major",
         "title": {
           "en": "Expanded privileges for third-party AI assistants",
-          "id": "Hak istimewa lebih luas untuk asisten AI pihak ketiga"
+          "id": "Hak akses lebih luas untuk asisten AI pihak ketiga"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · unannounced",
-          "id": "Ditemukan di teardown APK Android 18 Beta 1 · belum diumumkan"
+          "id": "Terlihat di APK teardown Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown hints at Gemini-level assistant privileges becoming accessible to rival AI assistants.",
-          "id": "Teardown mengindikasikan hak akses setara Gemini berpotensi dibuka untuk asisten AI pesaing."
+          "en": "APK teardown in Android 18 Beta 1 hints at Gemini-like privileges for rival AI assistants.",
+          "id": "APK teardown di Android 18 Beta 1 mengindikasikan hak akses setara Gemini untuk asisten AI pihak ketiga."
         }
       },
       {
         "id": "rumor-gemini-find-hub-people",
         "kind": "major",
         "title": {
-          "en": "Gemini integration for Find Hub people location",
-          "id": "Integrasi Gemini untuk melacak lokasi orang di Find Hub"
+          "en": "Gemini locating people via Find Hub",
+          "id": "Gemini mencari lokasi orang lewat Find Hub"
         },
         "window": {
           "en": "Spotted in APK teardown · may require Android 16 or newer · timing unknown",
-          "id": "Ditemukan di teardown APK · kemungkinan butuh Android 16 atau lebih baru · jadwal belum diketahui"
+          "id": "Terlihat di APK teardown · mungkin butuh Android 16 atau lebih baru · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced teardown showing Gemini locating friends and family through Find Hub.",
-          "id": "Temuan teardown yang belum diumumkan terkait Gemini mencari lokasi teman dan keluarga lewat Find Hub."
+          "en": "APK teardown hints at Gemini integration for locating friends and family through Find Hub.",
+          "id": "APK teardown mengindikasikan integrasi Gemini untuk mencari lokasi teman dan keluarga lewat Find Hub."
         }
       },
       {
@@ -289,31 +289,31 @@
         },
         "window": {
           "en": "Spotted in preparation in Android 18 Beta 2 · timing unknown",
-          "id": "Terpantau sedang disiapkan di Android 18 Beta 2 · jadwal belum diketahui"
+          "id": "Terlihat sedang disiapkan di Android 18 Beta 2 · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "In-progress features discovered inside Android 18 Beta 2 builds awaiting official launch.",
-          "id": "Fitur yang sedang disiapkan di dalam build Android 18 Beta 2 dan menunggu peluncuran resmi."
+          "en": "Unannounced features found in preparation inside Android 18 Beta 2.",
+          "id": "Fitur yang belum diumumkan resmi dan ditemukan sedang disiapkan di Android 18 Beta 2."
         }
       },
       {
         "id": "rumor-related-system-apps",
         "kind": "major",
         "title": {
-          "en": "Grouping system apps by the services they provide",
+          "en": "Grouping system apps by provided services",
           "id": "Pengelompokan aplikasi sistem berdasarkan layanan"
         },
         "window": {
           "en": "Spotted in Android 18 APK teardown (18 Dec 2026) · timing unknown",
-          "id": "Ditemukan di teardown APK Android 18 (18 Des 2026) · jadwal belum diketahui"
+          "id": "Terlihat di APK teardown Android 18 (18 Des 2026) · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "APK teardown hinting at organizing system apps by their underlying services.",
-          "id": "Teardown APK yang mengisyaratkan pengelompokan aplikasi sistem menurut layanan yang disediakan."
+          "en": "Android 18 APK teardown hints at grouping related system apps by the services they provide.",
+          "id": "APK teardown Android 18 mengindikasikan pengelompokan aplikasi sistem berdasarkan layanan yang disediakan."
         }
       },
       {
@@ -321,17 +321,17 @@
         "kind": "major",
         "title": {
           "en": "Native controller thumbstick sensitivity and deadzone controls",
-          "id": "Kontrol sensitivitas dan deadzone thumbstick bawaan"
+          "id": "Kontrol sensitivitas dan deadzone thumbstick controller bawaan"
         },
         "window": {
           "en": "Reported as an Android 18 rumor (18 Dec 2026) · timing unknown",
-          "id": "Dilaporkan sebagai rumor Android 18 (18 Des 2026) · jadwal belum diketahui"
+          "id": "Dilaporkan sebagai rumor Android 18 (18 Des 2026) · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Rumored OS-level gamepad tuning options for thumbstick sensitivity and deadzones.",
-          "id": "Rumor opsi penyetelan gamepad tingkat OS untuk sensitivitas dan deadzone thumbstick."
+          "en": "Rumor pointing to built-in controller thumbstick sensitivity and deadzone adjustments in Android 18.",
+          "id": "Rumor yang mengarah pada pengaturan sensitivitas dan deadzone thumbstick controller bawaan di Android 18."
         }
       },
       {
@@ -343,13 +343,13 @@
         },
         "window": {
           "en": "Spotted in Android 18 APK teardown (22 Dec 2026) · timing unknown",
-          "id": "Ditemukan di teardown APK Android 18 (22 Des 2026) · jadwal belum diketahui"
+          "id": "Terlihat di APK teardown Android 18 (22 Des 2026) · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown finding pointing to notifications when your home time zone switches for daylight saving.",
-          "id": "Temuan teardown yang mengarah pada notifikasi saat zona waktu asal berganti ke daylight saving."
+          "en": "APK teardown hints at notifications when daylight saving time shifts in your home time zone.",
+          "id": "APK teardown mengindikasikan notifikasi saat perubahan daylight saving terjadi di zona waktu asal."
         }
       },
       {
@@ -361,13 +361,31 @@
         },
         "window": {
           "en": "Spotted in Android Canary 2612 APK teardown (28 Dec 2026) · timing unknown",
-          "id": "Ditemukan di teardown APK Android Canary 2612 (28 Des 2026) · jadwal belum diketahui"
+          "id": "Terlihat di APK teardown Android Canary 2612 (28 Des 2026) · waktu rilis belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced file picker redesign feature adding full-screen previews and long-press file details.",
-          "id": "Fitur desain ulang pemilih file yang belum diumumkan dengan pratinjau layar penuh dan detail file lewat tekan-lama."
+          "en": "Android Canary 2612 APK teardown reveals full-screen previews inside the system file picker.",
+          "id": "APK teardown Android Canary 2612 mengungkap pratinjau layar penuh di dalam pemilih file sistem."
+        }
+      },
+      {
+        "id": "rumor-bluetooth-battery-sharing",
+        "kind": "major",
+        "title": {
+          "en": "Exact phone battery level and charging sharing over Bluetooth",
+          "id": "Berbagi persentase baterai ponsel persis dan status pengisian lewat Bluetooth"
+        },
+        "window": {
+          "en": "Spotted in Android 18 APK teardown (29 Dec 2026) · timing unknown",
+          "id": "Terlihat di APK teardown Android 18 (29 Des 2026) · waktu rilis belum diketahui"
+        },
+        "targetDate": null,
+        "status": "rumor",
+        "detail": {
+          "en": "APK teardown hints that Android 18 could share exact phone battery percentage and charging details with paired watches and cars over Bluetooth.",
+          "id": "APK teardown mengindikasikan Android 18 berpotensi membagikan persentase baterai ponsel secara persis dan detail pengisian daya ke jam pintar serta mobil lewat Bluetooth."
         }
       }
     ]
@@ -4837,6 +4855,62 @@
       },
       "order": 100069,
       "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "auto-a18-bluetooth-battery-sharing",
+      "versionId": "android-18-beta2",
+      "tag": "Rumor",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2024/05/google-pixel-8a-tips-battery-percentage-indicator.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-18-share-phone-battery-level-bluetooth-apk-teardown-3750612/",
+      "sourceName": "Android Authority",
+      "headline": {
+        "en": "Android 18 rumor hints at sharing exact phone battery level over Bluetooth",
+        "id": "Rumor Android 18 indikasikan berbagi persentase baterai ponsel lewat Bluetooth"
+      },
+      "summary": {
+        "en": "An APK teardown suggests Android 18 could let phones share their exact battery percentage and charging details over Bluetooth with paired watches and cars.",
+        "id": "Sebuah APK teardown mengindikasikan Android 18 berpotensi membagikan persentase baterai ponsel secara persis dan detail pengisian daya lewat Bluetooth ke jam pintar serta mobil."
+      },
+      "pointers": {
+        "en": [
+          "Spotted in an APK teardown published on 29 December 2026 as a potential Android 18 feature.",
+          "Could expose exact phone battery levels and charging details to Bluetooth accessories like cars and smartwatches.",
+          "iPhones already share exact battery levels over Bluetooth, while Android may add charging context.",
+          "Unannounced rumor with no confirmed release build or availability timeline."
+        ],
+        "id": [
+          "Ditemukan dalam APK teardown terbitan 29 Desember 2026 sebagai calon fitur Android 18.",
+          "Berpotensi menampilkan persentase baterai ponsel secara persis dan detail pengisian daya ke aksesori Bluetooth seperti mobil dan jam pintar.",
+          "iPhone sudah lebih dulu membagikan level baterai secara tepat lewat Bluetooth, sedangkan Android berpeluang menambah detail pengisian daya.",
+          "Masih berupa rumor tanpa pengumuman resmi maupun kepastian jadwal rilis."
+        ]
+      },
+      "explanation": {
+        "normies": {
+          "en": "Right now, if your Android phone is connected to your car dashboard or smartwatch, those accessories often cannot see your phone's exact battery percentage. According to an APK teardown report, Google may be working on changing that in Android 18. This rumored feature would let your phone share its exact battery level, and potentially charging details too, over Bluetooth with paired devices like cars and watches. For everyday users, that means fewer surprises while driving or checking your wrist. Instead of picking up your phone just to check whether it is almost dead or still charging in your bag, your car screen or watch could show you at a glance. iPhones already share exact battery levels over Bluetooth, so this would help Android catch up while adding charging status context. Because this comes from an APK teardown rather than an official announcement, there is no guarantee when or if it will launch.",
+          "id": "Saat kamu menyambungkan HP Android ke layar mobil atau jam pintar, aksesori tersebut sering kali belum bisa melihat persentase baterai HP kamu secara akurat. Berdasarkan laporan APK teardown, Google tampaknya sedang menyiapkan perubahan untuk Android 18. Fitur yang masih berupa rumor ini berpotensi membuat HP kamu membagikan sisa baterai secara persis, sekaligus informasi pengisian daya, lewat Bluetooth ke perangkat seperti mobil dan smartwatch. Bayangkan saat HP kamu sedang dicas di dalam tas atau konsol mobil, kamu tidak perlu lagi mengambilnya hanya untuk memastikan apakah baterainya sudah penuh atau hampir habis. Layar mobil atau jam tangan kamu cukup menampilkannya langsung. iPhone sebenarnya sudah bisa membagikan persentase baterai yang tepat lewat Bluetooth, tetapi Android berpeluang melengkapinya dengan detail status pengisian daya. Karena temuan ini berasal dari pembongkaran APK dan belum diumumkan resmi oleh Google, jadwal rilis maupun kepastian hadirnya masih belum diketahui."
+        },
+        "enthusiast": {
+          "en": "An APK teardown published on 29 December 2026 points to an upcoming Android 18 capability that lets a handset broadcast its exact battery percentage and charging details over Bluetooth to connected accessories like head units and smartwatches. Historically, Bluetooth peripherals have often been able to report their own battery state back to Android, while the reverse direction has lagged behind Apple's ecosystem, where iPhones already expose exact battery levels over Bluetooth. According to the report, Android may go a step further by also including charging details, making remote battery indicators in cars or companion watches far more informative. Because this insight comes from an APK teardown rather than official Android 18 Beta 2 release notes, the exact scope, supported accessory classes, and user-facing privacy toggles remain unconfirmed. Even so, it fits Google's broader push to refine cross-device awareness ahead of Android 18's Platform Stability milestone.",
+          "id": "Sebuah laporan APK teardown yang terbit pada 29 Desember 2026 mengindikasikan bahwa Android 18 tengah menyiapkan kemampuan untuk mengirim persentase baterai ponsel secara persis beserta detail pengisian daya lewat Bluetooth ke aksesori seperti head unit mobil dan smartwatch. Selama ini, perangkat Bluetooth umumnya melaporkan status baterainya ke ponsel Android, sedangkan arah sebaliknya sering tertinggal dibanding ekosistem Apple yang sudah lama membagikan level baterai iPhone secara tepat melalui Bluetooth. Menariknya, laporan tersebut menyebut Android berpotensi menambahkan informasi pengisian daya, sehingga indikator di dasbor mobil atau jam tangan pendamping menjadi jauh lebih informatif. Karena temuan ini berasal dari pembongkaran APK dan bukan catatan rilis resmi Android 18 Beta 2, cakupan jenis aksesori yang didukung serta pengaturan privasinya masih belum pasti. Meski demikian, arah pengembangannya sejalan dengan penyempurnaan pengalaman lintas perangkat menjelang target Platform Stability Android 18."
+        },
+        "developer": {
+          "en": "A 29 December 2026 APK teardown suggests Android 18 is preparing system-level support for exposing exact phone battery percentages and charging details over Bluetooth to paired peripherals such as automotive systems and wearables. While iOS devices already advertise exact battery readings over Bluetooth, Android's current behavior leaves connected accessories with limited visibility into the host phone's power state unless custom companion protocols are used. Adding standardized platform support alongside charging metadata could reduce the need for OEM-specific or companion-app workarounds when displaying host battery status on remote screens. However, because the evidence comes solely from an APK teardown, no public Bluetooth APIs, permission gates, or target SDK requirements have been documented or confirmed by Google yet. Developers building companion watch or automotive experiences should treat this as an unannounced rumor and wait for official Android 18 developer documentation before planning integration work.",
+          "id": "Sebuah APK teardown tertanggal 29 Desember 2026 mengindikasikan bahwa Android 18 menyiapkan dukungan tingkat sistem untuk mengekspos persentase baterai ponsel secara tepat beserta detail pengisian daya melalui Bluetooth ke periferal seperti sistem otomotif dan wearable. Saat iPhone sudah membagikan angka baterai secara presisi lewat Bluetooth, aksesori yang terhubung ke Android umumnya masih memiliki visibilitas terbatas terhadap kondisi daya ponsel host tanpa protokol companion khusus. Dukungan standar di level platform disertai metadata pengisian daya berpotensi mengurangi ketergantungan pada solusi khusus OEM atau aplikasi pendamping hanya untuk menampilkan status baterai host di layar eksternal. Namun, karena informasi ini baru berasal dari APK teardown, belum ada API Bluetooth publik, aturan permission, maupun kebutuhan target SDK yang didokumentasikan atau dikonfirmasi oleh Google. Pengembang aplikasi companion jam pintar maupun otomotif sebaiknya memperlakukannya sebagai rumor dan menunggu dokumentasi resmi Android 18 sebelum merancang integrasi."
+        }
+      },
+      "scenarios": {
+        "en": [
+          "Checking your phone's exact battery percentage and charging status on your car display while the phone sits in a bag or wireless charger.",
+          "Glancing at your smartwatch to see whether your phone has enough battery left before leaving home."
+        ],
+        "id": [
+          "Melihat persentase baterai dan status pengisian daya ponsel langsung dari layar mobil saat ponsel tersimpan di tas atau dudukan charger.",
+          "Mengecek sisa baterai ponsel lewat jam pintar sebelum berangkat agar tahu apakah perlu diisi ulang terlebih dahulu."
+        ]
+      },
+      "order": 100070,
+      "publishedAt": "2026-12-30"
     }
   ]
 }
