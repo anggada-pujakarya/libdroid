@@ -2,68 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     },
     "dev-latest-updates": {
       "hash": "686063f2224c23c95632da2299396fccf40e0858e028860b6c2ff295d03ac687",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     },
     "dev-blog": {
       "hash": "f5666090db6b4b21a8ac24b281123e2b195e2778532c796859d8c1735bf32a9d",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     },
     "9to5google-android": {
       "hash": "d779b34ec5f389a0446e80bdd0ec0c9d841a6f7cee0b2cb0da0cc325a8ea50db",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     },
     "android-authority": {
-      "hash": "89ea6f1619c96ad898f0268c621ca58f713c1244e3322707e24643d82f7c3b8b",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "hash": "1e87b79a5a9cd11f29ba584ca76b6557f54be4e7ec79ed6e339a011e0d9066d1",
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     },
     "android-police": {
-      "hash": "96a81028c74b9c95d06df978c253b8c51eac349f8b4228406cf3d648c53c3fd0",
-      "checkedAt": "2026-12-30T19:27:17+07:00"
+      "hash": "fee3fea20103ebb1f05b331c383f5d104e96b033393ab98f4000749d3fecd300",
+      "checkedAt": "2026-12-31T05:00:33+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidauthority.com/htc-ai-pendant-fcc-3746541/",
-    "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/",
-    "https://www.androidauthority.com/motorola-vision-buds-pro-earbuds-camera-3746555/",
-    "https://www.androidpolice.com/i-let-claude-gemini-build-my-spotify-playlist-only-one-got-it-right/",
-    "https://www.androidpolice.com/organized-rambling-voice-notes-with-gemini-notebook/",
-    "https://www.androidpolice.com/nvidia-shield-tv-successor-shows-up/",
-    "https://www.androidpolice.com/replaced-carrier-voicemail-with-google-pixels-take-a-message-to-get-live-call-transcripts/",
-    "https://www.androidpolice.com/motorolas-new-foldable-is-coming-january-6-2027/",
-    "https://www.androidpolice.com/i-replaced-google-docs-with-three-alternatives-only-one-stuck-around/",
-    "https://www.androidpolice.com/add-extra-buttons-navigation-bar-samsung-galaxy/",
-    "https://www.androidpolice.com/ive-had-a-samsung-family-hub-smart-fridge-for-3-years-and-theres-only-one-feature-i-ever-use/",
-    "https://www.androidpolice.com/ugreen-nas-widget-shortcuts-workflow/",
-    "https://www.androidpolice.com/gemini-painted-my-frame-art/",
-    "https://www.androidauthority.com/google-flow-agent-multi-shot-videos-3746988/",
-    "https://www.androidauthority.com/insta360-toast-e-ink-photo-frame-3746979/",
-    "https://www.androidpolice.com/samsung-galaxy-s27-pro-leaks-reveal-what-fans-feared-most/",
-    "https://www.androidpolice.com/meta-adventurer-smart-glasses-194-free-50-amazon-gift-card/",
-    "https://www.androidpolice.com/google-messages-could-finally-fix-one-biggest-frustrations-with-gmail-style-tabs/",
     "https://www.androidauthority.com/link-to-windows-extend-display-interface-3747436/",
     "https://www.androidauthority.com/cross-device-resume-phone-pc-3747415/",
     "https://www.androidauthority.com/google-billion-dollar-search-ai-settlement-3747395/",
@@ -645,9 +627,27 @@
     "https://www.androidauthority.com/windroid-windows-10-mobile-android-phone-3750812/",
     "https://www.androidpolice.com/waze-speedometer-speeding-threshold-setting/",
     "https://www.androidpolice.com/5-android-problems-to-fix-in-2027/",
-    "https://www.androidpolice.com/google-preparing-android-for-security-threat-thats-years-away/"
+    "https://www.androidpolice.com/google-preparing-android-for-security-threat-thats-years-away/",
+    "https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/",
+    "https://www.androidauthority.com/youtube-shorts-premature-video-skipping-bug-3751118/",
+    "https://www.androidauthority.com/withings-grapheneos-3751112/",
+    "https://www.androidauthority.com/chrome-android-colorful-settings-redesign-flag-3751088/",
+    "https://www.androidauthority.com/galaxy-watch-hrv-drop-3751069/",
+    "https://www.androidauthority.com/google-pixel-mobile-data-quick-settings-tile-bug-3751066/",
+    "https://www.androidauthority.com/samsung-galaxy-s27-ai-tools-galaxy-s26-ultra-demo-one-ui-9-5-apk-teardown-3750916/",
+    "https://www.androidauthority.com/samsung-email-galaxy-s27-now-brief-nudge-leak-3750954/",
+    "https://www.androidpolice.com/maglev-downloader-open-source/",
+    "https://www.androidpolice.com/samsung-galaxy-watch-hrv-bug-fix/",
+    "https://www.androidpolice.com/grab-a-moto-g-play-2026-year-of-mint-mobile-260/",
+    "https://www.androidpolice.com/gboard-sign-to-text/",
+    "https://www.androidpolice.com/withings-reverses-grapheneos-block/",
+    "https://www.androidpolice.com/gemini-chatgpt-claude-new-year-resolutions-2027-goals/",
+    "https://www.androidpolice.com/this-app-lets-you-know-when-friends-are-actually-free-for-phone-calls/",
+    "https://www.androidpolice.com/i-turned-my-android-phone-into-a-pocket-computer-with-this-launcher/",
+    "https://www.androidpolice.com/galaxy-s27-personal-data-intelligence-email/",
+    "https://www.androidpolice.com/essential-android-auto-tweaks-to-make-before-the-new-year/"
   ],
-  "lastRunWib": "2026-12-30T19:27:17+07:00",
+  "lastRunWib": "2026-12-31T05:00:33+07:00",
   "lastGeminiRunWib": "2026-12-30T19:27:17+07:00",
   "lastGeminiFailureWib": "2026-12-29T20:13:50+07:00"
 }
