@@ -2,67 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     },
     "dev-latest-updates": {
       "hash": "686063f2224c23c95632da2299396fccf40e0858e028860b6c2ff295d03ac687",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     },
     "dev-blog": {
       "hash": "f5666090db6b4b21a8ac24b281123e2b195e2778532c796859d8c1735bf32a9d",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     },
     "9to5google-android": {
       "hash": "d779b34ec5f389a0446e80bdd0ec0c9d841a6f7cee0b2cb0da0cc325a8ea50db",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     },
     "android-authority": {
-      "hash": "3b67c39ad5d3dfc1a0f934c1184252eb92422356384ec8d39d76df2e1f3710d6",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "hash": "89ea6f1619c96ad898f0268c621ca58f713c1244e3322707e24643d82f7c3b8b",
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     },
     "android-police": {
-      "hash": "948cd753e4bb131af70ecd40989ba57c7d1ff7b3922c61ac1d748da91ade2ae3",
-      "checkedAt": "2026-12-30T09:07:41+07:00"
+      "hash": "96a81028c74b9c95d06df978c253b8c51eac349f8b4228406cf3d648c53c3fd0",
+      "checkedAt": "2026-12-30T19:27:17+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidauthority.com/tcl-s60k-deal-3746778/",
-    "https://www.androidauthority.com/samsung-p9-express-512gb-deal-3746776/",
-    "https://www.androidauthority.com/android-18-beta-1-ai-assistant-roles-apk-teardown-3746753/",
-    "https://www.androidauthority.com/nothing-headphone-a-offer-3746777/",
-    "https://www.androidauthority.com/samsung-galaxy-z-flip-8-deal-2-3746775/",
-    "https://www.androidauthority.com/samsung-galaxy-buds-4-deal-amazon-3746774/",
-    "https://www.androidauthority.com/meta-outage-explained-3746668/",
-    "https://www.androidauthority.com/samsung-galaxy-z-flip-9-not-canceled-3746729/",
-    "https://www.androidauthority.com/motorola-razr-flex-2027-price-leak-3746698/",
-    "https://www.androidauthority.com/qualcomm-snapdragon-8-elite-gen-6-series-exynos-2700-price-leak-3746671/",
-    "https://www.androidauthority.com/gemini-notebook-immersive-audio-overviews-background-music-leak-3746702/",
-    "https://www.androidauthority.com/new-phones-second-hand-recycled-ram-2027-3746647/",
-    "https://www.androidauthority.com/google-play-books-focus-mode-3746603/",
-    "https://www.androidauthority.com/t-mobile-free-socks-3746641/",
-    "https://www.androidauthority.com/using-google-health-with-samsung-galaxy-watch-3742195/",
-    "https://www.androidauthority.com/motorola-razr-fold-android-17-update-us-3746598/",
-    "https://www.androidauthority.com/post-quantum-cryptography-security-explained-3743083/",
     "https://www.androidauthority.com/htc-ai-pendant-fcc-3746541/",
     "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/",
     "https://www.androidauthority.com/motorola-vision-buds-pro-earbuds-camera-3746555/",
@@ -645,9 +628,26 @@
     "https://www.androidpolice.com/google-youtube-gemini-ask-maps-music-create-road-trip-playlist/",
     "https://www.androidpolice.com/camera-coach-missing-on-the-pixel-10-and-pixel-11/",
     "https://www.androidpolice.com/this-free-open-source-app-gave-my-phone-camera-manual-controls-it-never-had/",
-    "https://www.androidpolice.com/this-lenovo-100w-charger-with-5-intergrated-usb-c-cables-is-now-20/"
+    "https://www.androidpolice.com/this-lenovo-100w-charger-with-5-intergrated-usb-c-cables-is-now-20/",
+    "https://www.androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964/",
+    "https://www.androidauthority.com/motorola-razr-27-colors-leak-2027-3750923/",
+    "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/",
+    "https://www.androidauthority.com/how-to-use-gemini-notebook-site-builder-3750183/",
+    "https://www.androidauthority.com/chatgpt-missing-edit-button-bug-3750893/",
+    "https://www.androidauthority.com/droiddeck-recomps-tab-3750861/",
+    "https://www.androidauthority.com/t-mobile-satellite-connectivity-winter-storms-3750879/",
+    "https://www.androidauthority.com/google-ai-notification-summaries-xiaomi-18-pro-apk-teardown-3750680/",
+    "https://www.androidauthority.com/gemini-live-real-time-android-app-voice-control-3750849/",
+    "https://www.androidauthority.com/hackbook-googlebook-os-dual-boot-mac-3750846/",
+    "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838/",
+    "https://www.androidauthority.com/google-pixel-11-scrolling-touch-sensitivity-issues-3750815/",
+    "https://www.androidauthority.com/android-quantum-resistant-encryption-update-3750818/",
+    "https://www.androidauthority.com/windroid-windows-10-mobile-android-phone-3750812/",
+    "https://www.androidpolice.com/waze-speedometer-speeding-threshold-setting/",
+    "https://www.androidpolice.com/5-android-problems-to-fix-in-2027/",
+    "https://www.androidpolice.com/google-preparing-android-for-security-threat-thats-years-away/"
   ],
-  "lastRunWib": "2026-12-30T09:07:41+07:00",
-  "lastGeminiRunWib": "2026-12-30T05:11:22+07:00",
+  "lastRunWib": "2026-12-30T19:27:17+07:00",
+  "lastGeminiRunWib": "2026-12-30T19:27:17+07:00",
   "lastGeminiFailureWib": "2026-12-29T20:13:50+07:00"
 }

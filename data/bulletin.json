@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedWib": "2026-12-30T09:07:41+07:00",
-  "lastContentUpdatedWib": "2026-12-30T05:11:22+07:00",
+  "lastCheckedWib": "2026-12-30T19:27:17+07:00",
+  "lastContentUpdatedWib": "2026-12-30T19:27:17+07:00",
   "radar": {
     "currentStable": {
       "en": "Android 17 QPR2",
@@ -42,16 +42,16 @@
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Quarterly Platform Release 3 is currently in beta testing (Beta 6 released 16 Dec 2026), with stable rollout expected in March 2027 based on Google's quarterly cadence.",
-          "id": "Quarterly Platform Release 3 saat ini berada di tahap beta (Beta 6 rilis 16 Des 2026), dengan rilis stabil diperkirakan pada Maret 2027 mengikuti siklus kuartalan Google."
+          "en": "Android 17 QPR3 reached Beta 6 on 16 Dec 2026; based on historical QPR cadence, stable release is expected around March 2027.",
+          "id": "Android 17 QPR3 mencapai Beta 6 pada 16 Des 2026; berdasarkan pola QPR sebelumnya, rilis stabil diperkirakan sekitar Maret 2027."
         }
       },
       {
         "id": "android-18-next-beta",
         "kind": "major",
         "title": {
-          "en": "Next Android 18 Beta",
-          "id": "Android 18 Beta berikutnya"
+          "en": "Next Android 18 beta build",
+          "id": "Build beta Android 18 berikutnya"
         },
         "window": {
           "en": "Around 31 Dec 2026 if the biweekly rhythm after Beta 2 (17 Dec 2026) holds",
@@ -60,8 +60,8 @@
         "targetDate": "2026-12-31",
         "status": "cadence",
         "detail": {
-          "en": "Projected next Android 18 beta build based on the biweekly cadence observed after Beta 2 on 17 Dec 2026.",
-          "id": "Proyeksi rilis beta Android 18 berikutnya berdasarkan pola dua mingguan setelah Beta 2 pada 17 Des 2026."
+          "en": "Cadence projection based on Android 18 Beta 1 (4 Dec 2026) and Beta 2 (17 Dec 2026) following a roughly two-week interval.",
+          "id": "Proyeksi ritme berdasarkan Android 18 Beta 1 (4 Des 2026) dan Beta 2 (17 Des 2026) yang berjarak sekitar dua minggu."
         }
       },
       {
@@ -73,13 +73,13 @@
         },
         "window": {
           "en": "Targeted for February 2027 (final SDK/NDK APIs; exact day unannounced)",
-          "id": "Ditargetkan Februari 2027 (SDK/NDK API final; tanggal pasti belum diumumkan)"
+          "id": "Ditargetkan Februari 2027 (API SDK/NDK final; tanggal pasti belum diumumkan)"
         },
         "targetDate": null,
         "status": "confirmed",
         "detail": {
-          "en": "Confirmed milestone target for final Android 18 SDK and NDK APIs; exact release day has not been announced.",
-          "id": "Target resmi untuk finalisasi SDK dan NDK API Android 18; tanggal rilis spesifik belum diumumkan."
+          "en": "Google has targeted February 2027 for Android 18 Platform Stability with final SDK/NDK APIs, though no exact day is announced.",
+          "id": "Google menargetkan Februari 2027 untuk Platform Stability Android 18 dengan API SDK/NDK final, tanpa tanggal pasti."
         }
       },
       {
@@ -91,13 +91,13 @@
         },
         "window": {
           "en": "Q2 2027, most likely June",
-          "id": "Kuartal II 2027, kemungkinan besar Juni"
+          "id": "Q2 2027, kemungkinan besar Juni"
         },
         "targetDate": null,
         "status": "cadence",
         "detail": {
-          "en": "Expected stable launch window for Android 18 following historical mid-year release cadence.",
-          "id": "Perkiraan jendela rilis stabil Android 18 mengikuti jadwal peluncuran pertengahan tahun Google."
+          "en": "Following Android 17's June 2026 launch, Android 18 stable is expected in Q2 2027, most likely June.",
+          "id": "Mengikuti peluncuran Android 17 pada Juni 2026, rilis stabil Android 18 diperkirakan hadir pada Q2 2027, kemungkinan besar Juni."
         }
       },
       {
@@ -105,7 +105,7 @@
         "kind": "major",
         "title": {
           "en": "Native individual app lock",
-          "id": "Kunci aplikasi individual bawaan"
+          "id": "Pengunci aplikasi individual bawaan"
         },
         "window": {
           "en": "Spotted in Canary builds · timing unknown",
@@ -114,26 +114,26 @@
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced feature observed in Canary builds; not yet shipped in stable Android.",
-          "id": "Fitur yang belum diumumkan resmi dan terlihat di build Canary; belum hadir di versi stabil."
+          "en": "Left out of Android 17 stable, native per-app locking has been spotted in Canary builds without a confirmed release window.",
+          "id": "Belum hadir di Android 17 stabil, pengunci aplikasi individual bawaan terlihat di build Canary tanpa jadwal rilis pasti."
         }
       },
       {
         "id": "rumor-qi-revocation",
         "kind": "major",
         "title": {
-          "en": "Throttling revoked Qi wireless chargers",
+          "en": "Throttling for revoked Qi wireless chargers",
           "id": "Pembatasan daya charger Qi yang dicabut sertifikasinya"
         },
         "window": {
           "en": "Found in Android 18 Beta 1 Pixel firmware · activation timing unknown",
-          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · waktu aktivasi belum diketahui"
+          "id": "Ditemukan di firmware Pixel Android 18 Beta 1 · waktu aktif belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Firmware preparation found in Android 18 Beta 1; official activation timing is unconfirmed.",
-          "id": "Persiapan firmware ditemukan di Android 18 Beta 1; waktu aktivasi resmi belum dikonfirmasi."
+          "en": "Android 18 Beta 1 Pixel firmware prepares to throttle revoked Qi chargers; activation timing is unannounced.",
+          "id": "Firmware Pixel Android 18 Beta 1 menyiapkan pembatasan untuk charger Qi yang dicabut sertifikasinya; waktu aktivasi belum diumumkan."
         }
       },
       {
@@ -145,49 +145,49 @@
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · timing unknown",
-          "id": "Terlihat di APK teardown Android 18 Beta 1 · waktu rilis belum diketahui"
+          "id": "Terlihat di pembongkaran APK Android 18 Beta 1 · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Teardown evidence from Android 18 Beta 1 pointing to standardized wireless charging hardware abstraction.",
-          "id": "Temuan teardown di Android 18 Beta 1 yang mengarah pada standardisasi lapisan perangkat keras pengisian nirkabel."
+          "en": "References spotted in Android 18 Beta 1 teardown hint at a standardized wireless charging HAL.",
+          "id": "Referensi di pembongkaran Android 18 Beta 1 mengindikasikan HAL pengisian daya nirkabel terstandar."
         }
       },
       {
         "id": "rumor-av2-codec",
         "kind": "major",
         "title": {
-          "en": "Early AV2 video codec groundwork",
-          "id": "Fondasi awal codec video AV2"
+          "en": "AV2 video codec groundwork",
+          "id": "Fondasi dukungan codec video AV2"
         },
         "window": {
           "en": "Groundwork spotted in Android 18 Beta 1 · official timing unknown",
-          "id": "Fondasi terlihat di Android 18 Beta 1 · jadwal resmi belum diketahui"
+          "id": "Fondasi terlihat di Android 18 Beta 1 · waktu resmi belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Early code references spotted in Android 18 Beta 1 without an official announcement.",
-          "id": "Referensi kode awal terlihat di Android 18 Beta 1 tanpa pengumuman resmi."
+          "en": "Early groundwork for AV2 video support was spotted in Android 18 Beta 1, with no official rollout timeline.",
+          "id": "Fondasi awal dukungan video AV2 terlihat di Android 18 Beta 1 tanpa jadwal peluncuran resmi."
         }
       },
       {
         "id": "rumor-prefix-call-blocking",
         "kind": "major",
         "title": {
-          "en": "Call blocking by area code or prefix",
-          "id": "Pemblokiran panggilan berdasarkan kode area atau awalan nomor"
+          "en": "Blocking calls by area code or prefix",
+          "id": "Pemblokiran panggilan berdasarkan kode area atau awalan"
         },
         "window": {
           "en": "Spotted in APK teardown for Android 18 · timing unknown",
-          "id": "Terlihat di APK teardown untuk Android 18 · waktu rilis belum diketahui"
+          "id": "Terlihat di pembongkaran APK untuk Android 18 · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced feature found via APK teardown for Android 18.",
-          "id": "Fitur yang belum diumumkan resmi dan ditemukan lewat APK teardown untuk Android 18."
+          "en": "APK teardown for Android 18 hints at blocking incoming calls by area code or number prefix.",
+          "id": "Pembongkaran APK untuk Android 18 mengindikasikan fitur blokir panggilan berdasarkan kode area atau awalan nomor."
         }
       },
       {
@@ -199,85 +199,85 @@
         },
         "window": {
           "en": "Working via APK teardown in Android 18 Beta 1 · timing unknown",
-          "id": "Berfungsi lewat APK teardown di Android 18 Beta 1 · waktu rilis belum diketahui"
+          "id": "Berfungsi lewat pembongkaran APK di Android 18 Beta 1 · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "In-development screen recording audio separation uncovered in Android 18 Beta 1 teardown.",
-          "id": "Pemisahan trek audio rekaman layar yang sedang dikembangkan dan ditemukan di teardown Android 18 Beta 1."
+          "en": "Android 18 Beta 1 teardown shows separate microphone and device audio tracks for screen recordings.",
+          "id": "Pembongkaran Android 18 Beta 1 memperlihatkan pemisahan trek audio mikrofon dan perangkat pada rekaman layar."
         }
       },
       {
         "id": "rumor-approximate-location-ui",
         "kind": "major",
         "title": {
-          "en": "Stricter approximate-location Settings switch",
-          "id": "Opsi lokasi perkiraan lebih ketat di Pengaturan"
+          "en": "Approximate-location clarity and stricter Settings switch",
+          "id": "Kejelasan lokasi perkiraan dan sakelar Setelan lebih ketat"
         },
         "window": {
           "en": "Hidden switch spotted in Android 18 Beta 1 teardown · timing unknown",
-          "id": "Opsi tersembunyi terlihat di teardown Android 18 Beta 1 · waktu rilis belum diketahui"
+          "id": "Sakelar tersembunyi terlihat di pembongkaran Android 18 Beta 1 · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Hidden privacy UI toggle spotted in Android 18 Beta 1 teardown; official launch unconfirmed.",
-          "id": "Pengaturan privasi tersembunyi terlihat di teardown Android 18 Beta 1; rilis resmi belum dikonfirmasi."
+          "en": "Android 18 Beta 1 clarifies approximate-location apps in Settings and hides a stricter location switch.",
+          "id": "Android 18 Beta 1 memperjelas daftar aplikasi lokasi perkiraan di Setelan dan menyembunyikan sakelar yang lebih ketat."
         }
       },
       {
         "id": "rumor-quantum-resistant-encryption",
         "kind": "major",
         "title": {
-          "en": "Quantum-resistant app encryption by default",
-          "id": "Enkripsi aplikasi tahan kuantum secara bawaan"
+          "en": "Quantum-resistant encryption for Android 18 and Android 12+",
+          "id": "Enkripsi tahan kuantum untuk Android 18 dan Android 12+"
         },
         "window": {
-          "en": "Spotted in Android 18 Beta 1 code teardown · unannounced",
-          "id": "Terlihat di teardown kode Android 18 Beta 1 · belum diumumkan"
+          "en": "Spotted in Android 18 Beta 1 code; reported 30 Dec 2026 to also reach Android 12+ via Google Play system updates · date unannounced",
+          "id": "Terlihat di kode Android 18 Beta 1; dilaporkan 30 Des 2026 juga hadir ke Android 12+ lewat pembaruan sistem Google Play · tanggal belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Code teardown finding in Android 18 Beta 1 pointing to default quantum-resistant app encryption.",
-          "id": "Temuan teardown kode di Android 18 Beta 1 yang mengindikasikan enkripsi aplikasi tahan kuantum secara bawaan."
+          "en": "First spotted in Android 18 Beta 1 code teardowns, Android Authority reports on 30 Dec 2026 that Google is bringing quantum-resistant encryption to Android 12+ via Google Play system updates without an announced date.",
+          "id": "Awalnya terlihat di pembongkaran kode Android 18 Beta 1, Android Authority melaporkan pada 30 Des 2026 bahwa Google juga membawanya ke Android 12+ lewat pembaruan sistem Google Play tanpa tanggal rilis resmi."
         }
       },
       {
         "id": "rumor-third-party-assistant-roles",
         "kind": "major",
         "title": {
-          "en": "Expanded privileges for third-party AI assistants",
-          "id": "Hak akses lebih luas untuk asisten AI pihak ketiga"
+          "en": "Gemini-like privileges for rival AI assistants",
+          "id": "Hak istimewa setara Gemini untuk asisten AI pihak ketiga"
         },
         "window": {
           "en": "Spotted in Android 18 Beta 1 APK teardown · unannounced",
-          "id": "Terlihat di APK teardown Android 18 Beta 1 · belum diumumkan"
+          "id": "Terlihat di pembongkaran APK Android 18 Beta 1 · belum diumumkan"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "APK teardown in Android 18 Beta 1 hints at Gemini-like privileges for rival AI assistants.",
-          "id": "APK teardown di Android 18 Beta 1 mengindikasikan hak akses setara Gemini untuk asisten AI pihak ketiga."
+          "en": "Android 18 Beta 1 teardown hints at expanded system privileges for third-party AI assistants.",
+          "id": "Pembongkaran Android 18 Beta 1 mengindikasikan hak akses sistem yang lebih luas bagi asisten AI pesaing."
         }
       },
       {
         "id": "rumor-gemini-find-hub-people",
         "kind": "major",
         "title": {
-          "en": "Gemini locating people via Find Hub",
-          "id": "Gemini mencari lokasi orang lewat Find Hub"
+          "en": "Locating friends and family via Gemini and Find Hub",
+          "id": "Melacak teman dan keluarga lewat Gemini dan Find Hub"
         },
         "window": {
           "en": "Spotted in APK teardown · may require Android 16 or newer · timing unknown",
-          "id": "Terlihat di APK teardown · mungkin butuh Android 16 atau lebih baru · waktu rilis belum diketahui"
+          "id": "Terlihat di pembongkaran APK · mungkin butuh Android 16 ke atas · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "APK teardown hints at Gemini integration for locating friends and family through Find Hub.",
-          "id": "APK teardown mengindikasikan integrasi Gemini untuk mencari lokasi teman dan keluarga lewat Find Hub."
+          "en": "Gemini teardown hints at integrating Find Hub people-location queries on Android 16 or newer.",
+          "id": "Pembongkaran Gemini mengindikasikan integrasi pencarian lokasi orang melalui Find Hub di Android 16 ke atas."
         }
       },
       {
@@ -289,31 +289,31 @@
         },
         "window": {
           "en": "Spotted in preparation in Android 18 Beta 2 · timing unknown",
-          "id": "Terlihat sedang disiapkan di Android 18 Beta 2 · waktu rilis belum diketahui"
+          "id": "Terlihat sedang disiapkan di Android 18 Beta 2 · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Unannounced features found in preparation inside Android 18 Beta 2.",
-          "id": "Fitur yang belum diumumkan resmi dan ditemukan sedang disiapkan di Android 18 Beta 2."
+          "en": "Android 18 Beta 2 prepares Pixel HiLight updates, forgotten PIN recovery tools, and finer hotspot access controls.",
+          "id": "Android 18 Beta 2 menyiapkan pembaruan Pixel HiLight, alat pemulihan PIN yang lupa, dan kontrol akses hotspot."
         }
       },
       {
         "id": "rumor-related-system-apps",
         "kind": "major",
         "title": {
-          "en": "Grouping system apps by provided services",
+          "en": "Grouping system apps by the services they provide",
           "id": "Pengelompokan aplikasi sistem berdasarkan layanan"
         },
         "window": {
           "en": "Spotted in Android 18 APK teardown (18 Dec 2026) · timing unknown",
-          "id": "Terlihat di APK teardown Android 18 (18 Des 2026) · waktu rilis belum diketahui"
+          "id": "Terlihat di pembongkaran APK Android 18 (18 Des 2026) · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android 18 APK teardown hints at grouping related system apps by the services they provide.",
-          "id": "APK teardown Android 18 mengindikasikan pengelompokan aplikasi sistem berdasarkan layanan yang disediakan."
+          "en": "Android 18 APK teardown hints at grouping related system apps according to the services they provide.",
+          "id": "Pembongkaran APK Android 18 mengisyaratkan pengelompokan aplikasi sistem terkait berdasarkan layanan yang diberikan."
         }
       },
       {
@@ -325,13 +325,13 @@
         },
         "window": {
           "en": "Reported as an Android 18 rumor (18 Dec 2026) · timing unknown",
-          "id": "Dilaporkan sebagai rumor Android 18 (18 Des 2026) · waktu rilis belum diketahui"
+          "id": "Dilaporkan sebagai rumor Android 18 (18 Des 2026) · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Rumor pointing to built-in controller thumbstick sensitivity and deadzone adjustments in Android 18.",
-          "id": "Rumor yang mengarah pada pengaturan sensitivitas dan deadzone thumbstick controller bawaan di Android 18."
+          "en": "Android 18 rumor points to built-in thumbstick sensitivity and deadzone settings for game controllers.",
+          "id": "Rumor Android 18 mengarah pada pengaturan sensitivitas dan deadzone thumbstick bawaan untuk kontroler gim."
         }
       },
       {
@@ -343,13 +343,13 @@
         },
         "window": {
           "en": "Spotted in Android 18 APK teardown (22 Dec 2026) · timing unknown",
-          "id": "Terlihat di APK teardown Android 18 (22 Des 2026) · waktu rilis belum diketahui"
+          "id": "Terlihat di pembongkaran APK Android 18 (22 Des 2026) · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "APK teardown hints at notifications when daylight saving time shifts in your home time zone.",
-          "id": "APK teardown mengindikasikan notifikasi saat perubahan daylight saving terjadi di zona waktu asal."
+          "en": "Android 18 teardown hints at notifications when daylight saving time changes in your home time zone.",
+          "id": "Pembongkaran Android 18 mengindikasikan notifikasi saat waktu daylight saving berubah di zona waktu asal."
         }
       },
       {
@@ -357,35 +357,35 @@
         "kind": "major",
         "title": {
           "en": "Full-screen file picker previews for PDFs, photos, and videos",
-          "id": "Pratinjau layar penuh pemilih file untuk PDF, foto, dan video"
+          "id": "Pratinjau layar penuh pemilih berkas untuk PDF, foto, dan video"
         },
         "window": {
           "en": "Spotted in Android Canary 2612 APK teardown (28 Dec 2026) · timing unknown",
-          "id": "Terlihat di APK teardown Android Canary 2612 (28 Des 2026) · waktu rilis belum diketahui"
+          "id": "Terlihat di pembongkaran APK Android Canary 2612 (28 Des 2026) · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "Android Canary 2612 APK teardown reveals full-screen previews inside the system file picker.",
-          "id": "APK teardown Android Canary 2612 mengungkap pratinjau layar penuh di dalam pemilih file sistem."
+          "en": "Android Canary 2612 teardown reveals full-screen previews inside the file picker for PDFs, photos, and videos.",
+          "id": "Pembongkaran Android Canary 2612 mengungkap pratinjau layar penuh di pemilih berkas untuk PDF, foto, dan video."
         }
       },
       {
         "id": "rumor-bluetooth-battery-sharing",
         "kind": "major",
         "title": {
-          "en": "Exact phone battery level and charging sharing over Bluetooth",
-          "id": "Berbagi persentase baterai ponsel persis dan status pengisian lewat Bluetooth"
+          "en": "Sharing exact phone battery level over Bluetooth",
+          "id": "Berbagi persentase baterai ponsel secara akurat lewat Bluetooth"
         },
         "window": {
           "en": "Spotted in Android 18 APK teardown (29 Dec 2026) · timing unknown",
-          "id": "Terlihat di APK teardown Android 18 (29 Des 2026) · waktu rilis belum diketahui"
+          "id": "Terlihat di pembongkaran APK Android 18 (29 Des 2026) · waktu belum diketahui"
         },
         "targetDate": null,
         "status": "rumor",
         "detail": {
-          "en": "APK teardown hints that Android 18 could share exact phone battery percentage and charging details with paired watches and cars over Bluetooth.",
-          "id": "APK teardown mengindikasikan Android 18 berpotensi membagikan persentase baterai ponsel secara persis dan detail pengisian daya ke jam pintar serta mobil lewat Bluetooth."
+          "en": "Android 18 rumor hints at sharing the phone's exact battery percentage over Bluetooth.",
+          "id": "Rumor Android 18 mengindikasikan kemampuan berbagi persentase baterai ponsel secara akurat lewat Bluetooth."
         }
       }
     ]
@@ -4249,56 +4249,58 @@
     {
       "id": "auto-a18-quantum-resistant-encryption",
       "versionId": "android-18-beta1",
-      "tag": "Rumor",
-      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-pixel-10-pro-obsidian-in-hand-display-lockscreen.jpg",
-      "sourceUrl": "https://www.androidauthority.com/android-18-beta-1-quantum-resistant-encryption-apps-apk-teardown-3746149/",
+      "tag": "Security",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/09/Android-phone-showing-app-pairs-on-home-screen-scaled.jpg",
+      "sourceUrl": "https://www.androidauthority.com/android-quantum-resistant-encryption-update-3750818/",
       "sourceName": "Android Authority",
       "headline": {
-        "en": "Android 18 Beta 1 code enables quantum-resistant app encryption by default",
-        "id": "Kode Android 18 Beta 1 aktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi aplikasi"
+        "en": "Google brings quantum-resistant encryption to Android 12+ via Google Play system updates, not just Android 18",
+        "id": "Tak hanya Android 18, Google bawa enkripsi tahan kuantum ke Android 12+ lewat pembaruan sistem Google Play"
       },
       "summary": {
-        "en": "Code inspected in Android 18 Beta 1 turns on quantum-resistant encryption by default for app network connections, aiming to guard traffic against future quantum threats automatically.",
-        "id": "Pemeriksaan kode di Android 18 Beta 1 memperlihatkan enkripsi tahan komputasi kuantum aktif secara bawaan untuk koneksi aplikasi tanpa perlu campur tangan developer."
+        "en": "Previously spotted in Android 18 Beta 1 code, quantum-resistant encryption is also coming to Android 12 and newer devices through Google Play system updates.",
+        "id": "Setelah sebelumnya terlihat di kode Android 18 Beta 1, enkripsi tahan kuantum juga hadir untuk perangkat Android 12 ke atas melalui pembaruan sistem Google Play."
       },
       "pointers": {
         "en": [
-          "Spotted via code inspection and APK teardown in Android 18 Beta 1; not officially announced by Google.",
-          "Enables quantum-resistant encryption by default for secure app connections.",
-          "Designed to shield app connections from future quantum attacks without developers changing their code."
+          "Earlier code teardowns showed Android 18 Beta 1 preparing quantum-resistant app encryption by default.",
+          "Android Authority reports on 30 Dec 2026 that Google is extending quantum-resistant encryption to Android 12+ devices as well.",
+          "The upgrade will be delivered through Google Play system updates rather than requiring a full OS version upgrade.",
+          "Specific rollout timing and technical module details have not yet been announced."
         ],
         "id": [
-          "Ditemukan melalui inspeksi kode dan APK teardown di Android 18 Beta 1, serta belum diumumkan resmi oleh Google.",
-          "Mengaktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi aman aplikasi.",
-          "Dirancang untuk melindungi koneksi aplikasi dari ancaman serangan kuantum di masa depan tanpa mengharuskan developer mengubah kode."
+          "Pembongkaran kode sebelumnya menunjukkan Android 18 Beta 1 menyiapkan enkripsi aplikasi tahan kuantum secara default.",
+          "Android Authority melaporkan pada 30 Desember 2026 bahwa Google juga membawa enkripsi tahan kuantum ke perangkat Android 12 ke atas.",
+          "Peningkatan ini dikirim melalui pembaruan sistem Google Play sehingga tidak memerlukan upgrade versi OS penuh.",
+          "Jadwal peluncuran spesifik dan detail modul teknisnya belum diumumkan secara resmi."
         ]
       },
       "explanation": {
         "normies": {
-          "en": "Whenever your apps send passwords, messages, or bank details online, they scramble that data so outsiders cannot read it. Today's scrambling works great against normal computers, but future quantum computers could eventually crack older locks—even on traffic someone recorded today and saved for later. Code spotted in an Android 18 Beta 1 teardown shows Google turning on quantum-resistant encryption for app connections by default. Think of it like upgrading the padlock on your front door automatically before burglars even invent better lockpicks. Because this discovery comes from Beta 1 code analysis rather than an official announcement, Google has not yet confirmed the final rollout details.",
-          "id": "Setiap kali aplikasi di HP kamu mengirim kata sandi, pesan, atau data perbankan lewat internet, data itu diacak agar tidak bisa dibaca pihak luar. Teknik pengacakan saat ini memang kuat terhadap komputer biasa, tetapi komputer kuantum di masa depan berpotensi membobol kunci lama, termasuk data yang disadap hari ini lalu disimpan untuk dibuka nanti. Kode yang ditemukan lewat teardown Android 18 Beta 1 menunjukkan Google mengaktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi aplikasi. Bayangkan seperti mengganti gembok rumah kamu secara otomatis ke model lebih kuat sebelum pencuri punya alat pembobol baru. Karena ini temuan inspeksi kode yang belum diumumkan resmi, detail peluncuran finalnya masih berstatus rumor."
+          "en": "Right now, most phone security relies on digital locks that ordinary computers cannot crack. In the future, powerful quantum computers could break some of those older locks. Previously, code spotted in Android 18 Beta 1 suggested Google was preparing quantum-resistant encryption for its next major OS version. Now, Android Authority reports that Google is bringing quantum-resistant encryption to phones running Android 12 and newer as well. Instead of forcing you to wait for a full Android 18 system upgrade—which older devices might never receive—Google plans to deliver this protection through Google Play system updates. Think of it like getting a stronger deadbolt installed on your front door without having to renovate the whole house, keeping your device better protected as technology advances.",
+          "id": "Saat ini, keamanan ponsel kamu mengandalkan kunci digital yang sulit ditembus komputer biasa. Namun di masa depan, komputer kuantum yang jauh lebih kuat berpotensi membobol sebagian kunci lama tersebut. Sebelumnya, kode di Android 18 Beta 1 sempat mengindikasikan bahwa Google menyiapkan enkripsi tahan kuantum untuk versi Android berikutnya. Kini, Android Authority melaporkan bahwa Google juga membawa enkripsi tahan kuantum ke ponsel dengan Android 12 ke atas. Jadi kamu tidak harus menunggu pembaruan besar ke Android 18 yang mungkin tidak lagi didapat ponsel lama. Pembaruan ini akan dikirim lewat pembaruan sistem Google Play. Bayangkan seperti mengganti gembok pintu rumah dengan model yang lebih kuat tanpa perlu merenovasi seluruh rumah, agar data kamu tetap lebih aman."
         },
         "enthusiast": {
-          "en": "A code teardown of Android 18 Beta 1 revealed that Android is enabling quantum-resistant encryption by default for app network connections. Instead of waiting for individual app makers to opt in, the platform-level change looks set to upgrade secure connections automatically, helping protect data in transit against future quantum-computing decryption—including harvest-now, decrypt-later threats. For everyday users and security-focused enthusiasts, the biggest appeal is zero-effort adoption across apps that rely on Android's standard networking stack. Still, because Google has not formally announced or documented this change in Android 18 Beta 1 release notes, it remains an unconfirmed teardown finding whose exact scope could evolve before stable release.",
-          "id": "Temuan inspeksi kode pada Android 18 Beta 1 mengungkap bahwa Android mulai mengaktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi jaringan aplikasi. Alih-alih menunggu tiap pembuat aplikasi mengaktifkannya satu per satu, perubahan di level platform ini tampak dirancang untuk meningkatkan keamanan koneksi secara otomatis terhadap ancaman dekripsi kuantum di masa depan. Bagi pengguna yang peduli keamanan, keunggulan utamanya adalah adopsi tanpa perlu langkah tambahan selama aplikasi memakai jalur jaringan standar Android. Meski demikian, karena Google belum mengumumkannya secara resmi dalam catatan rilis Android 18 Beta 1, temuan ini masih berstatus rumor dan cakupannya bisa saja berubah sebelum rilis stabil."
+          "en": "When quantum-resistant app encryption was first uncovered in Android 18 Beta 1 code teardowns, it looked like a forward-looking security perk tied to the 2027 major release. According to a December 30 report from Android Authority, Google is taking a much broader approach by bringing quantum-resistant encryption down to Android 12 and newer devices as well. Delivering this upgrade via Google Play system updates is notable because it decouples cryptographic hardening from slow OEM operating system cycles. Even phones that have reached the end of major Android OS upgrades—as long as they run Android 12 or higher and receive Google Play system updates—stand to benefit without waiting for Android 18 to reach stable.",
+          "id": "Saat enkripsi aplikasi tahan kuantum pertama kali ditemukan di pembongkaran kode Android 18 Beta 1, fitur ini tampak seperti peningkatan keamanan yang hanya hadir di rilis besar 2027 nanti. Namun menurut laporan Android Authority pada 30 Desember 2026, Google memilih pendekatan yang jauh lebih luas dengan membawanya juga ke perangkat Android 12 ke atas. Pengiriman lewat pembaruan sistem Google Play menjadi poin penting karena memisahkan peningkatan keamanan kriptografi dari siklus pembaruan OS pabrikan yang sering lambat. Artinya, ponsel lama yang sudah tidak mendapat pembaruan versi Android utama—selama menjalankan Android 12 atau lebih baru dan masih menerima pembaruan sistem Google Play—tetap berpeluang menerima perlindungan ini tanpa harus menunggu Android 18 stabil."
         },
         "developer": {
-          "en": "Code discovered during an APK teardown of Android 18 Beta 1 indicates the platform enables quantum-resistant encryption by default for app network connections without requiring developers to modify their code. Because this behaviour surfaced through Beta 1 code inspection rather than official Android 18 documentation, it should currently be treated as an unconfirmed platform rumour. Even so, the implication for developers using Android's standard network stack is clear: stronger post-quantum protection could roll out transparently across apps, while teams running custom TLS stacks, strict middleboxes, or legacy server endpoints should test early on Android 18 Beta builds to ensure handshakes and packet sizes remain compatible.",
-          "id": "Kode yang ditemukan lewat APK teardown pada Android 18 Beta 1 mengindikasikan bahwa platform ini mengaktifkan enkripsi tahan komputasi kuantum secara bawaan untuk koneksi jaringan aplikasi tanpa mengharuskan developer mengubah kode. Karena temuan ini berasal dari penelusuran kode Beta 1 dan bukan dokumentasi resmi Android 18, statusnya saat ini masih rumor. Namun, dampaknya cukup jelas: aplikasi yang mengandalkan standard network stack Android dapat memperoleh perlindungan ekstra secara transparan, sementara tim yang memakai custom TLS stack, middlebox ketat, atau server lawas perlu menguji kompatibilitas handshake dan ukuran paket lebih awal di build beta."
+          "en": "Earlier code analysis of Android 18 Beta 1 indicated that Google was preparing to enable quantum-resistant app encryption by default in the upcoming platform release. A new report from Android Authority clarifies that the initiative is not limited to Android 18: Google is bringing quantum-resistant encryption to devices running Android 12 and higher through Google Play system updates. For developers and security-conscious teams, decoupling this upgrade from a full platform API bump means broader ecosystem coverage across active Android 12+ install bases rather than waiting years for Android 18 adoption. Specific rollout dates, affected system modules, and public API changes have not yet been detailed in the report or official Android developer documentation.",
+          "id": "Analisis kode Android 18 Beta 1 sebelumnya menunjukkan bahwa Google menyiapkan pengaktifan enkripsi aplikasi tahan kuantum secara default pada rilis platform mendatang. Laporan terbaru Android Authority memperjelas bahwa langkah ini tidak terbatas pada Android 18 saja: Google membawa enkripsi tahan kuantum ke perangkat Android 12 ke atas melalui pembaruan sistem Google Play. Bagi developer, pemisahan upgrade ini dari kenaikan API level penuh berarti jangkauan ekosistem yang jauh lebih luas di basis perangkat aktif Android 12+, tanpa harus menunggu adopsi Android 18 selama bertahun-tahun. Jadwal rilis spesifik, modul sistem yang diperbarui, maupun perubahan API publik belum dirinci dalam laporan tersebut maupun dokumentasi resmi developer Android."
         }
       },
       "scenarios": {
         "en": [
-          "An everyday app sends encrypted login or payment traffic over public Wi-Fi with stronger protection against future decryption.",
-          "Developers testing Android 18 Beta 1 verify their backend servers handle updated default connection encryption cleanly."
+          "An older phone stuck on Android 12 or 13 receives quantum-resistant encryption through a Google Play system update without needing Android 18.",
+          "Security-focused users get wider baseline protection across supported Android 12+ devices ahead of the 2027 Android 18 stable launch."
         ],
         "id": [
-          "Aplikasi harian mengirim data login atau transaksi terenkripsi di jaringan Wi-Fi publik dengan perlindungan lebih kuat terhadap ancaman dekripsi masa depan.",
-          "Developer yang menguji Android 18 Beta 1 memastikan server backend mereka kompatibel dengan enkripsi koneksi bawaan terbaru."
+          "Ponsel lama yang bertahan di Android 12 atau 13 tetap mendapat enkripsi tahan kuantum lewat pembaruan sistem Google Play tanpa perlu Android 18.",
+          "Pengguna yang peduli keamanan memperoleh perlindungan dasar lebih merata di perangkat Android 12+ sebelum rilis stabil Android 18 pada 2027."
         ]
       },
       "order": 100312,
-      "publishedAt": "2026-12-15"
+      "publishedAt": "2026-12-30"
     },
     {
       "id": "auto-a18-third-party-ai-assistants",
