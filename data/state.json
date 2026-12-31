@@ -2,56 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     },
     "dev-latest-updates": {
       "hash": "686063f2224c23c95632da2299396fccf40e0858e028860b6c2ff295d03ac687",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     },
     "dev-blog": {
       "hash": "f5666090db6b4b21a8ac24b281123e2b195e2778532c796859d8c1735bf32a9d",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     },
     "9to5google-android": {
       "hash": "d779b34ec5f389a0446e80bdd0ec0c9d841a6f7cee0b2cb0da0cc325a8ea50db",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     },
     "android-authority": {
-      "hash": "1e87b79a5a9cd11f29ba584ca76b6557f54be4e7ec79ed6e339a011e0d9066d1",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "hash": "474fc3d8dfd86eeb760b947e3abe4fce81ae86cd53512f390830b5d1958789ac",
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     },
     "android-police": {
-      "hash": "31e390a1371c038ecd03db1dd7f80c4ee04321888065dbaabfe79d6c7fa59f5b",
-      "checkedAt": "2026-12-31T08:53:26+07:00"
+      "hash": "1e4ec67d0f8b602163cbb6769815fd795b7efe32cab174738001a62f04c9381f",
+      "checkedAt": "2026-12-31T19:49:35+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidauthority.com/android-17-qpr3-beta-6-3747422/",
-    "https://www.androidauthority.com/verizon-double-verizon-dollars-holidays-3747403/",
-    "https://www.androidauthority.com/link-to-windows-pc-wallpaper-android-3747376/",
-    "https://www.androidauthority.com/spotify-local-files-cloud-sharing-3747325/",
-    "https://www.androidauthority.com/google-home-smart-display-dec-update-3747361/",
-    "https://www.androidauthority.com/immersive-audio-overviews-gemini-notebook-rollout-3747370/",
     "https://www.androidauthority.com/google-movie-tv-show-knowledge-panel-redesign-3747330/",
     "https://www.androidauthority.com/galaxy-watch-deep-erase-3747334/",
     "https://www.androidauthority.com/google-vids-extends-free-video-limit-3747318/",
@@ -645,9 +639,15 @@
     "https://www.androidpolice.com/essential-android-auto-tweaks-to-make-before-the-new-year/",
     "https://www.androidpolice.com/youtube-shorts-skipping-videos-without-reason/",
     "https://www.androidpolice.com/google-play-app-safety-checks/",
-    "https://www.androidpolice.com/jbl-charge-5-teal-100-promotion/"
+    "https://www.androidpolice.com/jbl-charge-5-teal-100-promotion/",
+    "https://www.androidauthority.com/google-app-and-feature-died-2026-3750460/",
+    "https://www.androidpolice.com/i-unjailbroke-my-kindle-heres-why/",
+    "https://www.androidpolice.com/productivity-habits-2026-2027/",
+    "https://www.androidpolice.com/chatgpt-beats-gemini-at-its-own-game-on-android/",
+    "https://www.androidpolice.com/garmin-forerunner-70-200-deal/",
+    "https://www.androidpolice.com/mobile-data-tile-keeps-disappearing-in-pixel-quick-settings/"
   ],
-  "lastRunWib": "2026-12-31T08:53:26+07:00",
+  "lastRunWib": "2026-12-31T19:49:35+07:00",
   "lastGeminiRunWib": "2026-12-30T19:27:17+07:00",
   "lastGeminiFailureWib": "2026-12-29T20:13:50+07:00"
 }
