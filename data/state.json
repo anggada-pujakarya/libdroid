@@ -2,60 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     },
     "dev-latest-updates": {
       "hash": "686063f2224c23c95632da2299396fccf40e0858e028860b6c2ff295d03ac687",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     },
     "dev-blog": {
       "hash": "f5666090db6b4b21a8ac24b281123e2b195e2778532c796859d8c1735bf32a9d",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     },
     "9to5google-android": {
       "hash": "d779b34ec5f389a0446e80bdd0ec0c9d841a6f7cee0b2cb0da0cc325a8ea50db",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     },
     "android-authority": {
       "hash": "474fc3d8dfd86eeb760b947e3abe4fce81ae86cd53512f390830b5d1958789ac",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     },
     "android-police": {
-      "hash": "1e4ec67d0f8b602163cbb6769815fd795b7efe32cab174738001a62f04c9381f",
-      "checkedAt": "2026-12-31T19:49:35+07:00"
+      "hash": "cc92925c52ea5d8bb10bf087e7873e0944b7897d415948daf226d48a0935d97d",
+      "checkedAt": "2027-01-01T04:51:05+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidauthority.com/google-movie-tv-show-knowledge-panel-redesign-3747330/",
-    "https://www.androidauthority.com/galaxy-watch-deep-erase-3747334/",
-    "https://www.androidauthority.com/google-vids-extends-free-video-limit-3747318/",
-    "https://www.androidauthority.com/youtube-premium-perks-queue-tv-app-3747309/",
-    "https://www.androidauthority.com/gemini-for-home-santa-voice-christmas-3746644/",
-    "https://www.androidauthority.com/spotify-podcast-volume-control-3747275/",
-    "https://www.androidauthority.com/gemini-agent-understander-app-apk-teardown-3747236/",
-    "https://www.androidauthority.com/kindle-paperwhite-2024-deal-3747287/",
-    "https://www.androidauthority.com/deal-nothing-ear-3a-3747286/",
-    "https://www.androidauthority.com/skullcandy-crusher-evo-amazon-deal-3747285/",
     "https://www.androidauthority.com/shokz-openrun-air-2-mini-deal-3747284/",
     "https://www.androidauthority.com/google-find-hub-gemini-expand-people-location-apk-teardown-3747208/",
     "https://www.androidauthority.com/twelve-south-powercord-deal-3747273/",
@@ -645,9 +635,19 @@
     "https://www.androidpolice.com/productivity-habits-2026-2027/",
     "https://www.androidpolice.com/chatgpt-beats-gemini-at-its-own-game-on-android/",
     "https://www.androidpolice.com/garmin-forerunner-70-200-deal/",
-    "https://www.androidpolice.com/mobile-data-tile-keeps-disappearing-in-pixel-quick-settings/"
+    "https://www.androidpolice.com/mobile-data-tile-keeps-disappearing-in-pixel-quick-settings/",
+    "https://www.androidpolice.com/gemini-live-android-app-control/",
+    "https://www.androidpolice.com/ghost-mode-call-blocking/",
+    "https://www.androidpolice.com/i-swapped-pixel-launcher-for-this-minimalist-alternative-and-my-phone-is-less-addictive/",
+    "https://www.androidpolice.com/video/i-stopped-tracking-my-life-video/",
+    "https://www.androidpolice.com/samsung-galaxy-z-trifold-2-design/",
+    "https://www.androidpolice.com/htcs-vive-eagle-ai-glasses-as-they-drop-to-196/",
+    "https://www.androidpolice.com/app-cache-clear-clearfix-storage-space/",
+    "https://www.androidpolice.com/i-stopped-asking-chatgpt-same-questions-automated-them-instead/",
+    "https://www.androidpolice.com/samsung-galaxy-s27-price/",
+    "https://www.androidpolice.com/i-tested-xreal-1pro-plus-smart-glasses-with-pixel-macbook/"
   ],
-  "lastRunWib": "2026-12-31T19:49:35+07:00",
+  "lastRunWib": "2027-01-01T04:51:05+07:00",
   "lastGeminiRunWib": "2026-12-30T19:27:17+07:00",
   "lastGeminiFailureWib": "2026-12-29T20:13:50+07:00"
 }
