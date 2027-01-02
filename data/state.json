@@ -2,55 +2,50 @@
   "sources": {
     "endoflife": {
       "hash": "7209c1b0154ec7edaca9f20e40ad1490d5aeb533a3b9b3088f4bbdefef1c8373",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     },
     "aosp-build-numbers": {
       "hash": "fc49bd3983d89d5dff3cbbbfccbfa6bd70a63f037e71356715d1125e0cade73c",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     },
     "aosp-security-bulletin": {
       "hash": "8a7869132bcafe1c997e26be5dc42a5e475cc08e187ac3d934ac77503109fc72",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     },
     "dev-latest-updates": {
       "hash": "21d7aeed1f637a3a24ef96bc3d287d391c557bf7f2bb96aefdf2b72a026ecdce",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     },
     "dev-blog": {
       "hash": "f5666090db6b4b21a8ac24b281123e2b195e2778532c796859d8c1735bf32a9d",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     },
     "android-18-release-notes": {
       "hash": "8421831611fa817c01ada71246ace9cc93a268bcdf87d3a3b4cdc327e9c0db53",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     },
     "google-blog-android": {
       "hash": "52fa76b5b1c0e0e35320b2f4d4d4dd041c82beb67cc941e11c4e6289f2f65354",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     },
     "wikipedia-version-history": {
       "hash": "fe4880f4913c08de8dee3551cda18d18ff32a4857b1a6e76150331384ceac3c0",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     },
     "9to5google-android": {
       "hash": "d779b34ec5f389a0446e80bdd0ec0c9d841a6f7cee0b2cb0da0cc325a8ea50db",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     },
     "android-authority": {
-      "hash": "056bae3e3dd9ec15866b5c3348aca835f0cc0b6fa26ed6343168cf6ab744f699",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "hash": "c5c8ea711fb5f5e038692c3e9da97b5279b62494338828b1c4bdb91aaaf1b07d",
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     },
     "android-police": {
-      "hash": "ca419811e2bdf9ee86974bc37f769dbd9ac974397e34f49b37c103ead4213d3c",
-      "checkedAt": "2027-01-02T09:09:55+07:00"
+      "hash": "bc0df7ca306d9577711b09e652602fccea44ec64ef4bc2f9e2edf5afc2af80f0",
+      "checkedAt": "2027-01-02T18:51:44+07:00"
     }
   },
   "seenLinks": [
-    "https://www.androidauthority.com/youtube-ads-worst-type-open-thread-3746767/",
-    "https://www.androidauthority.com/spotify-user-profile-redesign-3747094/",
-    "https://www.androidpolice.com/metro-is-giving-away-a-samsung-galaxy-a37-5g-right-now/",
-    "https://www.androidpolice.com/block-ads-chrome-with-private-dns/",
-    "https://www.androidpolice.com/i-tried-to-create-a-secure-password-with-gemini-ill-never-do-it-again/",
     "https://www.androidpolice.com/mint-mobile-has-discounted-the-pixel-11-pro-to-594/",
     "https://www.androidpolice.com/link-gmail-keep-whatsapp-to-gemini-turn-android-into-productivity-dashboard/",
     "https://www.androidpolice.com/the-amazon-echo-show-16-is-the-smart-screen-to-get/",
@@ -645,9 +640,14 @@
     "https://www.androidpolice.com/recaps-are-getting-boring-now-spotify-wrapped/",
     "https://www.androidpolice.com/i-found-free-open-source-launchers-id-recommend-to-niagara-fans/",
     "https://www.androidpolice.com/i-swapped-all-my-productivity-apps-for-a-single-claude-duet-chat-and-i-can-see-the-appeal/",
-    "https://www.androidpolice.com/i-built-my-own-subscription-tracker-with-google-antigravity-and-never-wrote-a-line-of-code/"
+    "https://www.androidpolice.com/i-built-my-own-subscription-tracker-with-google-antigravity-and-never-wrote-a-line-of-code/",
+    "https://www.androidauthority.com/pixel-gemini-call-screen-testing-3746951/",
+    "https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/",
+    "https://www.androidpolice.com/stopped-galaxy-s25-from-overheating-disabling-fast-charging-putting-apps-to-sleep/",
+    "https://www.androidpolice.com/this-simple-timer-app-is-missing-feature-from-my-galaxy-watch/",
+    "https://www.androidpolice.com/google-rings-2027-with-nasty-surprise-for-pixel-11-buyers/"
   ],
-  "lastRunWib": "2027-01-02T09:09:55+07:00",
+  "lastRunWib": "2027-01-02T18:51:44+07:00",
   "lastGeminiRunWib": "2027-01-01T18:34:52+07:00",
   "lastGeminiFailureWib": "2026-12-29T20:13:50+07:00"
 }
